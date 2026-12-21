@@ -8,7 +8,7 @@ import useSWR from 'swr'
 
 export default function About() {
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
 
     return (
         <>

@@ -1,6 +1,5 @@
 import {NextApiRequest, NextApiResponse} from 'next'
 import {loadMoreBlogPosts} from '../../../../utils/blog'
-import {query as q} from 'faunadb'
 import { BlogPostDate } from '../../../../database/dbInterfaces'
 
 export default async function LoadMore(req:NextApiRequest, res:NextApiResponse) {
@@ -13,7 +12,7 @@ export default async function LoadMore(req:NextApiRequest, res:NextApiResponse) 
 
         const {afterPost} = req.body
 
-        const after:BlogPostDate = [q.Date(afterPost[0]) as any, q.Ref(q.Collection('blogPosts'), afterPost[1]) as any]
+        const after = afterPost
 
         const posts = await loadMoreBlogPosts(after)
 

@@ -18,7 +18,7 @@ interface Props {
 
 export default function TimePeriods({timePeriods, authors, books}:Props) {
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
 
     return (
         <>

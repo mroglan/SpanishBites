@@ -1,11 +1,11 @@
-import {query as q} from 'faunadb'
+
 
 export interface Ref {
-    ref: typeof q.Collection;
+    ref: string;
     id: string;
 }
 
-export type FaunaDate = typeof q.Date;
+export type FaunaDate = string;
 
 export interface Event {
     title: string;
@@ -55,7 +55,7 @@ export interface Author {
     birthDate: string;
     deathDate: string;
     image: string;
-    detailedInfo?: string; // PREMIUM ONLY
+    detailedInfo?: string;
 }
 
 export interface DBUnpopulatedAuthor {
@@ -114,7 +114,7 @@ export interface Book {
     title: string;
     desc: string;
     image: string;
-    detailedInfo: string; // PREMIUM ONLY
+    detailedInfo: string;
 }
 
 export interface DBUnpopulatedBook {
@@ -180,9 +180,9 @@ interface Passage {
     desc: string;
     englishText: string;
     spanishText: string;
-    commentary?: string; // PREMIUM ONLY
+    commentary?: string;
     vocab: VocabWord[];
-    annotations?: string; // PREMIUM ONLY
+    annotations?: string;
 }
 
 export interface DBPassage {
@@ -233,7 +233,6 @@ export interface User {
     password: string;
     isAdmin: boolean;
     isVerified: boolean;
-    premiumExpiration: string;
     previews: GeneralItem[];
     recentlyViewed: GeneralItem[];
     image?: UserImage;
@@ -255,7 +254,6 @@ export interface ClientCookieUser {
     username: string;
     name: string;
     email: string;
-    premiumExpiration: string;
     previews: GeneralItem[];
     image: UserImage;
     _id: string;
@@ -342,26 +340,6 @@ export interface DBPasswordResetToken {
 }
 
 export interface OrganizedDBPasswordResetToken extends PasswordResetToken {
-    _id: string;
-}
-
-
-export interface ClubEvent {
-    bookName: string;
-    bookAuthor: string;
-    bookDesc: string;
-    bookImage: string;
-    month: string;
-    year: string;
-    posts: Ref[];
-    meetings: {date: string; users: Ref[]}[];
-}
-
-export interface OrganizedDBClubEvent extends ClubEvent {
-    _id: string;
-}
-
-export interface ClientClubEvent extends ClubEvent {
     _id: string;
 }
 

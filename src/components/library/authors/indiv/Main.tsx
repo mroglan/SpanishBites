@@ -9,9 +9,7 @@ import { GoldPrimaryButton, GoldSecondaryButton } from '../../../items/buttons'
 import useSWR, {mutate} from 'swr'
 import StarIcon from '@material-ui/icons/Star';
 import axios from 'axios'
-import {changeFavorites} from '../../../../utils/library'
 import TextDisplay from '../../../mui-rte/TextDisplay'
-import Preview from '../../basic/Preview'
 
 interface Props {
     author: ClientAuthor;
@@ -20,18 +18,12 @@ interface Props {
 
 export default function Main({author, user}:Props) {
 
-    const {data: favorites, isValidating}:{data?:GeneralItem[];isValidating:boolean} = useSWR('/api/favorites', {shouldRetryOnError: false})
+    const favorites = null; const isValidating = false
 
-    const {data: premiumInfo}:{data?:{detailedInfo:string}} = useSWR(`/api/authors/${author._id}/premium`, {shouldRetryOnError: false})
+    const detailedInfo = author.detailedInfo ? author : null
 
     const [loading, setLoading] = useState(false)
 
-    const changeFavStatus = async (status:boolean) => {
-        setLoading(true)
-        const newFavorites = status ? [...favorites, {id: author._id, type: 'authors'}] : favorites.filter(fav => fav.id !== author._id)
-        await changeFavorites(newFavorites)
-        setLoading(false)
-    }
 
     const isFavorite = useMemo(() => {
         if(!favorites) return false
@@ -43,9 +35,7 @@ export default function Main({author, user}:Props) {
             <div className={styles['general-info']}>
                 <div className={styles['img-container']}>
                     <img src={author.image || '/no-profile.jpg'} title={author.firstName + ' ' + author.lastName} />
-                    {favorites && isFavorite && <div className={styles.star}> 
-                        <StarIcon fontSize="large" />
-                    </div>}
+
                 </div>
                 <div className={styles['content-container']}>
                     <Paper elevation={3}>
@@ -68,18 +58,7 @@ export default function Main({author, user}:Props) {
                                 </Typography>
                             </Box>
                             <Divider />
-                            {favorites && <>
-                                <Box py={2}>
-                                    {isFavorite ? <div>
-                                        <GoldSecondaryButton disabled={loading} onClick={() => changeFavStatus(false)}>
-                                            Remove from Favorites
-                                        </GoldSecondaryButton>
-                                    </div> : <GoldSecondaryButton disabled={loading} onClick={() => changeFavStatus(true)}>
-                                        Add to Favorites
-                                    </GoldSecondaryButton>}
-                                </Box>
-                                <Divider />
-                            </>}
+
                             <Box pt={2}>
                                 <div className={styles['author-grid-container']}>
                                     <div>
@@ -135,12 +114,10 @@ export default function Main({author, user}:Props) {
                             </Box>
                         </Box>
                     </Paper>
-                    {!premiumInfo && <Box mt={2} mx="auto" maxWidth={500}>
-                        <Preview user={user} type="author" id={author._id}/>
-                    </Box>}
+
                 </div>
             </div>
-            {premiumInfo && <Box mt={3}>
+            {detailedInfo && <Box mt={3}>
                 <div className={styles['detailed-info']}>
                     <Paper elevation={3}>
                         <Box px={3} py={3}>
@@ -150,7 +127,7 @@ export default function Main({author, user}:Props) {
                                 </Typography>
                             </Box>
                             <Box ml={2} maxWidth={600}>
-                                <TextDisplay text={premiumInfo.detailedInfo} />
+                                <TextDisplay text={detailedInfo.detailedInfo} />
                             </Box>
                         </Box>
                     </Paper>

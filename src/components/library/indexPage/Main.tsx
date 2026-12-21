@@ -44,7 +44,7 @@ export function Loading() {
 
 export default function Main({items:libraryItems, query, settings:initialSettings}:Props) {
 
-    const {data: favorites, isValidating}:{data?:GeneralItem[];isValidating:boolean} = useSWR('/api/favorites', {shouldRetryOnError: false})
+    const favorites = null; const isValidating = false
 
     const [displayItems, setDisplayItems] = useState([])
 

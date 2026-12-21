@@ -22,7 +22,7 @@ export default function BlogPost({post}:Props) {
         return <BlogPostNotFound />
     }
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
 
     return (
         <>

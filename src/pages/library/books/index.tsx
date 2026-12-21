@@ -14,7 +14,7 @@ interface Props {
 
 export default function Books({books}:Props) {
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
 
     return (
         <>

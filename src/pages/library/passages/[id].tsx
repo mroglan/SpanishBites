@@ -1,7 +1,6 @@
+import {collection} from '../../../utils/content'
 import React from 'react'
 import {GetStaticPaths, GetStaticProps, GetStaticPropsContext} from 'next'
-import {client} from '../../../database/fauna-db'
-import {query as q} from 'faunadb'
 import {DBPassage, FullyPopulatedClientPassage} from '../../../database/dbInterfaces'
 import {getPassage} from '../../../utils/passages'
 import useSWR from 'swr'
@@ -23,17 +22,8 @@ export default function Passage({passage}:Props) {
         return <ResourceNotFound />
     }
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
 
-    if(user) {
-        axios({
-            method: 'POST',
-            url: '/api/auth/userinfo/add-recently-viewed',
-            data: {
-                item: {id: passage._id, type: 'passages'}
-            }
-        })
-    }
 
     return (
         <>
@@ -69,13 +59,4 @@ export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) =
     }
 }
 
-export const getStaticPaths:GetStaticPaths = async () => {
-
-    const passages:any = await client.query(
-        q.Paginate(q.Match(q.Index('all_passages')))
-    )
-
-    const paths = passages.data.map(passage => ({params: {id: passage.id}}))
-
-    return {fallback: true, paths}
-}
+export const getStaticPaths:GetStaticPaths = async () => ({paths: collection('passages').map(r => ({params: {id: r._id}})), fallback: false})

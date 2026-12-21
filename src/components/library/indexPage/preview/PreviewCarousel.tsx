@@ -33,39 +33,12 @@ export default memo(function PreviewCarousel({item, closePreview}:Props) {
         setMarked(isFavorite)
     }, [item, favorites])
 
-    const changeFavoriteStatus = async (status:boolean) => {
-        if(!favorites) return
-        setMarked(status)
-        let newFavorites = []
-        if(status) {
-            newFavorites = [...favorites, {id: item._id, type: item.type}]
-        } else {
-            newFavorites = favorites.filter(fav => fav.id !== item._id)
-        }
-        try {
-            await axios({
-                method: 'POST',
-                url: '/api/favorites',
-                data: {
-                    operation: 'update-favorites',
-                    favorites: newFavorites
-                }
-            })
-        } catch(e) {}
-        mutate('/api/favorites')
-    }
 
     return (
         <div className={styles['preview-root']}>
             <div className={styles['preview-content']}>
                 <div className={styles['preview-visit-container']}>
-                    {favorites && <Tooltip title={marked ? 'Remove Favorite' : 'Add Favorite'}>
-                        {marked ? <GoldPrimaryIconButton onClick={() => changeFavoriteStatus(false)}>
-                            <StarIcon />
-                        </GoldPrimaryIconButton> : <GoldPrimaryIconButton onClick={() => changeFavoriteStatus(true)}>
-                            <StarBorderIcon />
-                        </GoldPrimaryIconButton>}
-                    </Tooltip>}
+
                 </div>
                 {item.type === 'author' ? <AuthorPreview author={item} /> : 
                 item.type === 'book' ? <BookPreview book={item} /> : 

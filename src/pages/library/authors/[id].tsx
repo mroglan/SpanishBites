@@ -1,7 +1,6 @@
+import {collection} from '../../../utils/content'
 import { GetStaticPaths, GetStaticProps } from "next";
 import {DBAuthor, ClientAuthor} from '../../../database/dbInterfaces'
-import {client} from '../../../database/fauna-db'
-import {query as q} from 'faunadb'
 import useSWR from 'swr'
 import {getAuthor} from '../../../utils/authors'
 import Head from 'next/head'
@@ -26,17 +25,8 @@ export default function Author({author}:Props) {
         return <ResourceNotFound />
     }
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
 
-    if(user) {
-        axios({
-            method: 'POST',
-            url: '/api/auth/userinfo/add-recently-viewed',
-            data: {
-                item: {id: author._id, type: 'authors'}
-            }
-        })
-    }
 
     return (
         <>
@@ -71,16 +61,4 @@ export const getStaticProps:GetStaticProps = async (ctx) => {
     }
 }
 
-export const getStaticPaths:GetStaticPaths = async() => {
-
-    const authors:any = await client.query(
-        q.Paginate(q.Match(q.Index('all_authors')))
-    )
-
-    const paths = authors.data.map(author => ({params: {id: author.id}}))
-
-    return {
-        fallback: true,
-        paths
-    }
-}
+export const getStaticPaths:GetStaticPaths = async () => ({paths: collection('authors').map(r => ({params: {id: r._id}})), fallback: false})

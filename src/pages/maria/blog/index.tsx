@@ -10,7 +10,7 @@ import Main from '../../../components/maria/blog/indexPage/Main'
 
 export default function Blog({posts}) {
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
 
     return (
         <>

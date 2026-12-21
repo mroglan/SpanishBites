@@ -6,9 +6,8 @@ import {SecondaryLink} from '../../../items/links'
 import TextDisplay from '../../../mui-rte/TextDisplay'
 import {ClientCookieUser, FullyPopulatedClientPassage, GeneralItem} from '../../../../database/dbInterfaces'
 import PassageDisplay from './PassageDisplay'
-import PremiumDisplay from './PremiumDisplay'
+import AnalysisDisplay from './AnalysisDisplay'
 import useSWR from 'swr'
-import {changeFavorites} from '../../../../utils/library'
 import {GoldSecondaryButton} from '../../../items/buttons'
 
 interface Props {
@@ -20,18 +19,12 @@ export default function Main({passage, user}:Props) {
 
     const authors:any[] = passage.authors
 
-    const {data: favorites, isValidating}:{data?:GeneralItem[];isValidating:boolean} = useSWR('/api/favorites', {shouldRetryOnError: false})
+    const favorites = null; const isValidating = false
 
-    const {data:premiumInfo}:{data?:{annotations:string;commentary:string;}} = useSWR(`/api/passages/${passage._id}/premium`, {shouldRetryOnError: false})
+    const resourceInfo = passage
 
     const [loading, setLoading] = useState(false)
 
-    const changeFavStatus = async (status:boolean) => {
-        setLoading(true)
-        const newFavorites = status ? [...favorites, {id: passage._id, type: 'authors'}] : favorites.filter(fav => fav.id !== passage._id)
-        await changeFavorites(newFavorites)
-        setLoading(false)
-    }
 
     const isFavorite = useMemo(() => {
         if(!favorites) return false
@@ -76,17 +69,7 @@ export default function Main({passage, user}:Props) {
                         {passage.desc}
                     </Typography>
                 </Box>
-                {favorites && <>
-                    <Box py={2}>
-                        {isFavorite ? <div>
-                            <GoldSecondaryButton disabled={loading} onClick={() => changeFavStatus(false)}>
-                                Remove from Favorites
-                            </GoldSecondaryButton>
-                        </div> : <GoldSecondaryButton disabled={loading} onClick={() => changeFavStatus(true)}>
-                            Add to Favorites
-                        </GoldSecondaryButton>}
-                    </Box>
-                </>}
+
             </div>
             <div className={styles['passage-content']}>
                 <div className={styles['passage-text-container']}>
@@ -94,7 +77,7 @@ export default function Main({passage, user}:Props) {
                         <PassageDisplay englishText={passage.englishText} spanishText={passage.spanishText} vocab={passage.vocab} />
                     </Box>
                 </div>
-                <PremiumDisplay info={premiumInfo} user={user} passageId={passage._id}/>
+                <AnalysisDisplay info={resourceInfo} user={user} passageId={passage._id}/>
             </div>
         </div>
     )

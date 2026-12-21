@@ -8,7 +8,6 @@ import { ClientBook, GeneralItem } from '../../../../database/dbInterfaces'
 import { GoldPrimaryButton, GoldSecondaryButton } from '../../../items/buttons'
 import useSWR, {mutate} from 'swr'
 import StarIcon from '@material-ui/icons/Star';
-import {changeFavorites} from '../../../../utils/library'
 
 interface Props {
     book: ClientBook;
@@ -16,16 +15,10 @@ interface Props {
 
 export default function Main({book}:Props) {
 
-    const {data: favorites, isValidating}:{data?:GeneralItem[];isValidating:boolean} = useSWR('/api/favorites', {shouldRetryOnError: false})
+    const favorites = null; const isValidating = false
 
     const [loading, setLoading] = useState(false)
 
-    const changeFavStatus = async (status:boolean) => {
-        setLoading(true)
-        const newFavorites = status ? [...favorites, {id: book._id, type: 'books'}] : favorites.filter(fav => fav.id !== book._id)
-        await changeFavorites(newFavorites)
-        setLoading(false)
-    }
 
     const isFavorite = useMemo(() => {
         if(!favorites) return false
@@ -36,9 +29,7 @@ export default function Main({book}:Props) {
         <>
             <div className={styles['img-container']}>
                 <img src={book.image || '/no-profile.jpg'} title={book.title} />
-                {favorites && isFavorite && <div className={styles.star}> 
-                    <StarIcon fontSize="large" />
-                </div>}
+
             </div>
             <div className={styles['content-container']}>
                 <Paper elevation={3}>
@@ -64,18 +55,7 @@ export default function Main({book}:Props) {
                         </Box>
                     </Box>
                     <Divider />
-                    {favorites && <>
-                        <Box py={2} px={3}>
-                            {isFavorite ? <div>
-                                <GoldSecondaryButton disabled={loading} onClick={() => changeFavStatus(false)}>
-                                    Remove from Favorites
-                                </GoldSecondaryButton>
-                            </div> : <GoldSecondaryButton disabled={loading} onClick={() => changeFavStatus(true)}>
-                                Add to Favorites
-                            </GoldSecondaryButton>}
-                        </Box>
-                        <Divider />
-                    </>}
+
                     <Box px={3} pt={2}>
                         <Box>
                             <Typography variant="h6">

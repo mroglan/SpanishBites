@@ -8,7 +8,7 @@ import Main from '../../../components/maria/about/Main'
 
 export default function AboutMaria() {
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
 
     return (
         <>

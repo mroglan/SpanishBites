@@ -36,7 +36,7 @@ export const initialSettings = {
 
 export default function Library({items}:Props) {
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
     
     return (
         <>

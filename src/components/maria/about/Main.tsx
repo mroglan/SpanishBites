@@ -63,12 +63,12 @@ export default function Main() {
                             </Box>
                             <Box>
                                 <Typography variant="body1" gutterBottom>
-                                    The Site contains a curated chronology to better understand the context in which the literary works were created. There is an extensive index of the most relevant authors of Spanish literature, along with an ever-growing pool of extracts from its literary works. Given that Literature is an art, it is my belief that the student contact with the precise text is key to appreciate their understanding and hopefully grow their love both for the language and its literature. Additional features, such as the blog and the monthly book club are intended to create an atmosphere of community of learning and provide continuous opportunities for engagement.
+                                    The Site contains a curated chronology to better understand the context in which the literary works were created. There is an extensive index of the most relevant authors of Spanish literature, along with an ever-growing pool of extracts from its literary works. Given that Literature is an art, it is my belief that the student contact with the precise text is key to appreciate their understanding and hopefully grow their love both for the language and its literature. The blog provides further opportunities to explore Spanish literature and engage with its ideas.
                                 </Typography>
                             </Box>
                             <Box>
                                 <Typography variant="body1" gutterBottom>
-                                    For the more ambitious learner, there is a premium section to study real extracts of literature extensively commented and annotated for a better comprehension of its content. It is the purpose of this Site to constitute a platform for the motivated Spanish learner to reach a level of understanding that permits the gradual increased mastery of the Spanish language through the ever-expanding world of Spanish literature. 
+                                    For the more ambitious learner, the library offers resources to study real extracts of literature extensively commented and annotated for a better comprehension of its content. It is the purpose of this Site to constitute a platform for the motivated Spanish learner to reach a level of understanding that permits the gradual increased mastery of the Spanish language through the ever-expanding world of Spanish literature.
                                 </Typography>
                             </Box>
                         </Grid>

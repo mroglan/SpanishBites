@@ -4,11 +4,9 @@ import {Box, Typography, Grid, Divider, Paper, Drawer, List, ListItem} from '@ma
 import {makeStyles} from '@material-ui/core/styles'
 import Link from 'next/link'
 import styles from '../../styles/Header.module.css'
-import UserNavDropdown from './UserNavDropdown'
 import {BlueDenseButton, BluePrimaryIconButton} from '../items/buttons'
 import MenuIcon from '@material-ui/icons/Menu';
 import Router from 'next/router'
-import {logout} from '../../utils/auth'
 
 interface Props {
     bg: string;
@@ -17,9 +15,8 @@ interface Props {
 
 const navItems = [
     {name: 'About', link: '/about'},
-    {name: 'Book Club', link: '/bookclub'},
     {name: 'Library', link: '/library'},
-    {name: 'Premium', link: '/premium'}
+
 ]
 
 function HeaderContent({user, bg}) {
@@ -64,19 +61,7 @@ function HeaderContent({user, bg}) {
                                 </Link>
                             </Grid>
                         ))}
-                        {user ? <Grid item>
-                            <UserNavDropdown user={user} />
-                        </Grid> : <Grid style={{marginLeft: '1rem'}} item>
-                            <Link href="/login">
-                                <a>
-                                    <BlueDenseButton>
-                                        <Typography variant="body1">
-                                            Sign in
-                                        </Typography>
-                                    </BlueDenseButton>
-                                </a>
-                            </Link>
-                        </Grid>}
+
                     </Grid>
                 </Grid>
                 <Grid className={styles['small-screen-content']} item>
@@ -96,30 +81,7 @@ function HeaderContent({user, bg}) {
                         </ListItem>
                     ))}
                     <Divider style={{margin: '.5rem 0'}} />
-                        {user ? <>
-                            <ListItem button onClick={() => redirectTo('/dashboard')}>
-                                <Typography color="primary" variant="h6">
-                                    Dashboard
-                                </Typography>
-                            </ListItem>
-                            <ListItem button onClick={() => redirectTo('/profile')}>
-                                <Typography color="primary" variant="h6">
-                                    My Profile
-                                </Typography>
-                            </ListItem>
-                            <Divider style={{margin: '.5rem 0'}} />
-                            <ListItem button onClick={() => logout()}>
-                                <Typography className={styles.link} variant="h6">
-                                    Logout
-                                </Typography>
-                            </ListItem>
-                        </> : <ListItem>
-                            <BlueDenseButton onClick={() => redirectTo('/login')}>
-                                <Typography variant="body1">
-                                    Sign in
-                                </Typography>
-                            </BlueDenseButton>
-                        </ListItem>}
+
                 </List>
             </Drawer>
         </Box>

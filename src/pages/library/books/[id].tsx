@@ -1,7 +1,6 @@
+import {collection} from '../../../utils/content'
 import { GetStaticPaths, GetStaticProps, GetStaticPropsContext } from "next";
 import {DBBook, ClientBook} from '../../../database/dbInterfaces'
-import {client} from '../../../database/fauna-db'
-import {query as q} from 'faunadb'
 import useSWR from 'swr'
 import axios from 'axios'
 import {getBook} from '../../../utils/books'
@@ -27,17 +26,8 @@ export default function Book({book}:Props) {
         return <ResourceNotFound />
     }
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
 
-    if(user) {
-        axios({
-            method: 'POST',
-            url: '/api/auth/userinfo/add-recently-viewed',
-            data: {
-                item: {id: book._id, type: 'books'}
-            }
-        })
-    }
 
     return (
         <>
@@ -67,16 +57,4 @@ export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) =
     return {props: {book: JSON.parse(JSON.stringify(book || {}))}, revalidate: 1800}
 }
 
-export const getStaticPaths:GetStaticPaths = async () => {
-
-    const books:any = await client.query(
-        q.Paginate(q.Match(q.Index('all_books')))
-    )
-
-    const paths = books.data.map(book => ({params: {id: book.id}}))
-
-    return {
-        fallback: true,
-        paths
-    }
-}
+export const getStaticPaths:GetStaticPaths = async () => ({paths: collection('books').map(r => ({params: {id: r._id}})), fallback: false})

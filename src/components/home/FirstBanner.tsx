@@ -33,11 +33,11 @@ export default function Banner() {
                         <Box mt={3}>
                             <Grid container spacing={3} justify="center">
                                 <Grid item>
-                                    <Link href="/signup">
+                                    <Link href="/library">
                                         <a className={styles.link}>
                                             <BluePrimaryButton variant="contained">
                                                 <Typography variant="body1" color="inherit">
-                                                    Create an Account
+                                                    Explore the Library
                                                 </Typography>
                                             </BluePrimaryButton>
                                         </a>

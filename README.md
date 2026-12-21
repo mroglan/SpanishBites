@@ -1,30 +1,37 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Spanish Bites
 
-## Getting Started
+The `revamp2026` branch serves the recovered educational content without Fauna,
+accounts, or paid access. Contact uses an email link.
 
-First, run the development server:
+## Local preview
 
-```bash
-npm run dev
-# or
-yarn dev
+This legacy Next.js 10 application currently requires Node 14 for its existing
+build tooling (modern Node versions fail in the old PostCSS dependency).
+
+```sh
+npm install --legacy-peer-deps
+npm exec --yes --package=node@14 -- node node_modules/next/dist/bin/next dev --hostname 127.0.0.1
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. No database or payment credentials are needed.
+This old runtime is for local preview; dependency modernization is still needed
+before a production launch.
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## Content
 
-## Learn More
+`src/utils/content.ts` reads `data-recovered/collections/*.json` on the server.
+Those recovered files must be present locally. Author biographies also use
+surviving details embedded in recovered book records. All available detail is
+public. The first recovered bite is featured; no historical daily schedule is
+implied.
 
-To learn more about Next.js, take a look at the following resources:
+This is a temporary adapter, not the Markdown migration. Next, content will move
+to Markdown with frontmatter and readable slugs, with library listings and detail
+pages sharing the same source records. The Drive archive is not imported yet.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Checks
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/import?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+```sh
+npx tsc --noEmit
+npm test -- --runInBand
+```

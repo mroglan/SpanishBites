@@ -1,7 +1,6 @@
+import {collection} from '../../../utils/content'
 import { GetStaticPaths, GetStaticProps, GetStaticPropsContext } from "next";
 import {DBTimePeriod, ClientTimePeriod} from '../../../database/dbInterfaces'
-import {client} from '../../../database/fauna-db'
-import {query as q} from 'faunadb'
 import useSWR from 'swr'
 import {getTimePeriod} from '../../../utils/timePeriods'
 import Head from 'next/head'
@@ -24,7 +23,7 @@ export default function TimePeriod({timePeriod}:Props) {
         return <ResourceNotFound />
     }
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
+    const user = null
 
     return (
         <>
@@ -65,16 +64,4 @@ export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) =
     }
 }
 
-export const getStaticPaths:GetStaticPaths = async () => {
-
-    const periods:any = await client.query(
-        q.Paginate(q.Match(q.Index('all_timePeriods')))
-    )
-
-    const paths = periods.data.map(period => ({params: {id: period.id}}))
-
-    return {
-        fallback: true,
-        paths
-    }
-}
+export const getStaticPaths:GetStaticPaths = async () => ({paths: collection('timePeriods').map(r => ({params: {id: r._id}})), fallback: false})
