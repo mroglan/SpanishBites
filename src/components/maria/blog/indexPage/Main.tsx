@@ -61,7 +61,7 @@ export default function Main({posts:dbPosts}:Props) {
                 <Box mx="auto" maxWidth={800} mt={1} className={styles['post-list-container']}>
                     <div>
                         {posts.map((post, i) => (
-                            <Link key={i} href="/maria/blog/[date]" as={`/maria/blog/${post.releaseDate}`}>
+                            <Link key={i} href="/maria/blog/[date]" as={`/maria/blog/${post._id}`}>
                                 <a>
                                     <Box style={{cursor: 'pointer'}} my={3}>
                                         <animated.div data-testid="post-container" 

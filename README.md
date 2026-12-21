@@ -19,15 +19,10 @@ before a production launch.
 
 ## Content
 
-`src/utils/content.ts` reads `data-recovered/collections/*.json` on the server.
-Those recovered files must be present locally. Author biographies also use
-surviving details embedded in recovered book records. All available detail is
-public. The first recovered bite is featured; no historical daily schedule is
-implied.
-
-This is a temporary adapter, not the Markdown migration. Next, content will move
-to Markdown with frontmatter and readable slugs, with library listings and detail
-pages sharing the same source records. The Drive archive is not imported yet.
+Content lives in `content/**/*.md`, with YAML frontmatter and slug references.
+The library and individual pages share those files. See [the editing guide](content/README.md)
+and [migration notes](docs/content-migration.md). The recovered JSON and Drive
+archive are no longer runtime dependencies; Drive documents have not yet been imported.
 
 ## Checks
 

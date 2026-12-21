@@ -1,6 +1,6 @@
 import { GetStaticPaths, GetStaticPathsContext, GetStaticProps, GetStaticPropsContext } from 'next'
 import React, {useEffect} from 'react'
-import { getPostDatesForCurrentYear, getPostFromReleaseDate } from '../../../../utils/blog'
+import { getPostSlugs, getPost } from '../../../../utils/blog'
 import {useRouter} from 'next/router'
 import BlogPostNotFound from '../../../../components/error/BlogPostNotFound'
 import useSWR from 'swr'
@@ -50,9 +50,9 @@ export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) =
 
         const date = ctx.params.date as string
 
-        if(dayjs().diff(dayjs(date)) < 0) throw 'the future is not now'
 
-        const post = await getPostFromReleaseDate(date)
+
+        const post = await getPost(date)
 
         return {props: {post}, revalidate: 1800}
     } catch(e) {
@@ -62,11 +62,11 @@ export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) =
 
 export const getStaticPaths:GetStaticPaths = async () => {
 
-    const dates = await getPostDatesForCurrentYear()
+    const dates = await getPostSlugs()
 
     const paths = dates.map(date => ({
         params: {date}
     }))
 
-    return {paths, fallback: true}
+    return {paths, fallback: false}
 }

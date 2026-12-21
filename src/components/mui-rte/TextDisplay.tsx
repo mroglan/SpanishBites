@@ -1,44 +1,12 @@
 import React from 'react'
-import MUIRichTextEditor from 'mui-rte'
-import {Box, createMuiTheme, NoSsr, ThemeProvider} from '@material-ui/core'
+import ReactMarkdown from 'react-markdown'
+import {Box} from '@material-ui/core'
+import styles from '../../styles/Markdown.module.css'
 
-interface Props {
-    text: string;
-}
-
+interface Props { text: string }
 export default function TextDisplay({text}:Props) {
-
-    return (
-        <Box>
-            <NoSsr>
-                <MUIRichTextEditor defaultValue={text} controls={[]} readOnly />
-            </NoSsr>
-        </Box>
-    )
+    return <div className={styles.content}><ReactMarkdown source={text || ''} /></div>
 }
-
-const bookDescTheme = createMuiTheme()
-
-Object.assign(bookDescTheme, {
-    overrides: {
-        MUIRichTextEditor: {
-            editorContainer: {
-                fontSize: '20px',
-                lineHeight: 2
-            }
-        }
-    }
-})
-
 export function BookDescTextDisplay({text}:Props) {
-
-    return (
-        <ThemeProvider theme={bookDescTheme}>
-            <Box>
-                <NoSsr>
-                    <MUIRichTextEditor defaultValue={text} controls={[]} readOnly />
-                </NoSsr>
-            </Box>
-        </ThemeProvider>
-    )
+    return <Box fontSize={20} lineHeight={2}><TextDisplay text={text} /></Box>
 }

@@ -1,0 +1,266 @@
+---
+desc: >-
+  Don Juan goes with his lackey Catalinón to a dinner date with the ghost of Don Gonzalo, in the
+  cemetery. After the nauseating meal a discussion ensues and don Juan is led to the grave by the
+  specter of Don Gonzalo, in satisfaction of divine justice for don Juan's wicked acts.
+book: el-burlador-de-sevilla-1616
+vocab:
+  - term: espantes
+    def: get scared
+  - term: cobarde
+    def: coward
+  - term: huiste
+    def: you run away
+  - term: convidarte
+    def: invite you
+  - term: 'es menester '
+    def: 'it is necessary '
+  - term: repliques
+    def: respond
+  - term: manjares
+    def: delicacies
+  - term: guisadillo
+    def: little stew
+  - term: absuelva
+    def: absolve
+name: Jornada III "El burlador de Sevilla"
+authors:
+  - tirso-molina
+---
+
+<!-- field: spanishText -->
+
+\[…\]  
+(Sale D. GONZALO como de antes, y encuéntrase con ellos.)  
+  
+D. JUAN ¿Quién va?  
+D. GONZALO Yo soy.  
+CATALINÓN ¡Muerto estoy!  
+D. GONZALO El muerto soy; no te espantes.  
+No entendí que me cumplieras la palabra,  
+según haces de todos burla.  
+D. JUAN ¿Me tienes en opinión de cobarde?  
+D. GONZALO Sí; que aquella noche huiste  
+de mí cuando me mataste.  
+D. JUAN Huí de ser conocido;  
+mas ya me tienes delante.  
+Di presto lo que me quieres.  
+D. GONZALO Quiero a cenar convidarte.  
+CATALINÓN Aquí excusamos la cena;  
+que toda ha de ser fiambre,  
+pues no parece cocina.  
+D. JUAN Cenemos.  
+D. GONZALO Para cenar es menester  
+que levantes esa tumba.  
+D. JUAN Y si te importa,  
+levantaré esos pilares.  
+D. GONZALO Valiente estás.  
+D. JUAN Tengo brío y corazón en las carnes.  
+CATALINÓN Mesa de Guinea es ésta.  
+Pues, ¿no hay por allá quien lave?  
+D. GONZALO Siéntate.  
+D. JUAN ¿Adónde?  
+CATALINÓN Con sillas vienen ya  
+dos negros pajes.  
+(Entran dos enlutados con dos sillas.)  
+¿También acá se usan lutos  
+y bayeticas de Flandes?  
+D. JUAN Siéntate tú.  
+CATALINÓN Yo, señor,  
+he merendado esta tarde.  
+D. GONZALO No repliques.  
+CATALINÓN No replico.  
+(¡Dios en paz desto me saque!)  
+¿Qué plato es éste, señor?  
+D. GONZALO Este plato es de alacranes  
+y víboras.  
+CATALINÓN ¡Gentil plato!  
+D. GONZALO Estos son nuestros manjares.  
+¿No comes tú?  
+D. JUAN Comeré,  
+si me dieses áspid y áspides  
+cuantos el infierno tiene.  
+D. GONZALO También quiero que te canten.  
+CATALINÓN ¿Qué vino beben acá?  
+D. GONZALO Pruébalo.  
+CATALINÓN Hiel y vinagre  
+es este vino.  
+D. GONZALO Este vino  
+exprimen nuestros lagares.  
+  
+(Cantan:)  
+*Adviertan los que de Dios*  
+*juzgan los castigos grandes,*  
+*que no hay plazo que no llegue*  
+*ni deuda que no se pague.*  
+  
+CATALINÓN ¡Malo es esto, vive Cristo!,  
+que he entendido este romance,  
+y que con nosotros habla.  
+D. JUAN Un yelo el pecho me parte.  
+  
+(Cantan:)  
+*Mientras en el mundo viva,*  
+*no es justo que diga nadie,*  
+*«¡Qué largo me lo fiáis!»,*  
+*siendo tan breve el cobrarse.*  
+  
+CATALINÓN ¿De qué es este guisadillo?  
+D. GONZALO De uñas.  
+CATALINÓN De uñas de sastre  
+será, si es guisado de uñas.  
+D. JUAN Ya he cenado;  
+haz que levanten la mesa.  
+D. GONZALO Dame esa mano;  
+no temas, la mano dame.  
+D. JUAN ¿Eso dices? ¿Yo temor?  
+¡Qué me abraso! ¡No me abrases  
+con tu fuego!  
+D. GONZALO Este es poco  
+para el fuego que buscaste.  
+Las maravillas de Dios  
+son, don Juan, investigables,  
+y así quiere que tus culpas  
+a manos de un muerto pagues;  
+y si pagas desta suerte  
+ésta es justicia de Dios:  
+«Quien tal hace, que tal pague».  
+D. JUAN ¡Qué me abraso! ¡No me aprietes!  
+Con la daga he de matarte.  
+Mas ¡ay! que me canso en vano  
+de tirar golpes al aire.  
+A tu hija no ofendí,  
+que vio mis engaños antes.  
+D. GONZALO No importa,  
+que ya pusiste tu intento.  
+D. JUAN Deja que llame  
+quien me confiese y absuelva.  
+D. GONZALO No hay lugar;  
+ya acuerdas tarde.  
+D. JUAN ¡Que me quemo!  
+¡Que me abraso!  
+¡Muerto soy!  
+(Cae muerto.)  
+\[…\]
+
+<!-- field: englishText -->
+
+\[…\]  
+  
+(D. GONZALO exits as before, and meets them.)  
+   
+D. JUAN Who goes?  
+D. GONZALO I am.  
+CATALINON  I am dead!  
+D. GONZALO I am the dead; do not get scared.  
+I did not understand   
+that you kept your word to me,  
+as you make fun of everyone.  
+D. JUAN Do you think me a coward?  
+D. GONZALO Yes; that you ran away  
+of me that night when you killed me.  
+D. JUAN I fled not to  be recognized;  
+but you already have me in front of you.  
+Tell me what do you want from me.  
+D. GONZALO I want to invite you to dinner.  
+CATALINÓN Here we excuse dinner;  
+since everything here is stiff,  
+and it comes not from a kitchen.  
+  
+D. JUAN Let's have dinner.  
+D. GONZALO For dinner it is necessary  
+for you to raise that grave.  
+D. JUAN And if you want,  
+I will even raise those pillars.  
+D. GONZALO You are brave.  
+D. JUAN I have verve and heart in flesh.  
+CATALINÓN Mesa de Guinea is this.  
+Well, isn't there anyone who can wash?  
+D. GONZALO Sit down.  
+D. JUAN Where?  
+CATALINÓN With chairs they already come  
+two black pages.  
+ (Enter two mourning people with two chairs.)  
+ Are mournings used here too  
+and little bayonets from Flanders?  
+D. JUAN Sit down.  
+CATALINON I, sir,  
+I had a snack this afternoon.  
+D. GONZALO Don't reply.  
+CATALINON I did not reply.  
+(God in peace from this get me out!)  
+What dish is this, sir?  
+D. GONZALO This dish is made with scorpions  
+and vipers.  
+CATALINÓN Gentle plate!  
+D. GONZALO These are our delicacies.  
+Don't you eat?  
+D. JUAN I will eat,  
+even if you give me asp and asps  
+as many as there are in hell.  
+D. GONZALO I also want them to sing to you.  
+CATALINÓN What wine do you drink here?  
+D. GONZALO Try it.  
+CATALINON Gall and vinegar  
+is this wine.  
+D. GONZALO This wine  
+squeeze our wineries.  
+  
+ (They sing:)  
+Let those  who judge of God   
+punishments to be great,  
+that there is no deadline that does not arrive  
+nor debt that is not paid.  
+  
+CATALINÓN This is bad, Christ lives!  
+that I have understood this romance,  
+and that it talks to us.  
+D. JUAN Ice my chest breaks.  
+  
+ (They sing:)  
+As long as one lives in the world,  
+It's not fair for anyone to say  
+"How long do you resent me!"  
+being so brief the compensation.  
+  
+CATALINÓN What is this stew made of?  
+D. GONZALO Of nails.  
+CATALINON Nails from a taylor  
+it will be, if it is nail stew.  
+D. JUAN I've already had dinner;  
+have them clear the table.  
+D. GONZALO Give me that hand;  
+do not fear, give me your hand.  
+D. JUAN You say that? I fear?  
+What burns me! Don't hug me  
+with your fire!  
+D. GONZALO This is little  
+for the fire you sought.  
+God's wonders  
+are, don Juan, searchable,  
+and so he wants you to pay for your guilt  
+at the hands of a dead person;  
+and if you pay this way  
+this is God's justice:  
+"Whoever does damage,  shall pay for it".  
+D. JUAN I'm in flames! Don't squeeze me!  
+I have to kill you with the dagger.  
+But oh! that I get tired in vain  
+to throw blows to the air.  
+I did not offend your daughter,  
+she saw my deceptions beforehand.  
+D. GONZALO It doesn't matter,  
+what mattered is your intention.  
+D. JUAN Let me call  
+somebody to confesses and acquit me.  
+D. GONZALO There is no place;  
+it's too late for repentance.  
+D. JUAN I'm burning!  
+I'm in flames!  
+I am dead!  
+ (He falls dead.)  
+\[…\]
+
+<!-- field: commentary -->
+
+
