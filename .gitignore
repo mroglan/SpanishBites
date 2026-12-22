@@ -32,3 +32,6 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# recovered fauna data (large, not source)
+/data-recovered
