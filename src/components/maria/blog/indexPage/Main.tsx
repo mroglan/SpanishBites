@@ -1,7 +1,7 @@
 import React, {useState} from 'react'
 import type { BlogPost } from '../../../../content/types'
 import styles from '../../../../styles/Blog.module.css'
-import {Box, Paper, Typography, Grid} from '@mui/material'
+import {Box, Paper, Typography, Grid, Button} from '@mui/material'
 import BlogTextDisplay from '../../../markdown/BlogTextDisplay'
 import dayjs from 'dayjs'
 import {BluePrimaryButton} from '../../../items/buttons'
@@ -66,11 +66,11 @@ export default function Main({posts:dbPosts}:Props) {
                                         New blog posts can now be found on Medium. The posts below remain here to read.
                                     </Typography>
                                 </Box>
-                                <BluePrimaryButton variant="contained" endIcon={<OpenInNewIcon />}
+                                <Button variant="contained" endIcon={<OpenInNewIcon />}
                                 href="https://medium.com/@mariacmelend" target="_blank" rel="noopener noreferrer"
-                                sx={{flexShrink: 0}}>
+                                sx={{flexShrink: 0, borderRadius: 6, px: 3, py: 2}}>
                                     Read on Medium
-                                </BluePrimaryButton>
+                                </Button>
                             </Box>
                         </Paper>
                     </Box>
