@@ -5,7 +5,7 @@ import TextDisplay from '../../../components/markdown/TextDisplay'
 
 describe('Markdown content', () => {
     it('loads all migrated records and resolves every relationship', () => {
-        const counts = {authors: 74, books: 49, passages: 56, timePeriods: 15, genres: 31, blogPosts: 11, bites: 2}
+        const counts = {authors: 74, books: 49, passages: 56, timePeriods: 15, genres: 31, blogPosts: 11, bites: 184}
         Object.entries(counts).forEach(([name, count]) => {
             const records = {authors: allAuthors, books: allBooks, passages: allPassages, timePeriods: allTimePeriods, genres: allGenres, blogPosts: allBlogPosts, bites: allBites}[name]
             expect(records).toHaveLength(count)

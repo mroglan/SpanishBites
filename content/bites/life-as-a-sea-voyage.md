@@ -1,11 +1,9 @@
 ---
 name: Life as a sea voyage
-image: ''
 work: Cancionero de Estúñiga
-dates: []
 author: Juan de Dueñas
 desc: >-
-  Life as a voyaga. According to this topic, the human being is the navigator on
+  Life as a voyage. According to this topic, the human being is the navigator on
   the sea voyage of life.
 ---
 *En altas ondas del mar*  

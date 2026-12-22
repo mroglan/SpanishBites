@@ -1,8 +1,6 @@
 ---
 name: Caesura
-image: ''
 work: ''
-dates: []
 author: José Zorrilla
 desc: >-
   Caesura is the pause that occurs inside the compound verse, dividing it into

@@ -17,7 +17,7 @@ import {parseCookies} from 'nookies'
 import { Settings } from './Settings'
 
 export const LibraryItemsContext = createContext<LibraryItems>({authors: [], books: [], timePeriods: [], genres: [], passages: [], 
-    bite: {slug: '', name: '', author: '', image: '', work: '', text: '', desc: '', dates: []}})
+    bite: {slug: '', name: '', author: '', work: '', text: '', desc: ''}})
 
 interface Props {
     items: LibraryItems;

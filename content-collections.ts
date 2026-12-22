@@ -60,7 +60,7 @@ const blogPosts = defineCollection({
 })
 const bites = defineCollection({
     name: 'bites', typeName: 'Bite', directory: 'content/bites', include: '*.md',
-    schema: z.object({name: text, author: text, image: text, work: text, desc: text, dates: z.array(text), content: text}), transform: doc => identity(doc),
+    schema: z.object({name: text, author: text, work: text, desc: text, content: text}), transform: doc => identity(doc),
     onSuccess: documents => {
         new Intl.DateTimeFormat('en-US', {timeZone: schedule.timezone})
         const available = new Set(documents.map(doc => doc._meta.path))

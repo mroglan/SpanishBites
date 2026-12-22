@@ -58,9 +58,10 @@ recovery directory, or Drive connection is required to run the website.
 
 Edit `config/bite-schedule.json`. Its `timezone` controls the calendar day; each
 `schedule` key is a `YYYY-MM-DD` date and its value is a filename slug from
-`content/bites` (without `.md`). The initial schedule alternates the two recovered
-bites every day from December 21, 2026 through December 31, 2030, including leap
-day. Replace individual entries as more bites are restored.
+`content/bites` (without `.md`). The schedule runs from December 21, 2026 through
+December 31, 2030 and cycles through every bite in a shuffled order, so no bite
+repeats until all have been shown. Most bites were imported from the author's
+original Word documents; edit or replace entries freely.
 
 Unscheduled dates show no bite. A reference to a missing bite is an error. Home
 and library pages resolve the schedule on each request, so a fresh page load
