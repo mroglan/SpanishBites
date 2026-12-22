@@ -1,9 +1,9 @@
 import React, { useMemo, useState, useRef, useEffect, memo } from 'react'
-import {useSprings, animated} from 'react-spring'
+import {useSprings, animated} from '@react-spring/web'
 import styles from '../../styles/Library.module.css'
-import ArrowBackIosIcon from '@material-ui/icons/ArrowBackIos';
-import ArrowForwardIosIcon from '@material-ui/icons/ArrowForwardIos';
-import {Grid, Typography} from '@material-ui/core'
+import ArrowBackIosIcon from '@mui/icons-material/ArrowBackIos';
+import ArrowForwardIosIcon from '@mui/icons-material/ArrowForwardIos';
+import {Grid, Typography} from '@mui/material'
 
 interface Item {
     type: string;
@@ -27,50 +27,56 @@ export const Panel = memo(({i, rows, cols, panel}:PanelProps) => {
     
     return (
         <>
-        {Array(rows).fill('').map((_, j) => (
-            <div key={j} className={styles['display-panel-row']}>
-                <div>
-                    <Grid container justify="space-around">
-                        {panel.map((item, k) => {
-                            if(k < j * cols) return
-                            if((j * cols) + cols < k + 1) return
-                            return <Grid key={k} item>
-                                <div onClick={() => item.onClick()} className={styles['display-item']}>
-                                    <img src="/library/paper.png" className={styles.paper} title="Paper"/>
-                                    <div className={styles['display-item-title']}>
-                                        <Typography variant="body1">
-                                            {item.title}
-                                        </Typography>
-                                    </div>
-                                    <div className={styles['display-item-type']}>
-                                        <Typography color="inherit" variant="body2">
-                                            {item.type.toUpperCase()}
-                                        </Typography>
-                                    </div>
-                                    {item.image && <div className={styles['display-item-img-container']}>
-                                    <img src={item.image} className={styles['display-item-image']}/>
-                                    </div>}
-                                </div>
-                            </Grid>
-                        })}
-                    </Grid>
+            {Array(rows).fill('').map((_, j) => (
+                <div key={j} className={styles['display-panel-row']}>
+                    <div>
+                        <Grid container sx={{
+                            justifyContent: "space-around"
+                        }}>
+                            {panel.map((item, k) => {
+                                if(k < j * cols) return
+                                if((j * cols) + cols < k + 1) return
+                                return (
+                                    <Grid key={k}>
+                                        <div onClick={() => item.onClick()} className={styles['display-item']}>
+                                            <img src="/library/paper.png" className={styles.paper} title="Paper"/>
+                                            <div className={styles['display-item-title']}>
+                                                <Typography variant="body1">
+                                                    {item.title}
+                                                </Typography>
+                                            </div>
+                                            <div className={styles['display-item-type']}>
+                                                <Typography variant="body2" sx={{
+                                                    color: "inherit"
+                                                }}>
+                                                    {item.type.toUpperCase()}
+                                                </Typography>
+                                            </div>
+                                            {item.image && <div className={styles['display-item-img-container']}>
+                                            <img src={item.image} className={styles['display-item-image']}/>
+                                            </div>}
+                                        </div>
+                                    </Grid>
+                                );
+                            })}
+                        </Grid>
+                    </div>
+                    <div />
                 </div>
-                <div />
-            </div>
-        ))}
+            ))}
         </>
-    )
+    );
 })
 
 export default function Carousel({items}:Props) {
 
-    const mainRef = useRef<HTMLElement>()
+    const mainRef = useRef<HTMLElement>(null)
 
     const [{rows, cols}, setDimensions] = useState({rows: 0, cols: 0})
     const [disabledArrows, setDisabledArrows] = useState({left: true, right: false})
     const [panels, setPanels] = useState([])
 
-    const origin = useRef<number>()
+    const origin = useRef<number>(null)
 
     useMemo(() => {
         origin.current = 0
@@ -106,7 +112,7 @@ export default function Carousel({items}:Props) {
         if(origin.current + val === -1) return
         if(origin.current + val >= panels.length) return
         origin.current += val
-        setPanelAnimations(i => {
+        setPanelAnimations.start(i => {
             if(i === origin.current) return {x: '0'}
             if(i > origin.current) return {x: '100'}
             return {x: '-100'}
@@ -136,7 +142,7 @@ export default function Carousel({items}:Props) {
                 </div>
                 <div>
                     {panelAnimations && panels.map((panel, i) => (
-                        <animated.div style={{transform: panelAnimations[i].x.interpolate(x => `translateX(${x}%)` )}}
+                        <animated.div style={{transform: panelAnimations[i].x.to(x => `translateX(${x}%)` )}}
                          className={`${styles['panel']}`} key={i}>
                             <Panel i={i} rows={rows} cols={cols} panel={panel}  />
                         </animated.div>

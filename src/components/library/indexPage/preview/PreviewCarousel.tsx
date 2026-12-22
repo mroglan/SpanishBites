@@ -1,12 +1,12 @@
 import React, {memo, useContext, useMemo, useState} from 'react'
 import Link from 'next/link'
 import styles from '../../../../styles/Library.module.css'
-import {Grid, Box, Tooltip} from '@material-ui/core'
+import {Grid, Box, Tooltip} from '@mui/material'
 import {BlueDenseButton, BluePrimaryIconButton, GoldPrimaryIconButton} from '../../../items/buttons'
-import CloseIcon from '@material-ui/icons/Close';
-import LaunchIcon from '@material-ui/icons/Launch';
-import StarBorderIcon from '@material-ui/icons/StarBorder';
-import StarIcon from '@material-ui/icons/Star';
+import CloseIcon from '@mui/icons-material/Close';
+import LaunchIcon from '@mui/icons-material/Launch';
+import StarBorderIcon from '@mui/icons-material/StarBorder';
+import StarIcon from '@mui/icons-material/Star';
 import {FavoritesContext} from '../Main'
 import axios from 'axios'
 
@@ -49,20 +49,26 @@ export default memo(function PreviewCarousel({item, closePreview}:Props) {
                 </div>
             </div>
             <div>
-                <Box mb={1}>
-                    <Grid container justify="center">
-                        <Grid item>
-                            <Link legacyBehavior href={`/library/${item.type}s/[slug]`} as={`/library/${item.type}s/${item.slug}`}>
-                                <a>
-                                    <BlueDenseButton>
-                                        Visit Page
-                                    </BlueDenseButton>
-                                </a>
+                <Box sx={{
+                    mb: 1
+                }}>
+                    <Grid container sx={{
+                        justifyContent: "center"
+                    }}>
+                        <Grid>
+                            <Link
+                                href={`/library/${item.type}s/[slug]`}
+                                as={`/library/${item.type}s/${item.slug}`}>
+
+                                <BlueDenseButton>
+                                    Visit Page
+                                </BlueDenseButton>
+
                             </Link>
                         </Grid>
                     </Grid>
                 </Box>
             </div>
         </div>
-    )
+    );
 })

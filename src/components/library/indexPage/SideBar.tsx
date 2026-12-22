@@ -2,7 +2,7 @@ import React, {SetStateAction, Dispatch} from 'react'
 import Link from 'next/link'
 import styles from '../../../styles/Library.module.css'
 import {SideBarBluePrimaryButton, SideBarGoldPrimaryButton} from '../../items/buttons'
-import {Typography} from '@material-ui/core'
+import {Typography} from '@mui/material'
 import {Filters, initialFilters} from './FiltersPanel'
 
 interface Props {
@@ -68,17 +68,17 @@ export default function SideBar({setFilters, closePopup, filters, signedIn}:Prop
                     </SideBarBluePrimaryButton>
                 </li>
                 <li>
-                    <Link legacyBehavior href="/library/timeperiods" >
-                        <a>
-                            <SideBarBluePrimaryButton>
-                                <Typography variant="body1">
-                                    Time Periods
-                                </Typography>
-                            </SideBarBluePrimaryButton>
-                        </a>
+                    <Link href="/library/timeperiods">
+
+                        <SideBarBluePrimaryButton>
+                            <Typography variant="body1">
+                                Time Periods
+                            </Typography>
+                        </SideBarBluePrimaryButton>
+
                     </Link>
                 </li>
             </ul>
         </div>
-    )
+    );
 }

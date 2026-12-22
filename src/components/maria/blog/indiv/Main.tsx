@@ -1,6 +1,6 @@
 import React from 'react'
 import type { BlogPost } from '../../../../content/types';
-import {Box, Typography, Paper} from '@material-ui/core'
+import {Box, Typography, Paper} from '@mui/material'
 import TextDisplay from '../../../markdown/TextDisplay'
 import BlogTextDisplay from '../../../markdown/BlogTextDisplay'
 import dayjs from 'dayjs'
@@ -18,29 +18,51 @@ export default function Main({post}:Props) {
     return (
         <div className={styles['full-container']}>
             <div>
-                <Box mx="auto" className={styles['content-container']} maxWidth={800}>
+                <Box
+                    className={styles['content-container']}
+                    sx={{
+                        mx: "auto",
+                        maxWidth: 800
+                    }}>
                     <div className={styles['post-container']}>
-                        <Box textAlign="center" mx={2} my={1}>
+                        <Box
+                            sx={{
+                                textAlign: "center",
+                                mx: 2,
+                                my: 1
+                            }}>
                             <Typography variant="body1">
                                 {date}
                             </Typography>
                         </Box>
-                        <Box textAlign="center" mx={2} my={1}>
+                        <Box
+                            sx={{
+                                textAlign: "center",
+                                mx: 2,
+                                my: 1
+                            }}>
                             <Typography variant="h2" component="h1">
                                 {post.title}
                             </Typography>
                         </Box>
-                        <Box mx={2} mt={2} mb={3}>
+                        <Box
+                            sx={{
+                                mx: 2,
+                                mt: 2,
+                                mb: 3
+                            }}>
                             <Typography variant="h5">
                                 {post.subtitle}
                             </Typography>
                         </Box>
-                        <Box mx={2}>
+                        <Box sx={{
+                            mx: 2
+                        }}>
                             <BlogTextDisplay text={post.content} />
                         </Box>
                     </div>
                 </Box>
             </div>
         </div>
-    )
+    );
 }

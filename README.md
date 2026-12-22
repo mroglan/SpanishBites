@@ -1,22 +1,21 @@
 # Spanish Bites
 
-Spanish literature library built with Next.js 16 (Pages Router), React 18, and
+Spanish literature library built with Next.js 16 (Pages Router), React 19, and
 [Content Collections](https://www.content-collections.dev/). No database,
-accounts, or paid access. The existing Material UI 4 design is retained.
+accounts, or paid access. The UI uses Material UI 9 with Emotion styling.
 
 ## Development
 
 ```sh
 nvm install
 nvm use
-npm ci --legacy-peer-deps
+npm ci
 npm run dev
 ```
 
 `.nvmrc` and `package.json` require Node 26. Next.js uses its default Turbopack
-bundler in development and production. React 18 is retained for compatibility
-with Material UI 4 and the existing Enzyme tests; React 19/UI modernization is a
-separate step. The legacy peer flag is needed for those older UI packages.
+bundler in development and production. React 19 and the UI dependencies support normal npm peer dependency resolution;
+no legacy peer flags are required.
 
 Open http://localhost:3000. For this machine's Tailscale preview:
 `npm run dev -- --hostname 100.67.135.31`.
@@ -48,8 +47,19 @@ has not yet been imported.
 
 ```sh
 npm run typecheck
-npm test -- --runInBand
+npm test
 npm run build
 ```
 
 Typecheck and tests generate content first, so they work on a fresh checkout.
+
+Component interaction tests use React Testing Library and Vitest. Browser smoke
+tests use Playwright against a running site:
+
+```sh
+npx playwright install chromium
+npm run build
+npm start
+# In another terminal:
+npm run test:browser
+```

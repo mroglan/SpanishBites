@@ -7,7 +7,7 @@ export const ignoreCapsAndAccentsRegex = (input:string) => {
         if(char === 'i') return '[ií]'
         if(char === 'o') return '[oó]'
         if(char === 'u') return '[uú]'
-        return char
+        return char.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
     }).join('')
     
     return new RegExp(regex, 'i')

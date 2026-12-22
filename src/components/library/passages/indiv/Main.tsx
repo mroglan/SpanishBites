@@ -1,5 +1,5 @@
 import React, {useMemo, useState} from 'react'
-import {Box, Typography, Divider, NoSsr} from '@material-ui/core'
+import {Box, Typography, Divider, NoSsr} from '@mui/material'
 import Link from 'next/link'
 import styles from '../../../../styles/Resource.module.css'
 import {SecondaryLink} from '../../../items/links'
@@ -31,32 +31,39 @@ export default function Main({passage}:Props) {
                         {passage.name}
                     </Typography>
                 </Box>
-                <Box mt={1}>
+                <Box sx={{
+                    mt: 1
+                }}>
                     <Typography variant="h6">
                         {passage.book && <span>
-                            From <Link legacyBehavior href="/library/books/[slug]" as={`/library/books/${passage.book.slug}`}>
-                            <a>
-                                <SecondaryLink variant="inherit">
-                                    <i>{passage.book.title}</i>
-                                </SecondaryLink>
-                            </a>
+                            From <Link href="/library/books/[slug]" as={`/library/books/${passage.book.slug}`}>
+
+                            <SecondaryLink variant="inherit">
+                                <i>{passage.book.title}</i>
+                            </SecondaryLink>
+
                         </Link>
                         </span>} 
                         {passage.authors.length > 0 && <span>
                             {' '}by {authors.map((author, i) => (
-                                <Link legacyBehavior key={i} href="/library/authors/[slug]" as={`/library/authors/${author.slug}`}>
-                                    <a>
-                                        <SecondaryLink variant="inherit">
-                                            {author.firstName + ' ' + author.lastName}
-                                            {i + 1 < authors.length ? ', ' : ''}
-                                        </SecondaryLink>
-                                    </a>
+                                <Link
+                                    key={i}
+                                    href="/library/authors/[slug]"
+                                    as={`/library/authors/${author.slug}`}>
+
+                                    <SecondaryLink variant="inherit">
+                                        {author.firstName + ' ' + author.lastName}
+                                        {i + 1 < authors.length ? ', ' : ''}
+                                    </SecondaryLink>
+
                                 </Link>
                             ))}
                         </span>}
                     </Typography>
                 </Box>
-                <Box my={1}>
+                <Box sx={{
+                    my: 1
+                }}>
                     <Typography variant="body1">
                         {passage.desc}
                     </Typography>
@@ -72,5 +79,5 @@ export default function Main({passage}:Props) {
                 <AnalysisDisplay info={resourceInfo} passageId={passage.slug}/>
             </div>
         </div>
-    )
+    );
 }

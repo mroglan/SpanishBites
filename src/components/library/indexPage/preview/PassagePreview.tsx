@@ -1,6 +1,6 @@
 import React, {useMemo} from 'react'
 import {PassageCard, AuthorCard} from '../../../../content/types'
-import {Box, Typography} from '@material-ui/core'
+import {Box, Typography} from '@mui/material'
 import styles from '../../../../styles/Library.module.css'
 import TextDisplay from '../../../markdown/TextDisplay'
 
@@ -27,12 +27,20 @@ export default function PreviewPassage({passage}:Props) {
 
     return (
         <Box>
-            <Box mx="50px" textAlign="center">
+            <Box
+                sx={{
+                    mx: "50px",
+                    textAlign: "center"
+                }}>
                 <Typography variant="h4">
                     {passage.name}
                 </Typography>
             </Box>
-            <Box textAlign="center" mt={2}>
+            <Box
+                sx={{
+                    textAlign: "center",
+                    mt: 2
+                }}>
                 {passage.book && <Typography variant="h5">
                     From <i>{passage.book.title}</i>
                 </Typography>}
@@ -40,9 +48,14 @@ export default function PreviewPassage({passage}:Props) {
                     by {authors.join(', ')}
                 </Typography>}
             </Box>
-            <Box mx="auto" maxWidth="90ch" mt={3}>
+            <Box
+                sx={{
+                    mx: "auto",
+                    maxWidth: "90ch",
+                    mt: 3
+                }}>
                 <TextDisplay text={passage.spanishText} />
             </Box>
         </Box>
-    )
+    );
 }

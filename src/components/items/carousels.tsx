@@ -1,8 +1,8 @@
 import React, { useMemo, useState, useRef, useEffect, memo } from 'react'
-import {useSprings, animated, interpolate} from 'react-spring'
+import {useSprings, animated} from '@react-spring/web'
 import styles from '../../styles/Carousels.module.css'
-import ChevronLeftIcon from '@material-ui/icons/ChevronLeft';
-import ChevronRightIcon from '@material-ui/icons/ChevronRight';
+import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
+import ChevronRightIcon from '@mui/icons-material/ChevronRight';
 import {BluePrimaryIconButton} from '../items/buttons'
 
 interface BasicImageCarouselProps {
@@ -13,9 +13,9 @@ interface BasicImageCarouselProps {
 
 export function BasicImageCarousel({images, width, height}:BasicImageCarouselProps) {
 
-    const origin = useRef<number>()
+    const origin = useRef<number>(null)
 
-    const clicked = useRef<boolean>()
+    const clicked = useRef<boolean>(null)
 
     const autoMove = () => {
         if(clicked.current) return
@@ -56,7 +56,7 @@ export function BasicImageCarousel({images, width, height}:BasicImageCarouselPro
 
         if(!clicked.current && !auto) clicked.current = true
         
-        setPanelAnimations(i => {
+        setPanelAnimations.start(i => {
             if(change === -1 && i === adjustedIndex) {
                 return {to: [{transform: 'translateX(-100%)', config: {duration: 0}}, {transform: 'translateX(0%)', config: {duration: undefined}}]}
             }

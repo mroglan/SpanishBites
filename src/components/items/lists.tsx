@@ -1,20 +1,2 @@
-import React from 'react'
-import {makeStyles} from '@material-ui/core/styles'
-
-const useBulletListStyles = makeStyles(theme => ({
-    root: {
-        '& li': {
-            paddingBottom: theme.spacing(1)
-        }
-    }
-}))
-
-export function BulletList({children}) {
-
-    const classes = useBulletListStyles()
-    return (
-        <ul className={classes.root}>
-            {children}
-        </ul>
-    )
-}
+import {styled} from '@mui/material/styles'
+export const BulletList = styled('ul')(({theme}) => ({'& li': {paddingBottom: theme.spacing(1)}}))

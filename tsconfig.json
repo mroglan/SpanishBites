@@ -22,7 +22,12 @@
         "./.content-collections/generated"
       ]
     },
-    "incremental": true
+    "incremental": true,
+    "types": [
+      "node",
+      "vitest/globals",
+      "@testing-library/jest-dom"
+    ]
   },
   "include": [
     "next-env.d.ts",

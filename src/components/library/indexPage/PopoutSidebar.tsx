@@ -1,9 +1,9 @@
 import React, {useState, MouseEvent, SetStateAction, Dispatch} from 'react'
-import {Grid, Box, Popper, ClickAwayListener, Backdrop, Paper} from '@material-ui/core'
+import {Grid, Box, Popper, ClickAwayListener, Backdrop, Paper} from '@mui/material'
 import styles from '../../../styles/Library.module.css'
 import {BluePrimaryIconButton, BlueDenseButton} from '../../items/buttons'
-import FilterListIcon from '@material-ui/icons/FilterList';
-import CategoryIcon from '@material-ui/icons/Category';
+import FilterListIcon from '@mui/icons-material/FilterList';
+import CategoryIcon from '@mui/icons-material/Category';
 import SideBar from './SideBar'
 import { Filters } from './FiltersPanel';
 
@@ -25,8 +25,10 @@ export default function PopoutSidebar({setFilters, filters, signedIn}:Props) {
 
     return (
         <Box>
-            <Grid container justify="center">
-                <Grid item>
+            <Grid container sx={{
+                justifyContent: "center"
+            }}>
+                <Grid>
                     <BlueDenseButton startIcon={<CategoryIcon />}
                     onClick={btnClick} >
                         Category
@@ -43,5 +45,5 @@ export default function PopoutSidebar({setFilters, filters, signedIn}:Props) {
                 </Paper>
             </Popper>
         </Box>
-    )
+    );
 }

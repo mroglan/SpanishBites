@@ -1,6 +1,6 @@
 import React, {useRef, useState, useEffect} from 'react'
 import styles from '../../styles/Library.module.css'
-import {Grid, Typography} from '@material-ui/core'
+import {Grid, Typography} from '@mui/material'
 
 const items = [
     {type: 'passage', image: '', title: '"El sueño"'},
@@ -10,7 +10,7 @@ const items = [
 
 export default function LibraryGraphic() {
 
-    const mainRef = useRef<HTMLDivElement>()
+    const mainRef = useRef<HTMLDivElement>(null)
 
     const [rows, setRows] = useState(0)
 
@@ -21,9 +21,11 @@ export default function LibraryGraphic() {
             <div className={styles['shelf-background']}>
                 <div className={styles['display-panel-row']}>
                     <div>
-                        <Grid container justify="space-around">
+                        <Grid container sx={{
+                            justifyContent: "space-around"
+                        }}>
                             {Array(rows).fill('').map((_, i) => (
-                                <Grid item key={i}>
+                                <Grid key={i}>
                                     <div style={{cursor: 'initial'}} className={styles['display-item']}>
                                         <img src="/library/paper.png" className={styles.paper} title="Paper"/>
                                         <div className={styles['display-item-title']}>
@@ -32,7 +34,9 @@ export default function LibraryGraphic() {
                                             </Typography>
                                         </div>
                                         <div className={styles['display-item-type']}>
-                                            <Typography color="inherit" variant="body2">
+                                            <Typography variant="body2" sx={{
+                                                color: "inherit"
+                                            }}>
                                                 {items[i].type.toUpperCase()}
                                             </Typography>
                                         </div>
@@ -48,5 +52,5 @@ export default function LibraryGraphic() {
                 </div>
             </div>
         </div>
-    )
+    );
 }

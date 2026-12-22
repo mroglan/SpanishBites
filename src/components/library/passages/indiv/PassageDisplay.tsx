@@ -1,7 +1,7 @@
 import React, {useState, ReactNode} from 'react'
 import TextDisplay from '../../../markdown/TextDisplay'
 import styles from '../../../../styles/Resource.module.css'
-import {Typography, Box, Paper, Tabs, Tab, Table, TableBody, TableContainer, TableHead, TableRow, TableCell} from '@material-ui/core'
+import {Typography, Box, Paper, Tabs, Tab, Table, TableBody, TableContainer, TableHead, TableRow, TableCell} from '@mui/material'
 
 interface Props {
     englishText: string;
@@ -45,7 +45,9 @@ export default function PassageDisplay({englishText, spanishText, vocab}:Props) 
                     <Tab label="Vocab" id="simple-tab-2" aria-controls="simple-tabpanel-2" />
                 </Tabs>
             </Box>
-            <Box px={3}>
+            <Box sx={{
+                px: 3
+            }}>
                 <TabPanel value={tabNum} index={0}>
                     <TextDisplay text={spanishText} />
                 </TabPanel>
@@ -72,5 +74,5 @@ export default function PassageDisplay({englishText, spanishText, vocab}:Props) 
                 </TabPanel>
             </Box>
         </Paper>
-    )
+    );
 }

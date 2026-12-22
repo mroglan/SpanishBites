@@ -1,6 +1,6 @@
 import React from 'react'
 import {TimePeriod, AuthorDetail, AuthorCard, BookCard} from '../../../../content/types'
-import {Box, Typography} from '@material-ui/core'
+import {Box, Typography} from '@mui/material'
 import List from './List'
 import TabNav from './TabNav'
 import styles from '../../../../styles/ResourceList.module.css'
@@ -44,15 +44,21 @@ export default function Main({timePeriods, authors, books}:Props) {
                 <TabNav timePeriods={timePeriods} />
             </div>
             <Box>
-                <Box textAlign="center">
+                <Box sx={{
+                    textAlign: "center"
+                }}>
                     <Typography variant="h2" component="h1">
                         Time Periods
                     </Typography>
                 </Box>
-                <Box mx="auto" maxWidth={600}>
+                <Box
+                    sx={{
+                        mx: "auto",
+                        maxWidth: 600
+                    }}>
                     <List timePeriods={timePeriods} authors={sortedAuthors} books={sortedBooks} />
                 </Box>
             </Box>
         </Box>
-    )
+    );
 }

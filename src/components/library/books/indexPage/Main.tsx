@@ -1,6 +1,6 @@
 import React, {useState, useReducer, useMemo, useCallback} from 'react'
 import {BookListItem} from '../../../../content/types'
-import {Box, Typography, Grid} from '@material-ui/core'
+import {Box, Typography, Grid} from '@mui/material'
 import Link from 'next/link'
 import {PrimaryLink} from '../../../items/links'
 import {findDate} from '../../../../utils/dates'
@@ -50,8 +50,12 @@ export default function Main({books}:Props) {
     }, [filters])
 
     return (
-        <Box px={3}>
-            <Box textAlign="center">
+        <Box sx={{
+            px: 3
+        }}>
+            <Box sx={{
+                textAlign: "center"
+            }}>
                 <Typography variant="h2" component="h1">
                     Books
                 </Typography>
@@ -59,16 +63,20 @@ export default function Main({books}:Props) {
             <Box>
                 <Filters filters={filters} dispatch={filtersDispatch} />
             </Box>
-            {filters.mode === 'list' ? <Box className={styles['list-container']} mt={3}>
+            {filters.mode === 'list' ? <Box className={styles['list-container']} sx={{
+                mt: 3
+            }}>
                 {filteredBooks.map(book => (
-                    <Box my={1} key={book.slug}>
+                    <Box key={book.slug} sx={{
+                        my: 1
+                    }}>
                         <div data-testid="list-book-item">
-                            <Link legacyBehavior href="/library/books/[slug]" as={`/library/books/${book.slug}`}>
-                                <a data-testid="book-name">
-                                    <PrimaryLink variant="body1">
-                                        {book.title}
-                                    </PrimaryLink>
-                                </a>
+                            <Link href="/library/books/[slug]" as={`/library/books/${book.slug}`} data-testid="book-name">
+
+                                <PrimaryLink variant="body1">
+                                    {book.title}
+                                </PrimaryLink>
+
                             </Link>
                         </div>
                     </Box>
@@ -83,6 +91,6 @@ export default function Main({books}:Props) {
                     ))}
             </Box>}
         </Box>
-    )
+    );
 }
 

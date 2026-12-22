@@ -1,10 +1,10 @@
 import React, {useEffect, useRef, useState, useMemo, useContext, useCallback, memo} from 'react'
 import styles from '../../../styles/Library.module.css'
 import {TimePeriod, PassageCard, AuthorCard, BookCard} from '../../../content/types'
-import {Divider, Grid, Typography} from '@material-ui/core'
-import {useSprings, animated} from 'react-spring'
-import ArrowBackIosIcon from '@material-ui/icons/ArrowBackIos';
-import ArrowForwardIosIcon from '@material-ui/icons/ArrowForwardIos';
+import {Divider, Grid, Typography} from '@mui/material'
+import {useSprings, animated} from '@react-spring/web'
+import ArrowBackIosIcon from '@mui/icons-material/ArrowBackIos';
+import ArrowForwardIosIcon from '@mui/icons-material/ArrowForwardIos';
 import PreviewCarousel from './preview/PreviewCarousel'
 import {LibraryItemsContext} from './Main'
 import {Settings} from './Settings'
@@ -28,39 +28,45 @@ export const Panel = memo(({i, rows, cols, panel, openPreview}:PanelProps) => {
     
     return (
         <>
-        {Array(rows).fill('').map((_, j) => (
-            <div key={j} className={styles['display-panel-row']}>
-                <div>
-                    <Grid container justify="space-around">
-                        {panel.map((item, k) => {
-                            if(k < j * cols) return
-                            if((j * cols) + cols < k + 1) return
-                            return <Grid key={k} item>
-                                <div onClick={() => openPreview((i * (rows * cols)) + k)} className={styles['display-item']}>
-                                    <img src="/library/paper.png" className={styles.paper} title="Paper"/>
-                                    <div className={styles['display-item-title']}>
-                                        <Typography variant="body1">
-                                            {item.title}
-                                        </Typography>
-                                    </div>
-                                    <div className={styles['display-item-type']}>
-                                        <Typography color="inherit" variant="body2">
-                                            {item.type.toUpperCase()}
-                                        </Typography>
-                                    </div>
-                                    {item.image && <div className={styles['display-item-img-container']}>
-                                    <img src={item.image} className={styles['display-item-image']}/>
-                                    </div>}
-                                </div>
-                            </Grid>
-                        })}
-                    </Grid>
+            {Array(rows).fill('').map((_, j) => (
+                <div key={j} className={styles['display-panel-row']}>
+                    <div>
+                        <Grid container sx={{
+                            justifyContent: "space-around"
+                        }}>
+                            {panel.map((item, k) => {
+                                if(k < j * cols) return
+                                if((j * cols) + cols < k + 1) return
+                                return (
+                                    <Grid key={k}>
+                                        <div onClick={() => openPreview((i * (rows * cols)) + k)} className={styles['display-item']}>
+                                            <img src="/library/paper.png" className={styles.paper} title="Paper"/>
+                                            <div className={styles['display-item-title']}>
+                                                <Typography variant="body1">
+                                                    {item.title}
+                                                </Typography>
+                                            </div>
+                                            <div className={styles['display-item-type']}>
+                                                <Typography variant="body2" sx={{
+                                                    color: "inherit"
+                                                }}>
+                                                    {item.type.toUpperCase()}
+                                                </Typography>
+                                            </div>
+                                            {item.image && <div className={styles['display-item-img-container']}>
+                                            <img src={item.image} className={styles['display-item-image']}/>
+                                            </div>}
+                                        </div>
+                                    </Grid>
+                                );
+                            })}
+                        </Grid>
+                    </div>
+                    <div />
                 </div>
-                <div />
-            </div>
-        ))}
+            ))}
         </>
-    )
+    );
 })
 
 export default function DisplayPanel({items, settings}:Props) {
@@ -75,15 +81,15 @@ export default function DisplayPanel({items, settings}:Props) {
         }).sort((a, b) => a.title.localeCompare(b.title))
     }, [items])
 
-    const mainRef = useRef<HTMLElement>()
+    const mainRef = useRef<HTMLElement>(null)
 
     const [{rows, cols}, setDimensions] = useState({rows: 0, cols: 0})
     const [disabledArrows, setDisabledArrows] = useState({left: true, right: false})
     const [panels, setPanels] = useState<DisplayItem[][]>([])
     const [viewPreview, setViewPreview] = useState(false)
 
-    const origin = useRef<number>()
-    const previewOrigin = useRef<number>()
+    const origin = useRef<number>(null)
+    const previewOrigin = useRef<number>(null)
 
     useMemo(() => {
         origin.current = 0
@@ -130,7 +136,7 @@ export default function DisplayPanel({items, settings}:Props) {
             friction: 14 + panels[0].length,
             duration: settings.transitions ? undefined : 0
         }
-        setPanelAnimations((i) => {
+        setPanelAnimations.start((i) => {
             if(i === origin.current) return {x: '0', config}
             if(i > origin.current) return {x: '100', config}
             return {x: '-100', config}
@@ -142,7 +148,7 @@ export default function DisplayPanel({items, settings}:Props) {
         if(origin.current + val === -1) return
         if(origin.current + val >= panels.length) return
         origin.current += val
-        setPanelAnimations(i => {
+        setPanelAnimations.start(i => {
             if(i === origin.current) return {x: '0'}
             if(i > origin.current) return {x: '100'}
             return {x: '-100'}
@@ -167,7 +173,7 @@ export default function DisplayPanel({items, settings}:Props) {
     const setPreview = (index:number, opening?:boolean) => {
         previewOrigin.current = index
         const config = opening ? {duration: 0} : {}
-        setPreviewPanelAnimations(i => {
+        setPreviewPanelAnimations.start(i => {
             if(i === previewOrigin.current) return {x: '0', config}
             if(i > previewOrigin.current) return {x: '110', config}
             return {x: '-110', config}
@@ -219,7 +225,7 @@ export default function DisplayPanel({items, settings}:Props) {
                 </div>
                 <div>
                     {panelAnimations && panels.map((panel, i) => (
-                        <animated.div style={{transform: panelAnimations[i].x.interpolate(x => `translateX(${x}%)` )}}
+                        <animated.div style={{transform: panelAnimations[i].x.to(x => `translateX(${x}%)` )}}
                          className={`${styles['panel']}`} key={i}>
                             <Panel i={i} rows={rows} cols={cols} panel={panel} openPreview={openPreview} />
                         </animated.div>
@@ -227,7 +233,7 @@ export default function DisplayPanel({items, settings}:Props) {
                 </div>
                 <div style={{display: viewPreview ? 'initial' : 'none'}} className={styles['preview-bg']}>
                     {updatedItems.map((item:any, i) => (
-                        <animated.div style={{transform: previewPanelAnimations[i].x.interpolate(x => `translateX(${x}%)`)}}
+                        <animated.div style={{transform: previewPanelAnimations[i].x.to(x => `translateX(${x}%)`)}}
                         className={styles['preview-panel']} key={i}>
                             <PreviewCarousel item={item} closePreview={closePreview} />
                         </animated.div>

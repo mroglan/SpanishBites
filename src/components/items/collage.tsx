@@ -1,6 +1,6 @@
 import React from 'react'
 import styles from '../../styles/Collage.module.css'
-import {Tooltip} from '@material-ui/core'
+import {Tooltip} from '@mui/material'
 import Link from 'next/link'
 
 interface CollageProps {
@@ -14,15 +14,15 @@ export const SmallCollage = ({images, labels}:CollageProps) => {
         <div className={styles['small-root']}>
             {images.map((image, i) => (
                 <div key={i}>
-                    <Link legacyBehavior href={image.linkHref} as={image.linkAs}>
-                        <a>
-                            {!labels ? <img data-testid="smallCollageImage" src={image.url || '/no-profile.jpg'} /> : <Tooltip title={labels[i]}>
-                                <img data-testid="smallCollageImage" src={image.url || '/no-profile.jpg'} />
-                            </Tooltip>}
-                        </a>
+                    <Link href={image.linkHref} as={image.linkAs}>
+
+                        {!labels ? <img data-testid="smallCollageImage" src={image.url || '/no-profile.jpg'} /> : <Tooltip title={labels[i]}>
+                            <img data-testid="smallCollageImage" src={image.url || '/no-profile.jpg'} />
+                        </Tooltip>}
+
                     </Link>
                 </div>
             ))}
         </div>
-    )
+    );
 }

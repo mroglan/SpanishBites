@@ -1,6 +1,6 @@
 import React, {useState} from 'react'
 import {AuthorCard} from '../../../../content/types'
-import {Box, Typography} from '@material-ui/core'
+import {Box, Typography} from '@mui/material'
 import styles from '../../../../styles/Library.module.css'
 import {BulletList} from '../../../items/lists'
 
@@ -12,22 +12,38 @@ export default function AuthorPreview({author}:Props) {
 
     return (
         <Box>
-            <Box mx="50px" textAlign="center">
+            <Box
+                sx={{
+                    mx: "50px",
+                    textAlign: "center"
+                }}>
                 <Typography variant="h4">
                     {author.firstName} {author.lastName}
                 </Typography>
             </Box>
-            <Box textAlign="center" mt={2}>
+            <Box
+                sx={{
+                    textAlign: "center",
+                    mt: 2
+                }}>
                 <Typography variant="h5">
                     {author.birthDate} - {author.deathDate}
                 </Typography>
             </Box>
-            <Box mt={2} maxWidth={700} mx="auto" className={styles['picture-grid']}>
+            <Box
+                className={styles['picture-grid']}
+                sx={{
+                    mt: 2,
+                    maxWidth: 700,
+                    mx: "auto"
+                }}>
                 <div className={styles['preview-image-container']}>
                     <img src={author.image || '/no-profile.jpg'} />
                 </div>
                 <div>
-                    <Box mt="-14px">
+                    <Box sx={{
+                        mt: "-14px"
+                    }}>
                         <BulletList>
                             {author.keyPoints.map((point, i) => (
                                 <li key={i}>
@@ -41,5 +57,5 @@ export default function AuthorPreview({author}:Props) {
                 </div>
             </Box>
         </Box>
-    )
+    );
 }

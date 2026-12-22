@@ -1,7 +1,7 @@
 import React from 'react'
 import styles from '../../styles/Home.module.css'
 import {FeaturedBite} from '../../content/types'
-import {Typography} from '@material-ui/core'
+import {Typography} from '@mui/material'
 import BiteCard from '../library/bites/BiteCard'
 import LibraryGraphic from './LibraryGraphic'
 

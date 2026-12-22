@@ -1,8 +1,8 @@
 import React from 'react'
-import {Box, Typography, Grid, Avatar} from '@material-ui/core'
-import InstagramIcon from '@material-ui/icons/Instagram';
-import FacebookIcon from '@material-ui/icons/Facebook';
-import TwitterIcon from '@material-ui/icons/Twitter';
+import {Box, Typography, Grid, Avatar} from '@mui/material'
+import InstagramIcon from '@mui/icons-material/Instagram';
+import FacebookIcon from '@mui/icons-material/Facebook';
+import TwitterIcon from '@mui/icons-material/Twitter';
 import styles from '../../../styles/About.module.css'
 import {BluePrimaryIconButton, RedPrimaryIconButton} from '../../items/buttons'
 import Link from 'next/link'
@@ -11,47 +11,63 @@ export default function Main() {
 
     return (
         <div>
-            <Box my={3} mx={3}>
-                <Box maxWidth={1000} mx="auto" >
+            <Box
+                sx={{
+                    my: 3,
+                    mx: 3
+                }}>
+                <Box
+                    sx={{
+                        maxWidth: 1000,
+                        mx: "auto"
+                    }}>
                     <Grid container spacing={5} wrap="nowrap" className={styles['maria-content-grid']}>
-                        <Grid item className={styles['maria-sidebar']}>
-                            <Box mb={2} textAlign="center">
+                        <Grid className={styles['maria-sidebar']}>
+                            <Box
+                                sx={{
+                                    mb: 2,
+                                    textAlign: "center"
+                                }}>
                                 <Avatar src="/maria/about/headshot.png" alt="Picture of Maria" className={styles['maria-pic-avatar']} />
                             </Box> 
                             <Box>
-                                <Grid container spacing={1} justify="center" className={styles['maria-socials']}>
-                                    <Grid item>
-                                        <Link legacyBehavior href="https://twitter.com/MelendezRoglan">
-                                            <a target="_blank">
-                                                <BluePrimaryIconButton>
-                                                    <TwitterIcon style={{fontSize: 40}} />
-                                                </BluePrimaryIconButton>
-                                            </a> 
+                                <Grid container spacing={1} className={styles['maria-socials']} sx={{
+                                    justifyContent: "center"
+                                }}>
+                                    <Grid>
+                                        <Link href="https://twitter.com/MelendezRoglan" target="_blank">
+
+                                            <BluePrimaryIconButton>
+                                                <TwitterIcon style={{fontSize: 40}} />
+                                            </BluePrimaryIconButton>
+
                                         </Link>              
                                     </Grid>
-                                    <Grid item>
-                                        <Link legacyBehavior href="https://www.facebook.com/mariacarmen.melendez">
-                                            <a target="_blank">
-                                                <BluePrimaryIconButton>
-                                                    <FacebookIcon style={{fontSize: 40}} />
-                                                </BluePrimaryIconButton>
-                                            </a> 
+                                    <Grid>
+                                        <Link href="https://www.facebook.com/mariacarmen.melendez" target="_blank">
+
+                                            <BluePrimaryIconButton>
+                                                <FacebookIcon style={{fontSize: 40}} />
+                                            </BluePrimaryIconButton>
+
                                         </Link>              
                                     </Grid>
-                                    <Grid item>
-                                        <Link legacyBehavior href="https://www.instagram.com/mariacarmenmelendez/">
-                                            <a target="_blank">
-                                                <BluePrimaryIconButton>
-                                                    <InstagramIcon style={{fontSize: 40}} />
-                                                </BluePrimaryIconButton>
-                                            </a> 
+                                    <Grid>
+                                        <Link href="https://www.instagram.com/mariacarmenmelendez/" target="_blank">
+
+                                            <BluePrimaryIconButton>
+                                                <InstagramIcon style={{fontSize: 40}} />
+                                            </BluePrimaryIconButton>
+
                                         </Link>              
                                     </Grid>
                                 </Grid>
                             </Box>
                         </Grid>
-                        <Grid item>
-                            <Box mb={1}>
+                        <Grid>
+                            <Box sx={{
+                                mb: 1
+                            }}>
                                 <Typography variant="h3" color="secondary">
                                     Welcome...  
                                 </Typography>     
@@ -76,5 +92,5 @@ export default function Main() {
                 </Box>
             </Box>
         </div>
-    )
+    );
 }

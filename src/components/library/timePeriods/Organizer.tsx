@@ -1,7 +1,7 @@
 import React from 'react'
 import {TimelineEvent} from '../../../content/types'
 import {useState, useMemo, useEffect} from 'react'
-import {FormControl, InputLabel, Select, MenuItem, Box} from '@material-ui/core'
+import {FormControl, InputLabel, Select, MenuItem, Box} from '@mui/material'
 import TimeLine from './TimeLine'
 import {findDate} from '../../../utils/dates'
 
@@ -41,7 +41,9 @@ export default function Organizer({worldEvents:inputWorld, spainEvents:inputSpai
 
     return (
         <div>
-            <Box textAlign="center">
+            <Box sx={{
+                textAlign: "center"
+            }}>
                 <FormControl variant="outlined">
                     <InputLabel id="filter-label">Viewing</InputLabel>
                     <Select label="Viewing" labelId="filter-label" id="filter" value={filter} 
@@ -55,5 +57,5 @@ export default function Organizer({worldEvents:inputWorld, spainEvents:inputSpai
             </Box>
             <TimeLine events={eventList} />
         </div>
-    )
+    );
 }

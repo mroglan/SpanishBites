@@ -9,7 +9,7 @@ import {initialFilters, Filters} from './FiltersPanel'
 import FiltersDisplay from './FiltersDisplay'
 import BiteDisplay from './BiteDisplay'
 import PopoutSidebar from './PopoutSidebar'
-import {Box, NoSsr, Grid, Typography} from '@material-ui/core'
+import {Box, NoSsr, Grid, Typography} from '@mui/material'
 import Router, {useRouter} from 'next/router'
 import {getQueryParams, getInfoFromQuery, findDisplayItems} from '../../../utils/library'
 import ListDisplay from './ListDisplay'
@@ -31,14 +31,20 @@ interface Props {
 export function Loading() {
 
     return (
-        <Grid container style={{height: '100%', width: '100%'}} alignItems="center" justify="center">
-            <Grid item>
+        <Grid
+            container
+            style={{height: '100%', width: '100%'}}
+            sx={{
+                alignItems: "center",
+                justifyContent: "center"
+            }}>
+            <Grid>
                 <Typography variant="h5" color="secondary">
                     Loading...
                 </Typography>
             </Grid>
         </Grid>
-    )
+    );
 }
 
 export default function Main({items:libraryItems, query, settings:initialSettings}:Props) {

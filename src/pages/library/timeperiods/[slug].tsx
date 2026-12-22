@@ -4,7 +4,7 @@ import type {TimePeriod} from '../../../content/types'
 import Head from 'next/head'
 import Link from 'next/link'
 import styles from '../../../styles/Resource.module.css'
-import {Paper, Box, Typography, Divider} from '@material-ui/core'
+import {Paper, Box, Typography, Divider} from '@mui/material'
 import {SecondaryLink} from '../../../components/items/links'
 import MainHeader from '../../../components/nav/MainHeader'
 import MainFooter from '../../../components/nav/MainFooter'
@@ -32,12 +32,16 @@ export default function TimePeriod({timePeriod}:Props) {
                     <MainHeader bg="none" />
                 </div>
                 <div>
-                    <Box textAlign="center">
+                    <Box sx={{
+                        textAlign: "center"
+                    }}>
                         <Typography variant="h2" component="h1">
                             {timePeriod.name}
                         </Typography>
                     </Box>
-                    <Box pt={2}>
+                    <Box sx={{
+                        pt: 2
+                    }}>
                         <Organizer spainEvents={timePeriod.spainEvents} worldEvents={timePeriod.worldEvents} />
                     </Box>
                 </div>
@@ -46,7 +50,7 @@ export default function TimePeriod({timePeriod}:Props) {
                 </div>
             </div>
         </>
-    )
+    );
 }
 
 export const getStaticProps:GetStaticProps = (ctx:GetStaticPropsContext) => {

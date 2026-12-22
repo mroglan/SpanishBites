@@ -1,6 +1,6 @@
 import React from 'react'
 import styles from '../../styles/About.module.css'
-import {Box, Typography} from '@material-ui/core'
+import {Box, Typography} from '@mui/material'
 
 export default function Title() {
 
@@ -9,7 +9,12 @@ export default function Title() {
             <div className={styles['title-bg']}>
                 <div className={styles['title-content-container']}>
                     <div className={styles['title-content']}>
-                        <Box textAlign="center" py={3} px={2}>
+                        <Box
+                            sx={{
+                                textAlign: "center",
+                                py: 3,
+                                px: 2
+                            }}>
                             <Typography variant="h2" className={styles['catamaran']}>
                                 Step into Spanish Literature
                             </Typography>
@@ -18,5 +23,5 @@ export default function Title() {
                 </div>
             </div>
         </div>
-    )
+    );
 }

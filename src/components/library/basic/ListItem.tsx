@@ -1,5 +1,5 @@
 import React from 'react'
-import {Box, Grid, Typography} from '@material-ui/core'
+import {Box, Grid, Typography} from '@mui/material'
 import {PrimaryLink} from '../../items/links'
 import Link from 'next/link'
 
@@ -17,24 +17,30 @@ export default function ListItem({title, subtitle, image, link}:Props) {
 
     return (
         <div>
-            <Box my={1} style={{breakInside: 'avoid'}}>
+            <Box style={{breakInside: 'avoid'}} sx={{
+                my: 1
+            }}>
                 <div data-testid="list-item">
-                    <Grid container wrap="nowrap" spacing={2} alignItems="center">
-                        <Grid item>
+                    <Grid container wrap="nowrap" spacing={2} sx={{
+                        alignItems: "center"
+                    }}>
+                        <Grid>
                             <img src={image || '/no-profile.jpg'} alt={title}
                             title={title} data-testid="listitem-image" />
                         </Grid>
-                        <Grid item style={{flexGrow: 1}}>
+                        <Grid style={{flexGrow: 1}}>
                             <Box>
-                                <Link legacyBehavior href={link.href} as={link.as}>
-                                    <a data-testid="listitem-title">
-                                        <PrimaryLink variant="body1">
-                                            {title}
-                                        </PrimaryLink>
-                                    </a>
+                                <Link href={link.href} as={link.as} data-testid="listitem-title">
+
+                                    <PrimaryLink variant="body1">
+                                        {title}
+                                    </PrimaryLink>
+
                                 </Link>
                             </Box>
-                            <Box mt={1}>
+                            <Box sx={{
+                                mt: 1
+                            }}>
                                 <Typography data-testid="listitem-subtitle" variant="body1">
                                     {subtitle}
                                 </Typography>
@@ -44,5 +50,5 @@ export default function ListItem({title, subtitle, image, link}:Props) {
                 </div>
             </Box>
         </div>
-    )
+    );
 }

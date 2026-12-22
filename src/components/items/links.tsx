@@ -1,8 +1,7 @@
-import {Typography} from '@material-ui/core'
-import {withStyles} from '@material-ui/core/styles'
+import {Typography} from '@mui/material'
+import {styled} from '@mui/material/styles'
 
-export const PrimaryLink = withStyles(theme => ({
-    root: {
+export const PrimaryLink = styled(Typography)(({theme}) => ({
         color: theme.palette.primary.main,
         textDecorationColor: theme.palette.primary.main,
         textDecoration: 'none',
@@ -10,11 +9,9 @@ export const PrimaryLink = withStyles(theme => ({
             textDecoration: 'underline'
         },
         display: 'inline'
-    }
-}))(Typography)
+}))
 
-export const SecondaryLink = withStyles(theme => ({
-    root: {
+export const SecondaryLink = styled(Typography)(({theme}) => ({
         color: theme.palette.secondary.main,
         textDecorationColor: theme.palette.secondary.main,
         textDecoration: 'none',
@@ -22,5 +19,4 @@ export const SecondaryLink = withStyles(theme => ({
             textDecoration: 'underline'
         },
         display: 'inline'
-    }
-}))(Typography)
+}))

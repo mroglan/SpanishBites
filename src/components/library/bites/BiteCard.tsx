@@ -1,7 +1,7 @@
 import React from 'react'
 import {FeaturedBite} from '../../../content/types'
 import styles from '../../../styles/Library.module.css'
-import {Box, Paper, Typography, Grid, Divider} from '@material-ui/core'
+import {Box, Paper, Typography, Grid, Divider} from '@mui/material'
 import TextDisplay from '../../markdown/TextDisplay'
 
 interface Props {
@@ -13,8 +13,12 @@ export default function BiteCard({bite}:Props) {
     return (
         <div style={{overflow: 'hidden'}}>
             <Paper className={styles['bite-display-paper']} elevation={3}>
-                <Box p={3}>
-                    <Box mr={10}>
+                <Box sx={{
+                    p: 3
+                }}>
+                    <Box sx={{
+                        mr: 10
+                    }}>
                         <Typography variant="h6">
                             <span data-testid="bite-citation">
                                 {bite.work && <span>From <i>{bite.work}</i></span>}
@@ -22,14 +26,20 @@ export default function BiteCard({bite}:Props) {
                             </span>
                         </Typography>
                     </Box>
-                    <Box mt={3}>
+                    <Box sx={{
+                        mt: 3
+                    }}>
                         <span data-testid="bite-text">
                             <TextDisplay text={bite.text} />
                         </span>
                     </Box>
-                    <Box mt={3} />
+                    <Box sx={{
+                        mt: 3
+                    }} />
                     <Divider />
-                    <Box mt={3}>
+                    <Box sx={{
+                        mt: 3
+                    }}>
                         <Typography variant="body1">
                             <span data-testid="bite-desc">
                                 {bite.desc}
@@ -43,5 +53,5 @@ export default function BiteCard({bite}:Props) {
                 <div className={`${styles['bite-display-circle']} ${styles['bite-display-c4']}`} />
             </Paper>
         </div>
-    )
+    );
 }

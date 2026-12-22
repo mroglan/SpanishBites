@@ -35,8 +35,8 @@ export function DisplayMain({stringParams, haveParams, query, items}:DisplayMain
 // curse nextjs for not allowing access to the query in getStaticProps
 export default function MainWrapper({items}:Props) {
 
-    const stringParams = useRef<string>()
-    const firstLoad = useRef<boolean>()
+    const stringParams = useRef<string>(null)
+    const firstLoad = useRef<boolean>(null)
 
     const [haveParams, setHaveParams] = useState(false)
     const [queryInfo, setQueryInfo] = useState({})

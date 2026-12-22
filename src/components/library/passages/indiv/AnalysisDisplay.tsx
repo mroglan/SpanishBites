@@ -1,6 +1,6 @@
 import React from 'react'
 import styles from '../../../../styles/Resource.module.css'
-import {Paper, Box, Typography} from '@material-ui/core'
+import {Paper, Box, Typography} from '@mui/material'
 import TextDisplay from '../../../markdown/TextDisplay'
 import { } from '../../../../content/types'
 
@@ -23,18 +23,31 @@ export default function AnalysisDisplay({info}:Props) {
             </div>}
             <div className={styles['detailed-info']}>
                     <Paper elevation={3}>
-                        <Box px={3} py={3}>
-                            <Box className={styles['title-container']} mb={2} ml={2}>
+                        <Box
+                            sx={{
+                                px: 3,
+                                py: 3
+                            }}>
+                            <Box
+                                className={styles['title-container']}
+                                sx={{
+                                    mb: 2,
+                                    ml: 2
+                                }}>
                                 <Typography variant="h4">
                                     Commentary
                                 </Typography>
                             </Box>
-                            <Box ml={2} maxWidth={600}>
+                            <Box
+                                sx={{
+                                    ml: 2,
+                                    maxWidth: 600
+                                }}>
                                 <TextDisplay text={info.commentary} />
                             </Box>
                         </Box>
                     </Paper>
                 </div>
         </>
-    )
+    );
 }

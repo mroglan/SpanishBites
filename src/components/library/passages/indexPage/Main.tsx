@@ -1,6 +1,6 @@
 import React, {useState, useReducer, useMemo, useCallback} from 'react'
 import {PassageCard} from '../../../../content/types'
-import {Box, Typography, Grid} from '@material-ui/core'
+import {Box, Typography, Grid} from '@mui/material'
 import Link from 'next/link'
 import {PrimaryLink} from '../../../items/links'
 import {findDate} from '../../../../utils/dates'
@@ -48,8 +48,12 @@ export default function Main({passages}:Props) {
     }, [filters])
 
     return (
-        <Box px={3}>
-            <Box textAlign="center">
+        <Box sx={{
+            px: 3
+        }}>
+            <Box sx={{
+                textAlign: "center"
+            }}>
                 <Typography variant="h2" component="h1">
                     Passages
                 </Typography>
@@ -57,16 +61,20 @@ export default function Main({passages}:Props) {
             <Box>
                 <Filters filters={filters} dispatch={filtersDispatch} />
             </Box>
-            {filters.mode === 'list' ? <Box className={styles['list-container']} mt={3}>
+            {filters.mode === 'list' ? <Box className={styles['list-container']} sx={{
+                mt: 3
+            }}>
                 {filteredPassages.map(passage => (
-                    <Box my={1} key={passage.slug}>
+                    <Box key={passage.slug} sx={{
+                        my: 1
+                    }}>
                         <div data-testid="list-passage-item">
-                            <Link legacyBehavior href="/library/passages/[slug]" as={`/library/passages/${passage.slug}`}>
-                                <a data-testid="passage-name">
-                                    <PrimaryLink variant="body1">
-                                        {passage.name}
-                                    </PrimaryLink>
-                                </a>
+                            <Link href="/library/passages/[slug]" as={`/library/passages/${passage.slug}`} data-testid="passage-name">
+
+                                <PrimaryLink variant="body1">
+                                    {passage.name}
+                                </PrimaryLink>
+
                             </Link>
                         </div>
                     </Box>
@@ -80,5 +88,5 @@ export default function Main({passages}:Props) {
                     ))}
             </Box>}
         </Box>
-    )
+    );
 }

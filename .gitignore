@@ -39,3 +39,7 @@ yarn-error.log*
 # Content Collections generated output
 /.content-collections/
 *.tsbuildinfo
+
+# Browser test output
+/playwright-report/
+/test-results/

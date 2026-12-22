@@ -1,6 +1,6 @@
 import React from 'react'
 import styles from '../../styles/Home.module.css'
-import {Box, Typography, Grid, useMediaQuery} from '@material-ui/core'
+import {Box, Typography, Grid, useMediaQuery} from '@mui/material'
 import {RedPrimaryButton, RedSecondaryButton, BluePrimaryButton, BlueSecondaryButton} from '../items/buttons'
 import Link from 'next/link'
 
@@ -19,39 +19,49 @@ export default function Banner() {
         <div className={styles['donQuijote-banner-root']}>
             <div>
                 <div className={styles['main-message-container']}>
-                    <Box my={4}>
+                    <Box sx={{
+                        my: 4
+                    }}>
                         <Box className={styles['main-message-textbox']}>
                             <Typography variant="h2" component="h1" className={`${styles.catamaran} ${styles['red']} ${styles['main-message-title']}`} gutterBottom>
                                 Bite Size Spanish Literature
                             </Typography>
                         </Box>
-                        <Box className={styles['main-message-textbox']} px={6}>
+                        <Box className={styles['main-message-textbox']} sx={{
+                            px: 6
+                        }}>
                             <Typography variant="h6" className={`${styles['light-red']}`}>
                                 Immerse yourself in Spanish Literature by browsing a collection of authors, books, passages, and more.
                             </Typography>
                         </Box>
-                        <Box mt={3}>
-                            <Grid container spacing={3} justify="center">
-                                <Grid item>
-                                    <Link legacyBehavior href="/library">
-                                        <a className={styles.link}>
-                                            <BluePrimaryButton variant="contained">
-                                                <Typography variant="body1" color="inherit">
-                                                    Explore the Library
-                                                </Typography>
-                                            </BluePrimaryButton>
-                                        </a>
+                        <Box sx={{
+                            mt: 3
+                        }}>
+                            <Grid container spacing={3} sx={{
+                                justifyContent: "center"
+                            }}>
+                                <Grid>
+                                    <Link href="/library" className={styles.link}>
+
+                                        <BluePrimaryButton variant="contained">
+                                            <Typography variant="body1" sx={{
+                                                color: "inherit"
+                                            }}>
+                                                Explore the Library
+                                            </Typography>
+                                        </BluePrimaryButton>
+
                                     </Link>
                                 </Grid>
-                                <Grid item>
-                                    <Link legacyBehavior href="/about">
-                                        <a className={styles.link}>
-                                            <BlueSecondaryButton variant="outlined">
-                                                <Typography variant="body1" >
-                                                    Learn More
-                                                </Typography>
-                                            </BlueSecondaryButton>
-                                        </a>
+                                <Grid>
+                                    <Link href="/about" className={styles.link}>
+
+                                        <BlueSecondaryButton variant="outlined">
+                                            <Typography variant="body1" >
+                                                Learn More
+                                            </Typography>
+                                        </BlueSecondaryButton>
+
                                     </Link>
                                 </Grid>
                             </Grid>
@@ -63,5 +73,5 @@ export default function Banner() {
                 </div>
             </div>
         </div>
-    )
+    );
 }

@@ -1,12 +1,12 @@
 import React, {useMemo, useState} from 'react'
 import styles from '../../../../styles/Resource.module.css'
-import {Paper, Box, Typography, Divider} from '@material-ui/core'
+import {Paper, Box, Typography, Divider} from '@mui/material'
 import Link from 'next/link'
 import {SecondaryLink} from '../../../items/links'
 import {BulletList} from '../../../items/lists'
 import { AuthorDetail, GeneralItem, } from '../../../../content/types'
 import { GoldPrimaryButton, GoldSecondaryButton } from '../../../items/buttons'
-import StarIcon from '@material-ui/icons/Star';
+import StarIcon from '@mui/icons-material/Star';
 import axios from 'axios'
 import TextDisplay from '../../../markdown/TextDisplay'
 
@@ -31,30 +31,42 @@ export default function Main({author}:Props) {
                 </div>
                 <div className={styles['content-container']}>
                     <Paper elevation={3}>
-                        <Box px={3}>
+                        <Box sx={{
+                            px: 3
+                        }}>
                             <Box>
                                 <Typography variant="h3" component="h1">
                                     {author.firstName + ' ' + author.lastName}
                                 </Typography>
                             </Box>
-                            <Box pt={1}>
+                            <Box sx={{
+                                pt: 1
+                            }}>
                                 <Typography variant="h6">
                                     {author.birthDate} - {author.deathDate},{' '}
-                                    <Link legacyBehavior href="/library/timeperiods/[slug]" as={`/library/timeperiods/${author.timePeriod?.slug}`}>
-                                        <a>
-                                            <SecondaryLink variant="inherit">
-                                                {author.timePeriod?.name}
-                                            </SecondaryLink>
-                                        </a>
+                                    <Link
+                                        href="/library/timeperiods/[slug]"
+                                        as={`/library/timeperiods/${author.timePeriod?.slug}`}>
+
+                                        <SecondaryLink variant="inherit">
+                                            {author.timePeriod?.name}
+                                        </SecondaryLink>
+
                                     </Link>
                                 </Typography>
                             </Box>
                             <Divider />
 
-                            <Box pt={2}>
+                            <Box sx={{
+                                pt: 2
+                            }}>
                                 <div className={styles['author-grid-container']}>
                                     <div>
-                                        <Box pl={3} pb={1}>
+                                        <Box
+                                            sx={{
+                                                pl: 3,
+                                                pb: 1
+                                            }}>
                                             <Typography variant="h5">
                                                 Key Points
                                             </Typography>
@@ -72,7 +84,11 @@ export default function Main({author}:Props) {
                                         </Box>
                                     </div>
                                     <div>
-                                        <Box pl={3} pb={1}>
+                                        <Box
+                                            sx={{
+                                                pl: 3,
+                                                pb: 1
+                                            }}>
                                             <Typography variant="h5">
                                                 Relevant Works
                                             </Typography>
@@ -109,16 +125,31 @@ export default function Main({author}:Props) {
 
                 </div>
             </div>
-            {detailedInfo && <Box mt={3}>
+            {detailedInfo && <Box sx={{
+                mt: 3
+            }}>
                 <div className={styles['detailed-info']}>
                     <Paper elevation={3}>
-                        <Box px={3} py={3}>
-                            <Box className={styles['title-container']} mb={2} ml={2}>
+                        <Box
+                            sx={{
+                                px: 3,
+                                py: 3
+                            }}>
+                            <Box
+                                className={styles['title-container']}
+                                sx={{
+                                    mb: 2,
+                                    ml: 2
+                                }}>
                                 <Typography variant="h4">
                                     Detailed Info
                                 </Typography>
                             </Box>
-                            <Box ml={2} maxWidth={600}>
+                            <Box
+                                sx={{
+                                    ml: 2,
+                                    maxWidth: 600
+                                }}>
                                 <TextDisplay text={detailedInfo.detailedInfo} />
                             </Box>
                         </Box>
@@ -126,5 +157,5 @@ export default function Main({author}:Props) {
                 </div>
             </Box>}
         </>
-    )
+    );
 }

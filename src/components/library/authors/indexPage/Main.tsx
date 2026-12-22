@@ -1,6 +1,6 @@
 import React from 'react'
 import {AuthorDetail} from '../../../../content/types'
-import {Box, Typography, Grid} from '@material-ui/core'
+import {Box, Typography, Grid} from '@mui/material'
 import Link from 'next/link'
 import {PrimaryLink} from '../../../items/links'
 import {findDate} from '../../../../utils/dates'
@@ -80,8 +80,12 @@ export default function Main({authors:inputAuthors}:Props) {
     }, [filters])
 
     return (
-        <Box px={3}>
-            <Box textAlign="center">
+        <Box sx={{
+            px: 3
+        }}>
+            <Box sx={{
+                textAlign: "center"
+            }}>
                 <Typography variant="h2" component="h1">
                     Authors
                 </Typography>
@@ -89,16 +93,20 @@ export default function Main({authors:inputAuthors}:Props) {
             <Box>
                 <Filters filters={filters} dispatch={filtersDispatch} />
             </Box>
-            {filters.mode === 'list' ? <Box className={styles['list-container']} mt={3}>
+            {filters.mode === 'list' ? <Box className={styles['list-container']} sx={{
+                mt: 3
+            }}>
                 {filteredAuthors.map(author => (
-                    <Box my={1} key={author.slug}>
+                    <Box key={author.slug} sx={{
+                        my: 1
+                    }}>
                         <div data-testid="listAuthorItem">
-                            <Link legacyBehavior href="/library/authors/[slug]" as={`/library/authors/${author.slug}`}>
-                                <a data-testid="authorName">
-                                    <PrimaryLink variant="body1">
-                                        {author.firstName} {author.lastName}
-                                    </PrimaryLink>
-                                </a>
+                            <Link href="/library/authors/[slug]" as={`/library/authors/${author.slug}`} data-testid="authorName">
+
+                                <PrimaryLink variant="body1">
+                                    {author.firstName} {author.lastName}
+                                </PrimaryLink>
+
                             </Link>
                         </div>
                     </Box>
@@ -112,5 +120,5 @@ export default function Main({authors:inputAuthors}:Props) {
                     ))}
             </Box>}
         </Box>
-    )
+    );
 }
