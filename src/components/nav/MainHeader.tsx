@@ -14,6 +14,7 @@ interface Props {
 const navItems = [
     {name: 'About', link: '/about'},
     {name: 'Library', link: '/library'},
+    {name: 'Blog', link: '/maria/blog'},
 
 ]
 

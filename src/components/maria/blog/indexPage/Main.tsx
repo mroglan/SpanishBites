@@ -6,6 +6,7 @@ import BlogTextDisplay from '../../../markdown/BlogTextDisplay'
 import dayjs from 'dayjs'
 import {BluePrimaryButton} from '../../../items/buttons'
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
+import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import { useSprings, animated } from '@react-spring/web'
 import Link from 'next/link'
 import axios from 'axios'
@@ -47,6 +48,32 @@ export default function Main({posts:dbPosts}:Props) {
                         maxWidth: 800,
                         mt: 1
                     }}>
+                    <Box sx={{my: 3}}>
+                        <Paper elevation={3}>
+                            <Box sx={{
+                                px: 3,
+                                py: 2,
+                                display: "flex",
+                                flexWrap: "wrap",
+                                alignItems: "center",
+                                gap: 2
+                            }}>
+                                <Box sx={{flex: "1 1 240px", minWidth: 0}}>
+                                    <Typography variant="h4" sx={{mb: 0.5}}>
+                                        The blog has moved to Medium
+                                    </Typography>
+                                    <Typography variant="body1" color="text.secondary">
+                                        New blog posts can now be found on Medium. The posts below remain here to read.
+                                    </Typography>
+                                </Box>
+                                <BluePrimaryButton variant="contained" endIcon={<OpenInNewIcon />}
+                                href="https://medium.com/@mariacmelend" target="_blank" rel="noopener noreferrer"
+                                sx={{flexShrink: 0}}>
+                                    Read on Medium
+                                </BluePrimaryButton>
+                            </Box>
+                        </Paper>
+                    </Box>
                     <div>
                         {posts.map((post, i) => (
                             <Link key={i} href="/maria/blog/[slug]" as={`/maria/blog/${post.slug}`}>
