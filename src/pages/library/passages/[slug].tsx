@@ -23,9 +23,7 @@ export default function Passage({passage}:Props) {
     return (
         <>
             <Head>
-                <title>
-                    {passage.name} | Spanish Bites
-                </title>
+                <title>{`${passage.name} | Spanish Bites`}</title>
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>

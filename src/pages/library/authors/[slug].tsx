@@ -23,7 +23,7 @@ export default function Author({author}:Props) {
     return (
         <>
             <Head>
-                <title>{author.firstName + ' ' + author.lastName} | Spanish Bites</title>
+                <title>{`${author.firstName} ${author.lastName} | Spanish Bites`}</title>
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>

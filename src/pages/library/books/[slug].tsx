@@ -23,7 +23,7 @@ export default function Book({book}:Props) {
     return (
         <>
             <Head>
-                <title>{book.title} | Spanish Bites</title>
+                <title>{`${book.title} | Spanish Bites`}</title>
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>

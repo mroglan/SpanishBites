@@ -23,7 +23,7 @@ export default function TimePeriod({timePeriod}:Props) {
     return (
         <>
             <Head>
-                <title>{timePeriod.name} | Spanish Bites</title>
+                <title>{`${timePeriod.name} | Spanish Bites`}</title>
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
