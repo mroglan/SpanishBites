@@ -64,5 +64,5 @@ repeats until all have been shown. Most bites were imported from the author's
 original Word documents; edit or replace entries freely.
 
 Unscheduled dates show no bite. A reference to a missing bite is an error. Home
-and library pages resolve the schedule on each request, so a fresh page load
-after midnight shows the new bite. Already-open tabs need a refresh.
+and library pages are static and regenerate at most every 30 minutes, so the new
+bite can appear up to 30 minutes after midnight. Already-open tabs need a refresh.

@@ -1,7 +1,7 @@
 import {authorCards, bookCards, passageCards, timePeriods, genres} from '../../content/catalog'
 import Head from 'next/head'
 import styles from '../../styles/Library.module.css'
-import { GetServerSideProps } from 'next'
+import { GetStaticProps } from 'next'
 import {AuthorCard, BookCard, Genre, TimePeriod, PassageCard, FeaturedBite} from '../../content/types'
 
 import MainHeader from '../../components/nav/MainHeader'
@@ -53,7 +53,7 @@ export default function Library({items}:Props) {
     )
 }
 
-export const getServerSideProps:GetServerSideProps = async () => {
+export const getStaticProps:GetStaticProps = async () => {
 
     const authors = authorCards
     const books = bookCards
@@ -69,5 +69,5 @@ export const getServerSideProps:GetServerSideProps = async () => {
             passages: JSON.parse(JSON.stringify(passages)),
             bite: JSON.parse(JSON.stringify(bite))
         },
-    }}
+    }, revalidate: 1800}
 }

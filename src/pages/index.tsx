@@ -1,5 +1,5 @@
 import Head from 'next/head'
-import {GetServerSideProps} from 'next'
+import {GetStaticProps} from 'next'
 import {getTodayBite} from '../content/schedule'
 import styles from '../styles/Home.module.css'
 import {FeaturedBite} from '../content/types'
@@ -38,9 +38,9 @@ export default function Home({bite}:Props) {
     )
 }
 
-export const getServerSideProps:GetServerSideProps = async () => {
+export const getStaticProps:GetStaticProps = async () => {
 
     const bite = getTodayBite()
 
-    return {props: {bite: JSON.parse(JSON.stringify(bite))}}
+    return {props: {bite: JSON.parse(JSON.stringify(bite))}, revalidate: 1800}
 }
