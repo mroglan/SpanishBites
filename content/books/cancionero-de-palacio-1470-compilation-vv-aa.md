@@ -1,18 +1,12 @@
 ---
 image: ''
-authors:
-  - juan-del-encina
-timePeriod: renaissance
 title: 'Cancionero de Palacio (1470, compilation vv.aa)'
-genres:
+detailedInfo: ''
+timePeriodSlug: renaissance
+authorSlugs:
+  - juan-del-encina
+genreSlugs:
   - folklore
   - poetry
 ---
-
-<!-- field: desc -->
-
 The Cancionero de Palacio is a manuscript compilation of Renaissance pieces of short pieces of popular musical poetry.
-
-<!-- field: detailedInfo -->
-
-

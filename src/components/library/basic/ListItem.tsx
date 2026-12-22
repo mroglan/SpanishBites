@@ -26,7 +26,7 @@ export default function ListItem({title, subtitle, image, link}:Props) {
                         </Grid>
                         <Grid item style={{flexGrow: 1}}>
                             <Box>
-                                <Link href={link.href} as={link.as}>
+                                <Link legacyBehavior href={link.href} as={link.as}>
                                     <a data-testid="listitem-title">
                                         <PrimaryLink variant="body1">
                                             {title}

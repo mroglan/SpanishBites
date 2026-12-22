@@ -11,18 +11,22 @@ spainEvents:
     date: '1870'
   - title: ''
     desc: >-
-      Benito Pérez Galdós starts his *Episodios nacinales*, a collection of forty-six historical
-      novel on Spanish history.
+      Benito Pérez Galdós starts his *Episodios nacinales*, a collection of
+      forty-six historical novel on Spanish history.
     image: ''
     location: ''
     date: '1873'
   - title: ''
-    desc: 'Gaspar Nuñez de Arce writes *Gritos de combate* , a series of articles  on freedom and orden.'
+    desc: >-
+      Gaspar Nuñez de Arce writes *Gritos de combate* , a series of articles  on
+      freedom and orden.
     image: ''
     location: ''
     date: '1875'
   - title: ''
-    desc: 'José María de Perede writes *El sabor de la tierruca*, a model of regional novel.'
+    desc: >-
+      José María de Perede writes *El sabor de la tierruca*, a model of regional
+      novel.
     image: ''
     location: ''
     date: '1882'
@@ -33,7 +37,9 @@ worldEvents:
     location: ''
     date: '1869'
   - title: ''
-    desc: 'Guy de Maupassant writes the short story *A life,* on the tension between stasis and change.'
+    desc: >-
+      Guy de Maupassant writes the short story *A life,* on the tension between
+      stasis and change.
     image: ''
     location: France
     date: '1882'
@@ -43,7 +49,6 @@ worldEvents:
     location: Argentina
     date: '1897'
 ---
-
 In 1927, a series of young writers gathered at the Seville Athenaeum to commemorate the third centenary of Góngora's death. There are writers like García Lorca, Dámaso Alonso, Gerardo Diego, Alberti, Salinas, Vicente Aleixandre, and Luis Cernuda, among the most representative of what would later become the Generation of '27. Of approximate age and similar academic training, they constitute a compact group and all its members were aware of belonging to the group of this literary generation.  
   
  The Generation of ‘27 has been characterized since its origin by the search for a new poetic language, even when each member develops their personal style. These poets' desire for renewal is combined with fair respect for the literature of the past. They admired Unamuno, and especially Antonio Machado, they fairly valued Rubén Darío and felt a fascination for Juan Ramón Jiménez and Bécquer, especially in his early days. In their search for a strictly poetic language, the example of Góngora was decisive, well known by the elaborate language within in his work *Polifemo*.   

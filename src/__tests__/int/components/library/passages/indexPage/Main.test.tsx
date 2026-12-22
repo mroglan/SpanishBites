@@ -6,10 +6,10 @@ import Main from '../../../../../../components/library/passages/indexPage/Main'
 describe('Passage Main Index Page', () => {
 
     const passages = [
-        {_id: '1', name: 'hello', desc: '', englishText: '', spanishText: '', commentary: '', vocab: [], annotations: '',
-        book: {_id: '1', genres: [], authors: [], timePeriod: '', title: '', desc: '', image: '', detailedInfo: ''}}, 
-        {_id: '2', name: 'world', desc: '', englishText: '', spanishText: '', commentary: '', vocab: [], annotations: '',
-        book: {_id: '1', genres: [], authors: [], timePeriod: '', title: '', desc: '', image: '', detailedInfo: ''}}
+        {slug: '1', name: 'hello', desc: '', englishText: '', spanishText: '', commentary: '', vocab: [], annotations: '',
+        book: {slug: '1', genres: [], authors: [], timePeriod: '', title: '', desc: '', image: '', detailedInfo: ''}}, 
+        {slug: '2', name: 'world', desc: '', englishText: '', spanishText: '', commentary: '', vocab: [], annotations: '',
+        book: {slug: '1', genres: [], authors: [], timePeriod: '', title: '', desc: '', image: '', detailedInfo: ''}}
     ]
 
     const wrapper = mount(<Main passages={passages} />)

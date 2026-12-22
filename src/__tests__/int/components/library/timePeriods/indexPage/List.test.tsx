@@ -7,16 +7,16 @@ import styles from '../../../../../../styles/ResourceList.module.css'
 describe('TimePeriods Index Page List', () => {
 
     const timePeriods = [
-        {_id: '', name: '', dateRange: [], intro: '', spainEvents: [], worldEvents: []},
-        {_id: '', name: '', dateRange: [], intro: '', spainEvents: [], worldEvents: []}
+        {slug: '', name: '', dateRange: [], content: '', spainEvents: [], worldEvents: []},
+        {slug: '', name: '', dateRange: [], content: '', spainEvents: [], worldEvents: []}
     ]
-    const authors = [[{_id: '1', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
+    const authors = [[{slug: '1', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
     timePeriod: ''},
-    {_id: '1', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
-    timePeriod: ''}], [{_id: '1', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
+    {slug: '1', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
+    timePeriod: ''}], [{slug: '1', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
     timePeriod: ''}]]
 
-    const books:any = [[{title: '', desc: '', timePeriod: '', authors: ['1'], genres: [], _id: '', image: '', detailedInfo: '' }], []]
+    const books:any = [[{title: '', desc: '', timePeriod: '', authors: ['1'], genres: [], slug: '', image: '', detailedInfo: '' }], []]
 
     const wrapper = mount(<List timePeriods={timePeriods} authors={authors} books={books} />)
 

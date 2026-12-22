@@ -1,16 +1,16 @@
 import React, {useMemo} from 'react'
-import {ClientPassage, ClientUnpopulatedAuthor} from '../../../../database/dbInterfaces'
+import {PassageCard, AuthorCard} from '../../../../content/types'
 import {Box, Typography} from '@material-ui/core'
 import styles from '../../../../styles/Library.module.css'
-import TextDisplay from '../../../mui-rte/TextDisplay'
+import TextDisplay from '../../../markdown/TextDisplay'
 
-interface PreviewPassage extends Omit<ClientPassage, 'book'> {
+interface PreviewPassage extends Omit<PassageCard, 'book'> {
     book: {
-        _id: string;
+        slug: string;
         title: string;
         genres: string[];
         timePeriod: string;
-        authors: ClientUnpopulatedAuthor[];
+        authors: AuthorCard[];
     }
 }
 

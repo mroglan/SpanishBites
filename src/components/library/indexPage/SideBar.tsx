@@ -68,7 +68,7 @@ export default function SideBar({setFilters, closePopup, filters, signedIn}:Prop
                     </SideBarBluePrimaryButton>
                 </li>
                 <li>
-                    <Link href="/library/timeperiods" >
+                    <Link legacyBehavior href="/library/timeperiods" >
                         <a>
                             <SideBarBluePrimaryButton>
                                 <Typography variant="body1">

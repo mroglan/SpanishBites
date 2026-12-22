@@ -1,10 +1,12 @@
 ---
 deathDate: '1958'
 lastName: 'Jiménez '
-timePeriod: generation-of-27
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608669645/test/qcvroffw2skqzuwfuao3.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608669645/test/qcvroffw2skqzuwfuao3.jpg
 keyPoints:
-  - Inlfuenced by Rubén Darío an the symbolism at the beginning of his literary career
+  - >-
+    Inlfuenced by Rubén Darío an the symbolism at the beginning of his literary
+    career
   - Music and color are use often in his poems
   - Went to exile due to the Spanish Civil War
   - Received the Nobel Prize in Literature in 1956
@@ -28,8 +30,8 @@ relevantWorks:
     link: ''
 firstName: Juan Ramón
 birthDate: '1881'
+timePeriodSlug: generation-of-27
 ---
-
 Juan Ramón Jiménez began writing "pure" poetry, in the sense of "simple", with traditional meters, soft musicality, adolescent tone: Arias (1903), Far Gardens (1904). He then adopted the "clothes" of Modernism, without becoming his poetry as lavish as that of its highest representative, Rubén Darío. Typically modernist is the use of color and other sensory elements, brilliant adjectives, as well as the appearance of broad rhythms (Alexandrine is frequent). But Jiménez's modernism is intimate, oriented towards contemplation and sentimental confession. Examples are *Elejias*, *La soledad sonora*, *Poemas májicos y dolientes*, and  *Sonetos espirituales*.The author's evolution represents the overcoming of Modernism (Rubén Dario) towards new and personalistic positions, in which a good part of future poetry will settle.  
   
 Very soon his language is "stripping" until arriving in 1916 to very personal poetry, "outside schools or trends". This is the year that he wrote Diary of a newly married poet, during his honeymoon trip to New York. This is followed by *Eternities* (1918), *Piedra y cielo* (1919), *Poetry* (1923), and *Belleza* (1923) among others. In all of them, the modernist lexicon, sensory adjectives, and sound rhythms have disappeared. It is naked poetry, in which it eliminates the anecdotal to give way to conceptual and emotional concentration. That is why short, dense poems predominate, in concise verses (free or with slight assonances). Later his poetry plunges into new depths (*La estación total*, 1946, and *Animal de fondo*, 1949), a strange mysticism in which the aforementioned thirst for intimacy leads him to dialogue with a "desired and desiring God", without ceasing to advance on the path of spiritual awareness and deep expression. Jiménez, a poet of exceptional sensitivity, is a model of the most demanding aesthetic concerns and of continuous renewal.  

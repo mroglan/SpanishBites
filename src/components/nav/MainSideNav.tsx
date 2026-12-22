@@ -9,7 +9,7 @@ export default function MainSideNav() {
         <Box pl={1}>
             <List component="nav" style={{fontSize: '1.1rem'}}>
                 <ListItem>
-                    <Link href="/library/authors">
+                    <Link legacyBehavior href="/library/authors">
                         <a>
                             <PrimaryLink variant="body1">
                                 Authors
@@ -18,7 +18,7 @@ export default function MainSideNav() {
                     </Link>
                 </ListItem>
                 <ListItem>
-                    <Link href="/library/books">
+                    <Link legacyBehavior href="/library/books">
                         <a>
                             <PrimaryLink variant="body1">
                                 Books
@@ -27,7 +27,7 @@ export default function MainSideNav() {
                     </Link>
                 </ListItem>
                 <ListItem>
-                    <Link href="/library/passages">
+                    <Link legacyBehavior href="/library/passages">
                         <a>
                             <PrimaryLink variant="body1">
                                 Passages
@@ -36,7 +36,7 @@ export default function MainSideNav() {
                     </Link>
                 </ListItem>
                 <ListItem>
-                    <Link href="/library/timeperiods">
+                    <Link legacyBehavior href="/library/timeperiods">
                         <a>
                             <PrimaryLink variant="body1">
                                 Time Periods

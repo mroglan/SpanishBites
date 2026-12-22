@@ -1,22 +1,22 @@
 ---
 deathDate: '1936'
 lastName: Unamuno
-timePeriod: generation-of-98
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601500799/test/ljrugxj19ynmwbko2qrv.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601500799/test/ljrugxj19ynmwbko2qrv.jpg
 keyPoints:
   - 'Outstanding Spanish writer, poet and philosopher '
   - Main exponent of the Spanish Generation of 98'
   - Deeply reflected on ethical questions and the motives of his faith
   - Used literature to analyze himself and understand the world around him
   - >-
-    Search for the Spanish soul, what  he called 'the eternal tradition of the present' versus
-    traditionalism
+    Search for the Spanish soul, what  he called 'the eternal tradition of the
+    present' versus traditionalism
   - >-
-    Advocated for the 'intra-history', a concept he conceived as the history of common people,
-    against the official history
+    Advocated for the 'intra-history', a concept he conceived as the history of
+    common people, against the official history
   - >-
-    He tried to establish the boundaries between individual self-determination and the need for a
-    social ethic
+    He tried to establish the boundaries between individual self-determination
+    and the need for a social ethic
   - Sought to regenerate the moral foundations of Spanish society
 influences:
   - name: Herbert Spencer
@@ -52,8 +52,8 @@ relevantWorks:
     link: ''
 firstName: Miguel de
 birthDate: '1864'
+timePeriodSlug: generation-of-98
 ---
-
 Miguel de Unamuno,  the most notable representative of the literary group Generación del 98',  was an intellectual fighter, vehement and always inciting. He has a style detached from old rhetoric, although he has what he calls his own personal rhetoric. He strives to find a naked literary style, in contrast to the elitists who dress language within finery and duplicity, and whom he critically describes as 'tailors of literature'. His aim is to obtain a language full of plastic accuracy, not elegance. In a permanent struggle with language, he molds it to accurately adjust it to his thoughts, until he achieves what he described as 'dry, precise and fast' language. His lyrics are made of rough and robust rhythms, regardless of any current fashion, reason why they were not appreciated until years later.   
   
 His internal contradictions are reflected in his fondness for paradoxes and antitheses. His genius and creativity lead him to give new meanings to words, relying on his knowledge as a philologist. In his pursuit to renew the narrative technique, hence I called the novel 'nivola'. The author recurred to literature to express his philosophical reflections and resolve his understanding of the different aspects of reality. His personal anguish led him to understand the individual in the most essential terms, as a 'body of flesh and blood', and life as an end in itself. This thought was remarkably projected in works such as *Soliloquios y conversaciones*  (1911) and,  *Del sentimiento trágico de la vida en los hombres y los pueblos* (1913).  

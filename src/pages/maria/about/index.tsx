@@ -3,12 +3,10 @@ import styles from '../../../styles/Basic.module.css'
 import Head from 'next/head'
 import MainHeader from '../../../components/nav/MainHeader'
 import MainFooter from '../../../components/nav/MainFooter'
-import useSWR from 'swr'
 import Main from '../../../components/maria/about/Main'
 
 export default function AboutMaria() {
 
-    const user = null
 
     return (
         <>
@@ -19,7 +17,7 @@ export default function AboutMaria() {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div className={styles.main}>
                     <Main /> 

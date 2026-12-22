@@ -1,8 +1,8 @@
 ---
 deathDate: '1942'
 lastName: Hernández
-timePeriod: generation-of-27
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601586431/test/j9fz6sxr3ufgh7nkt2nr.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601586431/test/j9fz6sxr3ufgh7nkt2nr.jpg
 keyPoints:
   - Self-taught poet and playwright
   - Most of his poetry is based on everyday objects
@@ -23,6 +23,6 @@ relevantWorks:
     link: ''
 firstName: 'Miguel '
 birthDate: '1910'
+timePeriodSlug: generation-of-27
 ---
-
 

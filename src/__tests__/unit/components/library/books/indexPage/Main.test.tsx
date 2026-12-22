@@ -6,8 +6,8 @@ import Main from '../../../../../../components/library/books/indexPage/Main'
 describe('Book Main Index Page', () => {
 
     const books = [
-        {_id: '1', title: '', desc: '', image: '', detailedInfo: '', genres: [], authors: [], timePeriod: ''},
-        {_id: '2', title: '', desc: '', image: '', detailedInfo: '', genres: [], authors: [], timePeriod: ''}
+        {slug: '1', title: '', desc: '', image: '', detailedInfo: '', genres: [], authors: [], timePeriod: ''},
+        {slug: '2', title: '', desc: '', image: '', detailedInfo: '', genres: [], authors: [], timePeriod: ''}
     ]
 
     const wrapper = shallow(<Main books={books} />)

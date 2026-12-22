@@ -1,5 +1,5 @@
 import React, {useState, useReducer, useMemo, useCallback} from 'react'
-import {AuthorPopulatedClientBook} from '../../../../database/dbInterfaces'
+import {BookListItem} from '../../../../content/types'
 import {Box, Typography, Grid} from '@material-ui/core'
 import Link from 'next/link'
 import {PrimaryLink} from '../../../items/links'
@@ -10,7 +10,7 @@ import Filters from './Filters'
 import ListItem from '../../basic/ListItem'
 
 interface Props {
-    books: AuthorPopulatedClientBook[];
+    books: BookListItem[];
 }
 
 interface Filter {
@@ -61,9 +61,9 @@ export default function Main({books}:Props) {
             </Box>
             {filters.mode === 'list' ? <Box className={styles['list-container']} mt={3}>
                 {filteredBooks.map(book => (
-                    <Box my={1} key={book._id}>
+                    <Box my={1} key={book.slug}>
                         <div data-testid="list-book-item">
-                            <Link href="/library/books/[id]" as={`/library/books/${book._id}`}>
+                            <Link legacyBehavior href="/library/books/[slug]" as={`/library/books/${book.slug}`}>
                                 <a data-testid="book-name">
                                     <PrimaryLink variant="body1">
                                         {book.title}
@@ -75,10 +75,10 @@ export default function Main({books}:Props) {
                 ))}
             </Box> : <Box className={styles['detailed-list-container']}>
                     {filteredBooks.map(book => (
-                        <div data-testid="listitem-container" key={book._id}>
+                        <div data-testid="listitem-container" key={book.slug}>
                             <ListItem title={book.title} subtitle={book.authors.map((author, i) => (
                                 author.firstName + ' ' + author.lastName
-                            )).join(', ')} image={book.image} link={{href: '/library/books/[id]', as: `/library/books/${book._id}`}} />
+                            )).join(', ')} image={book.image} link={{href: '/library/books/[slug]', as: `/library/books/${book.slug}`}} />
                         </div>
                     ))}
             </Box>}

@@ -6,8 +6,8 @@ import Main from '../../../../../../components/library/books/indexPage/Main'
 describe('Main Book Index Page', () => {
 
     const books = [
-        {_id: '1', title: 'hello', desc: '', image: '', detailedInfo: '', genres: [], authors: [], timePeriod: ''},
-        {_id: '2', title: 'world', desc: '', image: '', detailedInfo: '', genres: [], authors: [], timePeriod: ''}
+        {slug: '1', title: 'hello', desc: '', image: '', detailedInfo: '', genres: [], authors: [], timePeriod: ''},
+        {slug: '2', title: 'world', desc: '', image: '', detailedInfo: '', genres: [], authors: [], timePeriod: ''}
     ]
 
     const wrapper = mount(<Main books={books} />)

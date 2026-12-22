@@ -1,13 +1,15 @@
 ---
 deathDate: '1999'
 lastName: Alberti
-timePeriod: generation-of-27
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601403515/test/abnpdboyub4zmez5npis.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601403515/test/abnpdboyub4zmez5npis.jpg
 keyPoints:
   - Poet and member of the Generación del '27
   - Wrote avant-garde poetry
   - His style is highly organized and formal
-  - HIs love of his native sea and the nostalgia for his childhood are enduring themes in his wowrk
+  - >-
+    HIs love of his native sea and the nostalgia for his childhood are enduring
+    themes in his wowrk
   - Was awarded the National Prize of Literature in 1924
   - Won the prestigios Spanish Premio Cervantes in 1983
   - Went into exile after the Spanish Civil War because of his Marxist beliefs
@@ -29,8 +31,8 @@ relevantWorks:
     link: ''
 firstName: Rafael
 birthDate: '1902'
+timePeriodSlug: generation-of-27
 ---
-
 Alberti's poetry amazes for its great variety of themes, tones, and styles. In his literary production alternates pure poetry, humor, social anguish, and political passion. In his first work, *Marinero en tierra (1925)*, the fundamental inspiration is nostalgia for his land, its marine environment, and particularly the sea,  which the author remembers from Madrid with a vehement longing for escape. That longing is poured into a flickering and agile lyric, the poems exuding whiteness and vivid color. For the most part, these poetic compositions are inspired by the light forms of the popular lyrics but elaborated with singular finesse.  
 *Cal y Canto* (1926-27) represents a change in trend towards the cultured and the avant-garde. This is the moment of  Gongora's influence, which is manifested in sonnets, compositions in triplets, cult romances, and even a poem in homage to Góngora. In both the classical stanzas and the avant-garde forms, Alberti demonstrates the same abundance of inspiration and the same virtuosity that once reflected in his assimilation of the popular.  
   

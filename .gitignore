@@ -35,3 +35,7 @@ yarn-error.log*
 
 # recovered fauna data (large, not source)
 /data-recovered
+
+# Content Collections generated output
+/.content-collections/
+*.tsbuildinfo

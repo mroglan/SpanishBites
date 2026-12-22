@@ -1,17 +1,27 @@
 ---
 deathDate: '1536'
 lastName: Vega
-timePeriod: renaissance
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601501940/test/bbrc3ymzxrlp0uzdewmt.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601501940/test/bbrc3ymzxrlp0uzdewmt.jpg
 keyPoints:
-  - 'Received and extensive education, mastered five languages and played various musical instruments'
-  - Nobleman and ambassador in the royal court of the Catholic Monarchs Isabel and Fernando
-  - A  took part in numerous battles and campaigns at the service of Charles V across Europe
   - >-
-    A talented poet and military man, he took part in numerous battles and campaigns at the service
-    of the Emperor Charles V across Europe
-  - His writings often make references to classical myths and figures of  Greco-Latin literature
-  - The frequent use  of alliteration provide his poems with an elegant musicality
+    Received and extensive education, mastered five languages and played various
+    musical instruments
+  - >-
+    Nobleman and ambassador in the royal court of the Catholic Monarchs Isabel
+    and Fernando
+  - >-
+    A  took part in numerous battles and campaigns at the service of Charles V
+    across Europe
+  - >-
+    A talented poet and military man, he took part in numerous battles and
+    campaigns at the service of the Emperor Charles V across Europe
+  - >-
+    His writings often make references to classical myths and figures of 
+    Greco-Latin literature
+  - >-
+    The frequent use  of alliteration provide his poems with an elegant
+    musicality
 influences: []
 relevantWorks:
   - name: Sonetos
@@ -28,8 +38,8 @@ relevantWorks:
     link: ''
 firstName: Garcilaso de la
 birthDate: '1501'
+timePeriodSlug: renaissance
 ---
-
 Garcilaso de la Vega is the prototype of the Renaissance knight, heroic soldier, exquisite courtier, avid reader, and refined poet. He begins his literary career in the manner of the 15th-century poets, but his friend, the Barcelona poet Juan Boscán, makes him see that the best poetry is the one cultivated by Italians after the style of Petrarca. To accommodate the formal and thematic break in poetry from the Middle Ages, he introduces Italian stanzas and meters following the Petrarchan literary fashion. During his lifetime he set a new course for Spanish poetry, no other poet having exercised such a considerable influence on the Castilian lyrics.  
   
 Garcilaso soon surpasses Boscán in talent, imprinting an extraordinary personality to his works, with elegant sobriety and meaningful verse,  in contrast with the sometimes monotonous and cliché of the Petrarchism style. Garcilaso feels and transmits pain in his poems, he expresses life in a natural way that brings him closer to a  modern person. In a sense, he is the first modern European poet,  

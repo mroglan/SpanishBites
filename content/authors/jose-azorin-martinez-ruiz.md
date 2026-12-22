@@ -1,14 +1,16 @@
 ---
 deathDate: '1967'
 lastName: Martinez Ruiz
-timePeriod: generation-of-98
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601403657/test/cjslu6ix5kaamreit6pu.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601403657/test/cjslu6ix5kaamreit6pu.jpg
 keyPoints:
   - Very interested in the politics of his time
   - Started his career as a liberal journalist
   - Became also a drama critic and essayist
   - His literary criticism prompted a new interest for the Spanish classics
-  - 'Style composed of short sentences that emphasized the small but enduring elements of existence '
+  - >-
+    Style composed of short sentences that emphasized the small but enduring
+    elements of existence 
   - Elected to the Real Academia Española in 1924
 influences: []
 relevantWorks:
@@ -24,8 +26,8 @@ relevantWorks:
     link: ''
 firstName: José (Azorín)
 birthDate: '1873'
+timePeriodSlug: generation-of-98
 ---
-
 Azorín belonged to Generación del 98, a literary movement that he formed, together with Pío Baroja and Ramiro de Maeztu, and later joined by Miguel de Unamuno, Antonio and Manuel Machado, Angel Ganivet, Ramón María del Valle Inclán and the philologist Ramón Menéndez Pidal, among others. In his youth, he professed revolutionary ideas and published violent anarchist-inspired booklets, such as *Social Notes* (1895) or *Pecuchet, demagogue* (1898). However, he soon drifted towards conservatism, from whose ranks he held various political positions. From his yearnings for revolution, he will move on to an appreciation of the Hispanic “essences”. Similarly, religiously he went from his initial anticlericalism to a serene skepticism, to end up proclaiming in his old age a "firm, clean and calm Catholicism."  
   
 The author shares with his literary companions the interest in regenerating  Spain, adopting a pessimistic and critical attitude towards the Spanish reality in general. Azorin writes with a very personal style, with a preference for a short and precise sentence and minimal, expressionist descriptions, using a  minimum of resources to say as much as possible. His particular aesthetic of life takes him to show great interest in the abandoned towns, the ones of Castile in particular for historical reasons, reevaluating its landscape, traditions, and characters often with a pure and spontaneous language.   

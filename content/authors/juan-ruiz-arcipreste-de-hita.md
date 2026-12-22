@@ -1,24 +1,28 @@
 ---
 deathDate: '1350'
 lastName: Ruiz (Arcipreste de Hita
-timePeriod: middle-ages
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1609365736/test/nozlpyusttwgyxnvcfhv.png'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1609365736/test/nozlpyusttwgyxnvcfhv.png
 keyPoints:
   - Remarkable example of  Castilian medieval poetry
   - 'Best know for his pseduo-autobiographical poem poem El libro de buen amor  '
   - >-
-    His work shows  a considerable  knowledge of classical readings of antiquity, colloquial Arabic,
-    and French literature of his time
-  - His writings offer a complete picture of picaresque society in 14th century Europe
-  - 'His work presents a number of contrasting elements, such as life and death, love and sin.'
+    His work shows  a considerable  knowledge of classical readings of
+    antiquity, colloquial Arabic, and French literature of his time
+  - >-
+    His writings offer a complete picture of picaresque society in 14th century
+    Europe
+  - >-
+    His work presents a number of contrasting elements, such as life and death,
+    love and sin.
 influences: []
 relevantWorks:
   - name: El libro de buen amor
     link: ''
 firstName: 'Juan, '
 birthDate: ca- 1238
+timePeriodSlug: middle-ages
 ---
-
 The Archpriest is one of the greatest European poets of the Middle Ages. His work, *El libro de buen amor*, constitutes a great poetic corpus, of more than seven thousand verses. Its basic literary structure is that of the 'mester de clerecía'. Of an exuberant and overflowing personality, his work seems to be built in a hurry that prevents him from stopping to organize his writings in a strict plan. His stories have an abundance of sincerity and are writing with a  goodhearted feeling, sympathy, and optimism. HIs is a work that for the most part surrenders to the pleasures of the world, mixed with scattered displays of anger and pain. For the most part, the book is an adaptation of the Ars amandi, by the poet Ovidio, although the author also adapts other medieval Latin texts.   
   
 The tone of the work is diverse, ambivalent, and parodic-like at times, serious and devout at other times. The author enhances the realism of what he tells by exposing a wide repertoire of lovemaking possibilities, ranging from the rough shepherd to the great lady, from the single to the married, from the blackberry to the nun, among others. All this is intertwined with a zigzagging theory of love, between cynical and repentant,  spiritually and decidedly carnal, mixing prayers and conversations with Amor and Venus, fables, advice, moralities, and satires. Besides all of this,  his religious faith is also true, even if morality yields to the irrepressible nature of his fresh vitality. His work reflects a restless, flirtatious person, a great enjoyer of sensations and pleasures, always attentive to observe with great detail the people and places he meets, to later describe them with great care and plasticity of literary images.  

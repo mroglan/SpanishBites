@@ -7,9 +7,9 @@ import styles from '../../../../../../styles/Blog.module.css'
 describe('IndexPage Main', () => {
 
     const blogPosts = [
-        {_id: '1', title: '', subtitle: '', content: '', releaseDate: '01-01-2021', keyWords: []},
-        {_id: '2', title: '', subtitle: '', content: '', releaseDate: '01-01-2021', keyWords: []},
-        {_id: '3', title: '', subtitle: '', content: '', releaseDate: '01-01-2021', keyWords: []}
+        {slug: '1', title: '', subtitle: '', content: '', releaseDate: '01-01-2021', keyWords: []},
+        {slug: '2', title: '', subtitle: '', content: '', releaseDate: '01-01-2021', keyWords: []},
+        {slug: '3', title: '', subtitle: '', content: '', releaseDate: '01-01-2021', keyWords: []}
     ]
 
     const wrapper = shallow(<Main posts={blogPosts} />)

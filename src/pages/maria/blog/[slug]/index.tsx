@@ -1,28 +1,26 @@
+import {blogPosts, postsBySlug} from '../../../../content/catalog'
 import { GetStaticPaths, GetStaticPathsContext, GetStaticProps, GetStaticPropsContext } from 'next'
 import React, {useEffect} from 'react'
-import { getPostSlugs, getPost } from '../../../../utils/blog'
 import {useRouter} from 'next/router'
 import BlogPostNotFound from '../../../../components/error/BlogPostNotFound'
-import useSWR from 'swr'
 import Head from 'next/head'
 import styles from '../../../../styles/Basic.module.css'
-import { ClientBlogPost } from '../../../../database/dbInterfaces'
+import type { BlogPost } from '../../../../content/types'
 import MainHeader from '../../../../components/nav/MainHeader'
 import MainFooter from '../../../../components/nav/MainFooter'
 import Main from '../../../../components/maria/blog/indiv/Main'
 import dayjs from 'dayjs'
 
 interface Props {
-    post: ClientBlogPost;
+    post: BlogPost;
 }
 
 export default function BlogPost({post}:Props) {
 
-    if(!post || !post._id) {
+    if(!post || !post.slug) {
         return <BlogPostNotFound />
     }
 
-    const user = null
 
     return (
         <>
@@ -31,7 +29,7 @@ export default function BlogPost({post}:Props) {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div className={styles.main}>
                     <Main post={post} />
@@ -44,15 +42,15 @@ export default function BlogPost({post}:Props) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) => {
+export const getStaticProps:GetStaticProps = (ctx:GetStaticPropsContext) => {
 
     try {
 
-        const date = ctx.params.date as string
+        const date = ctx.params.slug as string
 
 
 
-        const post = await getPost(date)
+        const post = postsBySlug.get(date) || null
 
         return {props: {post}, revalidate: 1800}
     } catch(e) {
@@ -60,12 +58,12 @@ export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) =
     }
 }
 
-export const getStaticPaths:GetStaticPaths = async () => {
+export const getStaticPaths:GetStaticPaths = () => {
 
-    const dates = await getPostSlugs()
+    const dates = blogPosts.map(post => post.slug)
 
     const paths = dates.map(date => ({
-        params: {date}
+        params: {slug: date}
     }))
 
     return {paths, fallback: false}

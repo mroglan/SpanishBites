@@ -1,14 +1,18 @@
 ---
 deathDate: '1470'
 lastName: Martinez de Toledo
-timePeriod: middle-ages
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608844365/test/ryk3c2wps1evfkatsfeo.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608844365/test/ryk3c2wps1evfkatsfeo.jpg
 keyPoints:
   - Pre-Renaissance poet and writer
   - Chaplain of King Juan II of Castile and Archpriest of Talavera
-  - Most important exponent of Castilian prose from the first half of the 15th century
+  - >-
+    Most important exponent of Castilian prose from the first half of the 15th
+    century
   - Known by his writings against worldly love and lust
-  - 'Characterized by a lively, intense and conversational style, intensified with humorous notes'
+  - >-
+    Characterized by a lively, intense and conversational style, intensified
+    with humorous notes
   - Language latinized by hyperbaton and cultisms
   - Grotesque mix of the obscene with ascetic spirituality
 influences: []
@@ -23,6 +27,6 @@ relevantWorks:
     link: ''
 firstName: Alfonso (Arcipreste de Talavera)
 birthDate: '1398'
+timePeriodSlug: middle-ages
 ---
-
 

@@ -1,14 +1,18 @@
 ---
 deathDate: '1939'
 lastName: Machado
-timePeriod: generation-of-98
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608670324/test/y7cttnugldrqnm4hz4jp.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608670324/test/y7cttnugldrqnm4hz4jp.jpg
 keyPoints:
   - 'Leading figure of the Spanish literary movement Generación del ''98 '
   - Evolved form a modernist writer to symbolism with romantic traits
-  - Poetry characterized by a meditative contemplation of  nature existence through nature
+  - >-
+    Poetry characterized by a meditative contemplation of  nature existence
+    through nature
   - Cultivated the social realism
-  - 'His pessimism and contradictions attest to the political factions of the Spain of his time '
+  - >-
+    His pessimism and contradictions attest to the political factions of the
+    Spain of his time 
 influences: []
 relevantWorks:
   - name: 'Soledades: poesías'
@@ -27,8 +31,8 @@ relevantWorks:
     link: ''
 firstName: Antonio
 birthDate: '1875'
+timePeriodSlug: generation-of-98
 ---
-
 Machado was a humble and highly sensitive man with a sober and austere character. Hence, his sensibility made him identified himself so much with the austere Castilian landscape.  To him, poetry was an essential word in time that captures the essence of things in time and space. He also said that 'poetry is the dialogue of man with his time', which indicates the warmth and endearing humanity that permeates all his work.   
   
 His poetic language is progressively refined until it acquires exceptional sobriety and density. It is in his first book, *Soledades* (1903), that he reflects on Modernism in a very intimate way, connecting it to a sentimental Romanticism. Machado writes looking inward, in an intimate monologue, trying to capture what he calls 'the universals of feeling'. His poetry revolves pessimistically around three themes: time, death, and God. That is to say, the problem of destiny, of the human condition. To this three he also adds the positive one of love, although more dreamed than lived. Loneliness, melancholy, or anguish are the results of that look to the bottom of his soul.  

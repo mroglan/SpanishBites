@@ -1,8 +1,8 @@
 ---
 deathDate: '1635'
 lastName: Vega
-timePeriod: baroque
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601501206/test/lbfbfrb2v6ymirmpcjhy.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601501206/test/lbfbfrb2v6ymirmpcjhy.jpg
 keyPoints:
   - 'Outstanding playwright, poet, and novelist of the Spanish Golden Age'
   - One of the most prolific authors in the history of Spanish literature
@@ -39,8 +39,8 @@ relevantWorks:
     link: ''
 firstName: Lope de
 birthDate: '1562'
+timePeriodSlug: baroque
 ---
-
 Lope de Vega's life was a mixture of light and shadows, of passionate gentleness and candor, yet full of inconsistencies of character and regrettable sentimental mistakes. Despite this, his audience adored him and he was the poet of the people. Although his main dedication was the theater, he cultivated most of the genres of his time, including lyrical works, epics, and novels. His poetry is of extraordinary richness and variety,  largely determined by his plays and novels.   
   
 His inspiration is both religious and profane. The themes in both aspects have a strong autobiographical motivation, describing in their verses a great variety of emotional states and sometimes detailed events of their existence. His poems being often hidden recounts of his love affairs, his audience read them eagerly. He masters the art of understanding human sentiments, his works usually having a happy ending, which further enhances the beauty of his poetry. Although he used with skill all the meters, the romance and the sonnet stands out in his repertoire. Eager to emulate the glory of the greatest poets of the Italian Renaissance (Ariosto and Tasso mainly), he wrote two important poems that imitate this style, *La hermosura de Angélica* and  J*erusalem conquistada*.  

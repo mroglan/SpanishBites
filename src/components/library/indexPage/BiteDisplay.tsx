@@ -2,7 +2,7 @@ import React, {useContext} from 'react'
 import styles from '../../../styles/Library.module.css'
 import {LibraryItemsContext} from './Main'
 import {Box, Paper, Typography, Grid, Divider} from '@material-ui/core'
-import TextDisplay from '../../mui-rte/TextDisplay'
+import TextDisplay from '../../markdown/TextDisplay'
 import {BlueDenseButton} from '../../items/buttons'
 import BiteCard from '../bites/BiteCard'
 

@@ -1,5 +1,5 @@
 import React, {useState} from 'react'
-import {ClientCookieUser} from '../../database/dbInterfaces'
+import {} from '../../content/types'
 import {Box, Typography, Grid, Divider, Paper, Drawer, List, ListItem} from '@material-ui/core'
 import {makeStyles} from '@material-ui/core/styles'
 import Link from 'next/link'
@@ -10,7 +10,6 @@ import Router from 'next/router'
 
 interface Props {
     bg: string;
-    user?: ClientCookieUser;
 }
 
 const navItems = [
@@ -19,7 +18,7 @@ const navItems = [
 
 ]
 
-function HeaderContent({user, bg}) {
+function HeaderContent({bg}) {
 
     const [openDrawer, setOpenDrawer] = useState(false)
 
@@ -33,7 +32,7 @@ function HeaderContent({user, bg}) {
         <Box py={2} className={styles['main-root']} textAlign="center" style={{background: bg}}>
             <Grid container alignItems="center" justify="space-between">
                 <Grid item>
-                    <Link href="/">
+                    <Link legacyBehavior href="/">
                         <a className={styles.link}>
                             <Grid container wrap="nowrap" spacing={1} alignItems="center">
                                 <Grid item>
@@ -52,7 +51,7 @@ function HeaderContent({user, bg}) {
                     <Grid container wrap="nowrap" spacing={3} alignItems="center">
                         {navItems.map(item => (
                             <Grid key={item.name} item>
-                                <Link href={item.link}>
+                                <Link legacyBehavior href={item.link}>
                                     <a>
                                         <Typography variant="h6" className={styles.link}>
                                             {item.name}
@@ -88,20 +87,20 @@ function HeaderContent({user, bg}) {
     )
 }
 
-export default function Header({bg, user}:Props) {
+export default function Header({bg}:Props) {
 
     if(bg === 'none') {
         const background = 'hsl(50, 100%, 97%)'
         return (
             <Paper style={{background}} square elevation={3}>
-                <HeaderContent bg={background} user={user} />
+                <HeaderContent bg={background} />
             </Paper>
         )
     }
 
     return (
         <Box>
-            <HeaderContent bg={bg} user={user} />
+            <HeaderContent bg={bg} />
         </Box>
     )
 }

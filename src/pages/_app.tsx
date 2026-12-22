@@ -5,7 +5,6 @@ import App from 'next/app';
 import Head from 'next/head';
 import React from 'react';
 import axios from 'axios'
-import {SWRConfig} from 'swr'
 import Nprogress from 'nprogress'
 import 'nprogress/nprogress.css'
 import Router from 'next/dist/client/router'
@@ -37,7 +36,6 @@ axios.defaults.baseURL = process.env.BASE_URL
 axios.defaults.headers.post['Content-Type'] = 'application/json'
 axios.defaults.withCredentials = true
 
-const fetcher = (url:string) => axios.get(url).then(response => response.data)
 
 export const theme = createMuiTheme({
   palette: {
@@ -110,9 +108,9 @@ export default class MyApp extends App {
                 background: hsl(229, 100%, 81%);
               }
             `}</style>
-            <SWRConfig value={{fetcher}}>
+
               <Component {...pageProps} />
-            </SWRConfig>
+
         </ThemeProvider>
       </React.Fragment>
     );

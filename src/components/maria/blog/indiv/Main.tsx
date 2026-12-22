@@ -1,14 +1,14 @@
 import React from 'react'
-import { ClientBlogPost } from '../../../../database/dbInterfaces';
+import type { BlogPost } from '../../../../content/types';
 import {Box, Typography, Paper} from '@material-ui/core'
-import TextDisplay from '../../../mui-rte/TextDisplay'
-import BlogTextDisplay from '../../../mui-rte/BlogTextDisplay'
+import TextDisplay from '../../../markdown/TextDisplay'
+import BlogTextDisplay from '../../../markdown/BlogTextDisplay'
 import dayjs from 'dayjs'
 import styles from '../../../../styles/Blog.module.css'
 import { Bite } from '../../../items/bites';
 
 interface Props {
-    post: ClientBlogPost;
+    post: BlogPost;
 }
 
 export default function Main({post}:Props) {

@@ -1,11 +1,10 @@
 import {Filters, initialFilters} from '../components/library/indexPage/FiltersPanel'
 import {ignoreCapsAndAccentsRegex} from './regex'
-import {AuthorPopulatedClientBook, ClientPassage, ClientUnpopulatedAuthor, ClientUnpopulatedBook, GeneralItem} from '../database/dbInterfaces'
+import {BookListItem, PassageCard, AuthorCard, BookCard, GeneralItem} from '../content/types'
 import {LibraryItems} from '../pages/library/index'
 import {GetServerSidePropsContext} from 'next'
 import {parseCookies} from 'nookies'
 import axios from 'axios'
-import {mutate} from 'swr'
 
 export const getInitialSettings = async (ctx) => {
     const {librarySettings} = await parseCookies(ctx)
@@ -43,10 +42,10 @@ export const getInfoFromQuery = (params) => {
 }
 
 
-function searchThruAuthors(authors:ClientUnpopulatedAuthor[], search:string, filters:Filters, favorites:GeneralItem[]) {
-    return authors.filter(({firstName, lastName, timePeriod, birthDate, deathDate, _id}) => {
+function searchThruAuthors(authors:AuthorCard[], search:string, filters:Filters, favorites:GeneralItem[]) {
+    return authors.filter(({firstName, lastName, timePeriod, birthDate, deathDate, slug}) => {
         if(!`${firstName} ${lastName}`.match(ignoreCapsAndAccentsRegex(search))) return false
-        if(filters.favorites && !favorites.find(fav => fav.id === _id)) return false
+        if(filters.favorites && !favorites.find(fav => fav.id === slug)) return false
         if(filters.timePeriods.length > 0 && !filters.timePeriods.includes(timePeriod)) return false
         if(filters.birthDate && filters.birthDate !== birthDate) return false
         if(filters.deathDate && filters.deathDate !== deathDate) return false
@@ -54,10 +53,10 @@ function searchThruAuthors(authors:ClientUnpopulatedAuthor[], search:string, fil
     }).map(author => ({...author, type: 'author'}))
 }
 
-function searchThruBooks(books:ClientUnpopulatedBook[], search:string, filters:Filters, favorites:GeneralItem[]) {
-    return books.filter(({title, timePeriod, authors, genres, _id}) => {
+function searchThruBooks(books:BookCard[], search:string, filters:Filters, favorites:GeneralItem[]) {
+    return books.filter(({title, timePeriod, authors, genres, slug}) => {
         if(!title.match(ignoreCapsAndAccentsRegex(search))) return false
-        if(filters.favorites && !favorites.find(fav => fav.id === _id)) return false
+        if(filters.favorites && !favorites.find(fav => fav.id === slug)) return false
         if(filters.timePeriods.length > 0 && !filters.timePeriods.includes(timePeriod)) return false
         if(filters.authors.length > 0 && !filters.authors.find(author => authors.includes(author))) return false
         if(filters.genres.length > 0 && !filters.genres.find(genre => genres.includes(genre))) return false
@@ -65,11 +64,11 @@ function searchThruBooks(books:ClientUnpopulatedBook[], search:string, filters:F
     }).map(book => ({...book, type: 'book'}))
 }
 
-function searchThruPassages(passages:ClientPassage[], search:string, filters:Filters, favorites:GeneralItem[]) {
-    return passages.filter(({name, book, _id}) => {
+function searchThruPassages(passages:PassageCard[], search:string, filters:Filters, favorites:GeneralItem[]) {
+    return passages.filter(({name, book, slug}) => {
         if(!name.match(ignoreCapsAndAccentsRegex(search))) return false
-        if(filters.favorites && !favorites.find(fav => fav.id === _id)) return false
-        if(filters.books.length > 0 && !filters.books.includes(book ? book._id : '')) return false
+        if(filters.favorites && !favorites.find(fav => fav.id === slug)) return false
+        if(filters.books.length > 0 && !filters.books.includes(book ? book.slug : '')) return false
         if(filters.timePeriods.length > 0 && !filters.timePeriods.includes(book?.timePeriod)) return false
         if(filters.authors.length > 0 && !filters.authors.find(author => book.authors.includes(author))) return false
         if(filters.genres.length > 0 && !filters.genres.find(genre => book.genres.includes(genre))) return false
@@ -95,43 +94,43 @@ export function findDisplayItems(libraryItems:LibraryItems, search:string, filte
 }
 
 
-function getListItemInfoForPassage(item:ClientPassage&{type:string}) {
+function getListItemInfoForPassage(item:PassageCard&{type:string}) {
     return {
         title: item.name,
         subtitle: item.book?.title,
         image: item.book?.image,
         link: {
-            href: '/library/passages/[id]',
-            as: `/library/passages/${item._id}`
+            href: '/library/passages/[slug]',
+            as: `/library/passages/${item.slug}`
         }
     }
 }
 
-function getListInfoForBook(item:ClientUnpopulatedBook&{type:string}, authors:ClientUnpopulatedAuthor[]) {
+function getListInfoForBook(item:BookCard&{type:string}, authors:AuthorCard[]) {
     return {
         title: item.title,
-        subtitle: item.authors.map(author => authors.find(a => a._id === author)).map(a => `${a.firstName} ${a.lastName}`).join(', '),
+        subtitle: item.authors.map(author => authors.find(a => a.slug === author)).map(a => `${a.firstName} ${a.lastName}`).join(', '),
         image: item.image,
         link: {
-            href: '/library/books/[id]',
-            as: `/library/books/${item._id}`
+            href: '/library/books/[slug]',
+            as: `/library/books/${item.slug}`
         }
     }
 }
 
-function getListInfoForAuthor(item:ClientUnpopulatedAuthor&{type:string}) {
+function getListInfoForAuthor(item:AuthorCard&{type:string}) {
     return {
         title: `${item.firstName} ${item.lastName}`,
         subtitle: `${item.birthDate} - ${item.deathDate}`,
         image: item.image,
         link: {
-            href: '/library/authors/[id]',
-            as: `/library/authors/${item._id}`
+            href: '/library/authors/[slug]',
+            as: `/library/authors/${item.slug}`
         }
     }
 }
 
-export function getListItemInfo(items, authors:ClientUnpopulatedAuthor[]) {
+export function getListItemInfo(items, authors:AuthorCard[]) {
     return items.map(item => item.type === 'author' ? getListInfoForAuthor(item) : item.type === 'book' ? getListInfoForBook(item, authors) :
     getListItemInfoForPassage(item))
 }

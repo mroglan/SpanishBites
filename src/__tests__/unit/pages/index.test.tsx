@@ -7,7 +7,7 @@ import styles from '../../../styles/Home.module.css'
 
 describe('Landing Page', () => {
 
-    const bite = {_id: '', name: '', author: '', image: '', work: '', text: '', desc: '', dates: []}
+    const bite = {slug: '', name: '', author: '', image: '', work: '', text: '', desc: '', dates: []}
 
     const wrapper = shallow(<App bite={bite} />)
 

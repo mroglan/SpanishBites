@@ -1,10 +1,10 @@
 import React, {useState, useMemo} from 'react'
-import {ClientTimePeriod, ClientUnpopulatedAuthor, ClientUnpopulatedBook, ClientBook} from '../../../../database/dbInterfaces'
+import {TimePeriod, AuthorCard, BookCard, BookDetail} from '../../../../content/types'
 import styles from '../../../../styles/ResourceList.module.css'
 import {Box, Typography, Divider, Grid, Collapse} from '@material-ui/core'
 import Link from 'next/link'
 import {PrimaryLink, SecondaryLink} from '../../../items/links'
-import TextDisplay from '../../../mui-rte/TextDisplay'
+import TextDisplay from '../../../markdown/TextDisplay'
 import {SmallCollage} from '../../../items/collage'
 import Accordion from '@material-ui/core/Accordion';
 import AccordionSummary from '@material-ui/core/AccordionSummary';
@@ -12,9 +12,9 @@ import AccordionDetails from '@material-ui/core/AccordionDetails';
 import ExpandMoreIcon from '@material-ui/icons/ExpandMore';
 
 interface Props {
-    timePeriods: ClientTimePeriod[];
-    authors: ClientUnpopulatedAuthor[][];
-    books: ClientBook[][];
+    timePeriods: TimePeriod[];
+    authors: AuthorCard[][];
+    books: BookDetail[][];
 }
 
 interface ContentItem {
@@ -34,7 +34,7 @@ export function ContentItem({title, subtitle, img}:ContentItem) {
                 </Grid>
                 <Grid item style={{flexGrow: 1}}>
                     <Box>
-                        <Link href={title.href} as={title.as}>
+                        <Link legacyBehavior href={title.href} as={title.as}>
                             <a data-testid="authorName">
                                 <PrimaryLink variant="body1">
                                     {title.text}
@@ -67,8 +67,8 @@ export default function List({timePeriods, authors, books}:Props) {
         return authors.map(authorArr => authorArr.map(author => ({
             title: {
                 text: author.firstName + ' ' + author.lastName,
-                href: '/library/authors/[id]',
-                as: `/library/authors/${author._id}`
+                href: '/library/authors/[slug]',
+                as: `/library/authors/${author.slug}`
             },
             subtitle: `${author.birthDate} - ${author.deathDate}`,
             img: author.image
@@ -79,8 +79,8 @@ export default function List({timePeriods, authors, books}:Props) {
         return books.map(bookArr => bookArr.map(book => ({
             title: {
                 text: book.title,
-                href: '/library/books/[id]',
-                as: `/library/books/${book._id}`
+                href: '/library/books/[slug]',
+                as: `/library/books/${book.slug}`
             },
             subtitle: book.authors.map((author, i) => (
                 author.firstName + ' ' + author.lastName + (i + 1 === book.authors.length ? '' : ', ' )
@@ -95,7 +95,7 @@ export default function List({timePeriods, authors, books}:Props) {
                 <div className={`${styles['period-root']} ${i + 1 < timePeriods.length ? styles['timeline-line'] : ''}`} key={i}>
                     <div className={`${styles['period-content']} ${i > 0 ? styles['top-dot'] : ''} ${i + 1 < timePeriods.length ? styles['bottom-dot'] : ''}`}>
                         <Box textAlign="center">
-                            <Link href="/library/timeperiods/[id]" as={`/library/timeperiods/${period._id}`}>
+                            <Link legacyBehavior href="/library/timeperiods/[slug]" as={`/library/timeperiods/${period.slug}`}>
                                 <a data-testid="periodListItemName">
                                     <PrimaryLink variant="h5">
                                         {period.name} ({period.dateRange[0]} - {period.dateRange[1]})
@@ -107,7 +107,7 @@ export default function List({timePeriods, authors, books}:Props) {
                             <Collapse in={!previewOnly[i]} collapsedHeight={100}>
                                 <div style={{ overflow: 'hidden'}}
                                 data-testid="periodListItemIntro">
-                                    <TextDisplay text={period.intro} />
+                                    <TextDisplay text={period.content} />
                                 </div>
                             </Collapse>
                             {previewOnly[i] && <Box mt={0}>
@@ -154,7 +154,7 @@ export default function List({timePeriods, authors, books}:Props) {
                                 </AccordionDetails>
                             </Accordion>
                         </Box>
-                        <div className={styles['timeperiod-marker']} id={period._id} />
+                        <div className={styles['timeperiod-marker']} id={period.slug} />
                     </div>
                 </div>
             ))}

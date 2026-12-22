@@ -21,7 +21,7 @@ export default function BiteSize() {
                         <Typography display="inline" variant="body1" className={`${styles['catamaran']} ${styles['body-text']}`}>
                             Every day, you can visit the Spanish Bites library to see a new{' '}
                         </Typography>
-                        <Link href="/library?bite=true">
+                        <Link legacyBehavior href="/library?bite=true">
                             <a>
                                 <SecondaryLink display="inline" className={`${styles['catamaran']} ${styles['body-text']}`}>
                                     “bite”

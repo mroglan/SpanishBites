@@ -5,7 +5,7 @@ import Main from '../../../../../components/library/indexPage/Main'
 import {initialSettings} from '../../../../../pages/library/index'
 
 const libraryItems = {authors: [], books: [], timePeriods: [], genres: [], passages: [], bite: {
-    _id: '', author: '', name: '', image: '', work: '', text: '', desc: '', dates: []
+    slug: '', author: '', name: '', image: '', work: '', text: '', desc: '', dates: []
 }}
 
 describe('Main Library', () => {

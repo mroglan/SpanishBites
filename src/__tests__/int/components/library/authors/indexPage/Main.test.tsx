@@ -7,10 +7,10 @@ import styles from '../../../../../../styles/ResourceList.module.css'
 describe('Author Main Index Page', () => {
 
     const authors = [
-        {_id: '1', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
-        timePeriod: {name: '', _id: '', dateRange: ['', ''], intro: '', worldEvents: [], spainEvents: []}},
-        {_id: '2', firstName: 'lol', lastName: 'e', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
-        timePeriod: {name: '', _id: '', dateRange: ['', ''], intro: '', worldEvents: [], spainEvents: []}}
+        {slug: '1', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
+        timePeriod: {name: '', slug: '', dateRange: ['', ''], content: '', worldEvents: [], spainEvents: []}},
+        {slug: '2', firstName: 'lol', lastName: 'e', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
+        timePeriod: {name: '', slug: '', dateRange: ['', ''], content: '', worldEvents: [], spainEvents: []}}
     ]
 
     const wrapper = mount(<Main authors={authors} />)

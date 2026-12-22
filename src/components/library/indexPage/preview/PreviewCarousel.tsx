@@ -7,7 +7,6 @@ import CloseIcon from '@material-ui/icons/Close';
 import LaunchIcon from '@material-ui/icons/Launch';
 import StarBorderIcon from '@material-ui/icons/StarBorder';
 import StarIcon from '@material-ui/icons/Star';
-import useSWR, { mutate } from 'swr'
 import {FavoritesContext} from '../Main'
 import axios from 'axios'
 
@@ -28,7 +27,7 @@ export default memo(function PreviewCarousel({item, closePreview}:Props) {
 
     useMemo(() => {
         if(!favorites) return
-        const isFavorite = !!favorites.find(fav => fav.id === item._id)
+        const isFavorite = !!favorites.find(fav => fav.id === item.slug)
         if(marked === isFavorite) return
         setMarked(isFavorite)
     }, [item, favorites])
@@ -53,7 +52,7 @@ export default memo(function PreviewCarousel({item, closePreview}:Props) {
                 <Box mb={1}>
                     <Grid container justify="center">
                         <Grid item>
-                            <Link href={`/library/${item.type}s/[id]`} as={`/library/${item.type}s/${item._id}`}>
+                            <Link legacyBehavior href={`/library/${item.type}s/[slug]`} as={`/library/${item.type}s/${item.slug}`}>
                                 <a>
                                     <BlueDenseButton>
                                         Visit Page

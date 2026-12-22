@@ -7,21 +7,21 @@ import styles from '../../../../../../styles/ResourceList.module.css'
 describe('TimePeriods Index Page Main', () => {
 
     const timePeriods = [
-        {_id: 'period1', name: '', dateRange: [], intro: '', spainEvents: [], worldEvents: []},
-        {_id: 'period2', name: '', dateRange: [], intro: '', spainEvents: [], worldEvents: []}
+        {slug: 'period1', name: '', dateRange: [], content: '', spainEvents: [], worldEvents: []},
+        {slug: 'period2', name: '', dateRange: [], content: '', spainEvents: [], worldEvents: []}
     ]
-    const authors = [{_id: '1', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
+    const authors = [{slug: '1', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
     timePeriod: 'period1'},
-    {_id: '2', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
+    {slug: '2', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
     timePeriod: 'period2'},
-    {_id: '3', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
+    {slug: '3', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
     timePeriod: 'period1'},
-    {_id: '4', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
+    {slug: '4', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
     timePeriod: 'period2'},
-    {_id: '5', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
+    {slug: '5', firstName: 'test', lastName: 'a', keyPoints: [''], relevantWorks: [], birthDate: '', deathDate: '', image: '', detailedInfo: '',
     timePeriod: 'period2'}]
 
-    const books = [{title: '', desc: '', timePeriod: 'period1', authors: ['1'], genres: [], _id: '', image: '', detailedInfo: '' }]
+    const books = [{title: '', desc: '', timePeriod: 'period1', authors: ['1'], genres: [], slug: '', image: '', detailedInfo: '' }]
 
     const wrapper = mount(<Main timePeriods={timePeriods} authors={authors} books={books} />)
 

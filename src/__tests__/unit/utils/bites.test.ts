@@ -1,10 +1,10 @@
 import config from '../../../../config/bite-schedule.json'
-import {getTodayBite, scheduledBiteSlug} from '../../../utils/bites'
-import {readRecords} from '../../../utils/content'
+import {getTodayBite, scheduledBiteSlug} from '../../../content/schedule'
+import {allBites} from 'content-collections'
 
 describe('bite schedule', () => {
     it('covers every day through 2030 with existing bites, including leap day', () => {
-        const slugs = new Set(readRecords('bites').map(b => b._id))
+        const slugs = new Set(allBites.map(b => b.slug))
         let count = 0
         for (let day = new Date('2026-12-21T12:00:00Z'); day <= new Date('2030-12-31T12:00:00Z'); day.setUTCDate(day.getUTCDate() + 1)) {
             expect(slugs.has(config.schedule[day.toISOString().slice(0,10)])).toBe(true)
@@ -20,7 +20,7 @@ describe('bite schedule', () => {
         expect(scheduledBiteSlug(config, new Date('2027-07-02T05:00:00Z'))).toBe(config.schedule['2027-07-02'])
     })
     it('returns the scheduled record and no bite outside the schedule', async () => {
-        expect((await getTodayBite(new Date('2026-12-21T18:00:00Z')))._id).toBe('caesura')
+        expect((await getTodayBite(new Date('2026-12-21T18:00:00Z'))).slug).toBe('caesura')
         expect(await getTodayBite(new Date('2031-01-01T18:00:00Z'))).toBeNull()
     })
 })

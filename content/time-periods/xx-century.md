@@ -7,4 +7,3 @@ spainEvents: []
 worldEvents: []
 ---
 
-

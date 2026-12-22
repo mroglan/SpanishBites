@@ -3,33 +3,25 @@ import {Box, Typography, Divider, NoSsr} from '@material-ui/core'
 import Link from 'next/link'
 import styles from '../../../../styles/Resource.module.css'
 import {SecondaryLink} from '../../../items/links'
-import TextDisplay from '../../../mui-rte/TextDisplay'
-import {ClientCookieUser, FullyPopulatedClientPassage, GeneralItem} from '../../../../database/dbInterfaces'
+import TextDisplay from '../../../markdown/TextDisplay'
+import {PassageDetail, GeneralItem} from '../../../../content/types'
 import PassageDisplay from './PassageDisplay'
 import AnalysisDisplay from './AnalysisDisplay'
-import useSWR from 'swr'
 import {GoldSecondaryButton} from '../../../items/buttons'
 
 interface Props {
-    passage: FullyPopulatedClientPassage;
-    user: ClientCookieUser;
+    passage: PassageDetail;
 }
 
-export default function Main({passage, user}:Props) {
+export default function Main({passage}:Props) {
 
     const authors:any[] = passage.authors
 
-    const favorites = null; const isValidating = false
 
     const resourceInfo = passage
 
-    const [loading, setLoading] = useState(false)
 
 
-    const isFavorite = useMemo(() => {
-        if(!favorites) return false
-        return !!favorites.find(fav => fav.id === passage._id)
-    }, [isValidating, favorites])
 
     return (
         <div className={styles['passage-main']}>
@@ -42,7 +34,7 @@ export default function Main({passage, user}:Props) {
                 <Box mt={1}>
                     <Typography variant="h6">
                         {passage.book && <span>
-                            From <Link href="/library/books/[id]" as={`/library/books/${passage.book._id}`}>
+                            From <Link legacyBehavior href="/library/books/[slug]" as={`/library/books/${passage.book.slug}`}>
                             <a>
                                 <SecondaryLink variant="inherit">
                                     <i>{passage.book.title}</i>
@@ -52,7 +44,7 @@ export default function Main({passage, user}:Props) {
                         </span>} 
                         {passage.authors.length > 0 && <span>
                             {' '}by {authors.map((author, i) => (
-                                <Link key={i} href="/library/authors/[id]" as={`/library/authors/${author._id}`}>
+                                <Link legacyBehavior key={i} href="/library/authors/[slug]" as={`/library/authors/${author.slug}`}>
                                     <a>
                                         <SecondaryLink variant="inherit">
                                             {author.firstName + ' ' + author.lastName}
@@ -77,7 +69,7 @@ export default function Main({passage, user}:Props) {
                         <PassageDisplay englishText={passage.englishText} spanishText={passage.spanishText} vocab={passage.vocab} />
                     </Box>
                 </div>
-                <AnalysisDisplay info={resourceInfo} user={user} passageId={passage._id}/>
+                <AnalysisDisplay info={resourceInfo} passageId={passage.slug}/>
             </div>
         </div>
     )

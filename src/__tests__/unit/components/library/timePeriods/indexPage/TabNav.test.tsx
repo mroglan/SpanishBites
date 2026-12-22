@@ -6,8 +6,8 @@ import TabNav from '../../../../../../components/library/timePeriods/indexPage/T
 describe('TimePeriod TabNav', () => {
 
     const timePeriods = [
-        {_id: '', name: '', dateRange: [], intro: '', spainEvents: [], worldEvents: []},
-        {_id: '', name: '', dateRange: [], intro: '', spainEvents: [], worldEvents: []}
+        {slug: '', name: '', dateRange: [], content: '', spainEvents: [], worldEvents: []},
+        {slug: '', name: '', dateRange: [], content: '', spainEvents: [], worldEvents: []}
     ]
 
     const wrapper = shallow(<TabNav timePeriods={timePeriods} />)

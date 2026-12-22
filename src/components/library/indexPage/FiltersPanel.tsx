@@ -2,7 +2,7 @@ import React, {useState, useReducer, useContext, useMemo} from 'react'
 import styles from '../../../styles/Library.module.css'
 import {Grid, Typography, Box, FormControl, Select, MenuItem, InputLabel, TextField} from '@material-ui/core'
 import Autocomplete from '@material-ui/lab/Autocomplete'
-import {ClientUnpopulatedAuthor, ClientUnpopulatedBook, ClientGenre, ClientTimePeriod} from '../../../database/dbInterfaces'
+import {AuthorCard, BookCard, Genre, TimePeriod} from '../../../content/types'
 
 import {LibraryItemsContext} from './Main'
 import {GrayDenseButton, BlueDenseButton} from '../../items/buttons'
@@ -55,7 +55,7 @@ function filtersReducer(state, {type, payload}:{type:string;payload:string|strin
 interface TimePeriodSelectProps {
     value: string[];
     dispatch: any;
-    periods: ClientTimePeriod[];
+    periods: TimePeriod[];
 }
 
 interface LifeSpanProps {
@@ -67,29 +67,29 @@ interface LifeSpanProps {
 interface AuthorSelectProps {
     value: string[];
     dispatch: any;
-    authors: ClientUnpopulatedAuthor[];
+    authors: AuthorCard[];
 }
 
 interface GenreSelectProps {
     value: string[];
     dispatch: any;
-    genres: ClientGenre[];
+    genres: Genre[];
 }
 
 interface BookSelectProps {
     value: string[];
     dispatch: any;
-    books: ClientUnpopulatedBook[];
+    books: BookCard[];
 }
 
 export function BookSelect({value, dispatch, books}:BookSelectProps) {
 
-    const options = books.map(book => ({_id: book._id, label: book.title}))
+    const options = books.map(book => ({slug: book.slug, label: book.title}))
 
-    const valArray = value.map(val => options.find(option => option._id === val))
+    const valArray = value.map(val => options.find(option => option.slug === val))
 
-    const updateFilter = (e, values:{_id:string;label:string}[]) => {
-        const ids = values.map(value => value._id)
+    const updateFilter = (e, values:{slug:string;label:string}[]) => {
+        const ids = values.map(value => value.slug)
         dispatch({type: 'CHANGE_BOOKS', payload: ids})
     }
 
@@ -105,7 +105,7 @@ export function BookSelect({value, dispatch, books}:BookSelectProps) {
             <Grid style={{flexGrow: 1}} item>
                 <FormControl fullWidth>
                     <Autocomplete multiple id="book-input" options={options} getOptionLabel={(option:any) => option.label}
-                    getOptionSelected={(option, value) => option._id === value._id} ListboxProps={{'data-testid': 'book-options'}}
+                    getOptionSelected={(option, value) => option.slug === value.slug} ListboxProps={{'data-testid': 'book-options'}}
                     renderInput={(params) => (
                         <TextField {...params} variant="standard" />
                     )} onChange={updateFilter} value={valArray} data-testid="book-select-input"
@@ -118,12 +118,12 @@ export function BookSelect({value, dispatch, books}:BookSelectProps) {
 
 export function GenreSelect({value, dispatch, genres}:GenreSelectProps) {
 
-    const options = genres.map(genre => ({_id: genre._id, label: genre.name}))
+    const options = genres.map(genre => ({slug: genre.slug, label: genre.name}))
 
-    const valArray = value.map(val => options.find(option => option._id === val))
+    const valArray = value.map(val => options.find(option => option.slug === val))
 
-    const updateFilter = (e, values:{_id:string;label:string;}[]) => {
-        const ids = values.map(value => value._id)
+    const updateFilter = (e, values:{slug:string;label:string;}[]) => {
+        const ids = values.map(value => value.slug)
         dispatch({type: 'CHANGE_GENRES', payload: ids})
     }
 
@@ -139,7 +139,7 @@ export function GenreSelect({value, dispatch, genres}:GenreSelectProps) {
             <Grid style={{flexGrow: 1}} item>
                 <FormControl fullWidth>
                     <Autocomplete multiple id="genre-input" options={options} getOptionLabel={(option:any) => option.label}
-                    getOptionSelected={(option, value) => option._id === value._id}
+                    getOptionSelected={(option, value) => option.slug === value.slug}
                     renderInput={(params) => (
                         <TextField {...params} variant="standard" />
                     )} onChange={updateFilter} value={valArray}
@@ -152,12 +152,12 @@ export function GenreSelect({value, dispatch, genres}:GenreSelectProps) {
 
 export function AuthorSelect({value, dispatch, authors}:AuthorSelectProps) {
 
-    const options = authors.map(author => ({_id: author._id, label: author.firstName + ' ' + author.lastName}))
+    const options = authors.map(author => ({slug: author.slug, label: author.firstName + ' ' + author.lastName}))
 
-    const valArray = value.map(val => options.find(option => option._id === val))
+    const valArray = value.map(val => options.find(option => option.slug === val))
 
-    const updateFilter = (e, values:{_id:string;label:string;}[]) => {
-        const ids = values.map(value => value._id)
+    const updateFilter = (e, values:{slug:string;label:string;}[]) => {
+        const ids = values.map(value => value.slug)
         dispatch({type: 'CHANGE_AUTHORS', payload: ids})
     }
 
@@ -173,7 +173,7 @@ export function AuthorSelect({value, dispatch, authors}:AuthorSelectProps) {
             <Grid style={{flexGrow: 1}} item>
                 <FormControl fullWidth>
                     <Autocomplete multiple id="author-input" options={options} getOptionLabel={(option:any) => option.label}
-                    getOptionSelected={(option, value) => option._id === value._id}
+                    getOptionSelected={(option, value) => option.slug === value.slug}
                     renderInput={(params) => (
                         <TextField {...params} variant="standard" />
                     )} onChange={updateFilter} value={valArray}
@@ -216,13 +216,13 @@ export function LifeSpan({birthDate, deathDate, dispatch}:LifeSpanProps) {
 
 export function TimePeriodSelect({value, dispatch, periods}:TimePeriodSelectProps) {
 
-    const options = [...periods.map(period => ({_id: period._id, title: period.name,
+    const options = [...periods.map(period => ({slug: period.slug, title: period.name,
          label: `${period.name} (${period.dateRange[0]}-${period.dateRange[1]})`}))]
 
-    const valArray = value.map(val => options.find(option => option._id === val))
+    const valArray = value.map(val => options.find(option => option.slug === val))
 
-    const updateFilter = (e, values:{_id:string,label:string,title:string}[]) => {
-        const ids = values.map(value => value._id)
+    const updateFilter = (e, values:{slug:string,label:string,title:string}[]) => {
+        const ids = values.map(value => value.slug)
         dispatch({type: 'CHANGE_TIME_PERIODS', payload: ids})
     }
 
@@ -238,12 +238,12 @@ export function TimePeriodSelect({value, dispatch, periods}:TimePeriodSelectProp
             <Grid style={{flexGrow: 1}} item>
                 <FormControl fullWidth>
                     <Autocomplete multiple id="time-period-input" options={options} getOptionLabel={(option:any) => option.title}
-                    getOptionSelected={(option, value) => option._id === value._id}
+                    getOptionSelected={(option, value) => option.slug === value.slug}
                     renderInput={(params) => (
                         <TextField {...params} variant="standard" />
                     )} onChange={updateFilter} 
                     renderOption={(option) => {
-                        return <option key={option._id} value={option}>{option.label}</option>
+                        return <option key={option.slug} value={option}>{option.label}</option>
                     }} value={valArray}
                     /> 
                 </FormControl>

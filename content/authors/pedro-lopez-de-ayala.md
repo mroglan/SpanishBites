@@ -1,16 +1,16 @@
 ---
 deathDate: '1407'
 lastName: López de Ayala
-timePeriod: middle-ages
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608670231/test/vght9haknnr8y9adpapm.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608670231/test/vght9haknnr8y9adpapm.jpg
 keyPoints:
   - 'Statesman, chancellor, and coutier'
   - 'Cultured man, politician, diplomat, and warrior'
   - Chronicler of Four Spanish Kings
   - Wrote about history and also poetry
   - >-
-    Satirical and didactical writer that describes his contemporaries and their social, religious,
-    and political values
+    Satirical and didactical writer that describes his contemporaries and their
+    social, religious, and political values
 influences: []
 relevantWorks:
   - name: Rimado de palacio
@@ -23,8 +23,8 @@ relevantWorks:
     link: ''
 firstName: Pedro
 birthDate: '1332'
+timePeriodSlug: middle-ages
 ---
-
 Ayala belongs to one of the noble families who obtained great benefits from the civil war between Pedro I and Enrique II. Although the change of sides during the civil war was very favorable for his political career, it tormented him to some extent and this feeling undoubtedly influenced his work, in particular *Rimado de Palacio*.   
   
 The diplomatic positions that he holds in various embassies allow him to come into contact with the most relevant writers of his time. Despite the extensive contact and knowledge of contemporary literature styles, he cannot be considered a humanist of his epoch. On the contrary, his works are anchored in the purest medieval tradition. However, he introduces books previously unknown in Castile and fosters an atmosphere of respect and interest in culture among the Castilian nobility, to which he belongs.  

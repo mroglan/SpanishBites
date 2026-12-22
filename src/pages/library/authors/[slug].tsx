@@ -1,8 +1,6 @@
-import {collection} from '../../../utils/content'
+import {authorCards, authorDetail} from '../../../content/catalog'
 import { GetStaticPaths, GetStaticProps } from "next";
-import {DBAuthor, ClientAuthor} from '../../../database/dbInterfaces'
-import useSWR from 'swr'
-import {getAuthor} from '../../../utils/authors'
+import {AuthorDetail} from '../../../content/types'
 import Head from 'next/head'
 import Link from 'next/link'
 import styles from '../../../styles/Resource.module.css'
@@ -16,16 +14,15 @@ import axios from 'axios'
 import Main from '../../../components/library/authors/indiv/Main'
 
 interface Props {
-    author: ClientAuthor;
+    author: AuthorDetail;
 }
 
 export default function Author({author}:Props) {
 
-    if(!author || !author._id) {
+    if(!author || !author.slug) {
         return <ResourceNotFound />
     }
 
-    const user = null
 
 
     return (
@@ -35,10 +32,10 @@ export default function Author({author}:Props) {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div className={styles.content}>
-                    <Main author={author} user={user}/>
+                    <Main author={author}/>
                 </div>
                 <div className={styles.footer}>
                     <MainFooter />
@@ -48,12 +45,12 @@ export default function Author({author}:Props) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async (ctx) => {
+export const getStaticProps:GetStaticProps = (ctx) => {
 
     try {
-        const id = ctx.params.id as string
+        const id = ctx.params.slug as string
 
-        const author = await getAuthor(id)
+        const author = authorDetail(id)
 
         return {props: {author}, revalidate: 1800}
     } catch(e) {
@@ -61,4 +58,4 @@ export const getStaticProps:GetStaticProps = async (ctx) => {
     }
 }
 
-export const getStaticPaths:GetStaticPaths = async () => ({paths: collection('authors').map(r => ({params: {id: r._id}})), fallback: false})
+export const getStaticPaths:GetStaticPaths = () => ({paths: authorCards.map(r => ({params: {slug: r.slug}})), fallback: false})

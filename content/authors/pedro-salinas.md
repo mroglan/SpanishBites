@@ -1,8 +1,8 @@
 ---
 deathDate: '1951'
 lastName: Salinas
-timePeriod: generation-of-27
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1609365959/test/aawqastlfyq7wsgpba93.png'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1609365959/test/aawqastlfyq7wsgpba93.png
 keyPoints:
   - Spanish poet and a member of the Generation of '27
   - 'University professor, scholar, and literary critic'
@@ -10,7 +10,9 @@ keyPoints:
   - Avoided the Spanish traditional verse forms
   - His poetry search for the hidden behind the familiar and banal of reality
   - Themes tend to be abstract
-  - 'Almost mystical approach to poetry,  searching for a reality behind appearances'
+  - >-
+    Almost mystical approach to poetry,  searching for a reality behind
+    appearances
 influences: []
 relevantWorks:
   - name: Presagios
@@ -27,8 +29,8 @@ relevantWorks:
     link: ''
 firstName: Pedro
 birthDate: '1891'
+timePeriodSlug: generation-of-27
 ---
-
 Poetry is for Salinas a way of knowing and gaining access to the essence of reality. Authenticity, beauty, and ingenuity are the three basic elements of his work. For the poet, feeling and wit demonstrate intelligence, and he combines them in a very personal way. Wit is the necessary instrument to delve into the feelings and the human experiences, bringing to light what lies beyond the specific anecdotes. This exercise, thinks the poet,  gets him closer to the absolute. The main characteristic of his art is the externalization of the individual interior life. This is why the poet manifests himself in paradoxes, unusual observations, subtle games of ideas, and condensation of concepts, making the language bend to that undertaking of his delving into the human.  
   
 Its metric is apparently simple, preferring the short verse, mainly the silva structure, but almost always renouncing to make it rhyme. However the look of simplicity, his poetry is rigorously worked,  the words are placed with thoughtful accuracy. His first poems, *Presagios*, *Seguro Azar*, *Fabula y signo,*  are part of the phase where he wrote pure poetry, under the influence of Juan Ramón Jiménez. In them, there are sometimes themes related to Futurism and modern objects, such as electricity, the machine, the heating radiator, etc. But already in those poems, he knows how to find deep, hidden meaning in those apparently mundane objects.  

@@ -1,17 +1,19 @@
 ---
 deathDate: 1264 (before)
 lastName: ' Berceo'
-timePeriod: middle-ages
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601484523/test/cf35ve13zcurxw8frtnu.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601484523/test/cf35ve13zcurxw8frtnu.jpg
 keyPoints:
   - First Castilian poet known by name
   - Refined religious verse style
   - >-
-    Portraits a simple and pure religious faith with abundance of  rustic images, picturesque
-    details and everyday scenes (Lateran reforms)
+    Portraits a simple and pure religious faith with abundance of  rustic
+    images, picturesque details and everyday scenes (Lateran reforms)
   - He is a vulgarizer of Christian theology
   - Excellent example of the religious poem style Mester de Clerecía
-  - Use of the “cuaderna vía” verse (14- syllable verses arranged in quatrains with a single rhyme)
+  - >-
+    Use of the “cuaderna vía” verse (14- syllable verses arranged in quatrains
+    with a single rhyme)
   - He transferred numerous vocabulary from Latin into Spanish
   - Great source to understand medieval theological thought
 influences: []
@@ -32,8 +34,8 @@ relevantWorks:
     link: ''
 firstName: Gonzalo de
 birthDate: 1197 (about)
+timePeriodSlug: middle-ages
 ---
-
 Berceo is anecdotally the first Spanish poet with a known name. Historical records probe that he was a cleric, his life linked to the monasteries of San Millán de la Cogolla (Logroño) and Santo Domingo de Silos (Burgos). The author is the first representative of the so-called 'mester de clerecía' (poetical work of the clergy), thus inaugurating the path of erudite and poetry subjected to strict formal norms of verse construction, in contrast to the popular epics and minstrels, which used a fluctuating and irregular metric.   
   
 The author, being both a theologian and a poet, handles the new way of poetry writing with remarkable formal mastery and properly counting syllables for the construction of each verse. Following the norms of the 'mester of clerecía', all his works are written in 'cuaderna via', also called monorhyme tetramorph. This consists of a quartet formed by stanzas of fourteen syllables and a single rhyme: AAAA, BBBB, and following. Each stanza is made up of four Alexandrian verses (of fourteen syllables), each separated into two halves of seven syllables by a caesura that coincides with the end of the word and phonic group, to preventing any synalepha.  

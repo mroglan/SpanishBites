@@ -17,7 +17,7 @@ export default function MainFooter() {
                 <Grid className={styles['grid-container']} container spacing={8}>
                     <Grid item>
                         <Box mb={1}>
-                            <Link href="/">
+                            <Link legacyBehavior href="/">
                                 <a className={styles.link}>
                                     <Grid container wrap="nowrap" spacing={1} alignItems="center">
                                         <Grid item>
@@ -33,7 +33,7 @@ export default function MainFooter() {
                             </Link>
                         </Box>
                         <Box mb={0} pl="42px">
-                            <Link href="/contact-us">
+                            <Link legacyBehavior href="/contact-us">
                                 <a className={styles.link}>
                                     <SecondaryLink style={{fontSize: 18}} variant="button">
                                         Contact us
@@ -44,7 +44,7 @@ export default function MainFooter() {
                         <Box mb={1}>
                             <Grid container spacing={0} justify="center">
                                 <Grid item>
-                                    <Link href="https://www.youtube.com/channel/UCxKR2DLAYeCYlMEsNOG8yBg">
+                                    <Link legacyBehavior href="https://www.youtube.com/channel/UCxKR2DLAYeCYlMEsNOG8yBg">
                                         <a target="_blank">
                                             <RedPrimaryIconButton>
                                                 <YoutubeIcon style={{fontSize: 35}} />
@@ -53,7 +53,7 @@ export default function MainFooter() {
                                     </Link>
                                 </Grid>
                                 <Grid item>
-                                    <Link href="https://www.facebook.com/profile.php?id=100074269879439">
+                                    <Link legacyBehavior href="https://www.facebook.com/profile.php?id=100074269879439">
                                         <a target="_blank">
                                             <RedPrimaryIconButton>
                                                 <FacebookIcon style={{fontSize: 35}} />
@@ -62,7 +62,7 @@ export default function MainFooter() {
                                     </Link>
                                 </Grid>
                                 <Grid item>
-                                    <Link href="https://www.instagram.com/spanishbit.es/">
+                                    <Link legacyBehavior href="https://www.instagram.com/spanishbit.es/">
                                         <a target="_blank">
                                             <RedPrimaryIconButton>
                                                 <InstagramIcon style={{fontSize: 35}} />
@@ -111,7 +111,7 @@ export default function MainFooter() {
                         </Box>
                         <Box>
                             <Box>
-                                <Link href="/maria/about">
+                                <Link legacyBehavior href="/maria/about">
                                     <a>
                                         <SecondaryLink variant="body1">
                                             About Me
@@ -127,7 +127,7 @@ export default function MainFooter() {
                                 </a>
                             </Box>
                             <Box>
-                                <Link href="/maria/blog">
+                                <Link legacyBehavior href="/maria/blog">
                                     <a>
                                         <SecondaryLink variant="body1">
                                             Blog

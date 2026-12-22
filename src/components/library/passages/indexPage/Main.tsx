@@ -1,5 +1,5 @@
 import React, {useState, useReducer, useMemo, useCallback} from 'react'
-import {ClientPassage} from '../../../../database/dbInterfaces'
+import {PassageCard} from '../../../../content/types'
 import {Box, Typography, Grid} from '@material-ui/core'
 import Link from 'next/link'
 import {PrimaryLink} from '../../../items/links'
@@ -10,7 +10,7 @@ import Filters from '../../books/indexPage/Filters'
 import ListItem from '../../basic/ListItem'
 
 interface Props {
-    passages: ClientPassage[];
+    passages: PassageCard[];
 }
 
 interface Filter {
@@ -59,9 +59,9 @@ export default function Main({passages}:Props) {
             </Box>
             {filters.mode === 'list' ? <Box className={styles['list-container']} mt={3}>
                 {filteredPassages.map(passage => (
-                    <Box my={1} key={passage._id}>
+                    <Box my={1} key={passage.slug}>
                         <div data-testid="list-passage-item">
-                            <Link href="/library/passages/[id]" as={`/library/passages/${passage._id}`}>
+                            <Link legacyBehavior href="/library/passages/[slug]" as={`/library/passages/${passage.slug}`}>
                                 <a data-testid="passage-name">
                                     <PrimaryLink variant="body1">
                                         {passage.name}
@@ -73,9 +73,9 @@ export default function Main({passages}:Props) {
                 ))}
             </Box> : <Box className={styles['detailed-list-container']}>
                     {filteredPassages.map(passage => (
-                        <div data-testid="listitem-container" key={passage._id}>
+                        <div data-testid="listitem-container" key={passage.slug}>
                             <ListItem title={passage.name} subtitle={passage.book?.title} image={passage.book?.image}
-                            link={{href: '/library/passages/[id]', as: `/library/passages/${passage._id}`}} />
+                            link={{href: '/library/passages/[slug]', as: `/library/passages/${passage.slug}`}} />
                         </div>
                     ))}
             </Box>}

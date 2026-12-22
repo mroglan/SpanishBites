@@ -1,8 +1,8 @@
 ---
 deathDate: '1870'
 lastName: Bécquer
-timePeriod: romanticism
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601404332/test/xib624owoqxsiwmzrqs0.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601404332/test/xib624owoqxsiwmzrqs0.jpg
 keyPoints:
   - Spanish romantic poet
   - He  wrote adventures set in oriental and exotic atmospheres
@@ -23,8 +23,8 @@ relevantWorks:
     link: ''
 firstName: Gustavo Adolfo
 birthDate: '1836'
+timePeriodSlug: romanticism
 ---
-
 Bécquer writes in a Romantic style, very much in the style of the poetry of Espronceda. The Romanticism that attracts him is no longer of English or French origin, but German, especially that of Heine, characterized by an intimate lyricism, simple in form and sparse of ornament, with a restrain in the sensory to better reveal the poet's deep feeling. His ideal of poetry style is natural, brief, and dry, which springs from the soul like an electric spark and awakens the individual's world of fantasy.  
   
 He was a great storyteller, writing twenty-eight stories or legends. Most of these short stories belong to the genre of Gothic or horror stories, dealing with themes such as death and the afterlife, haunting and sorcery,  religious themes  Other times,  the short stories are authentic sketches of prose poetry, inspired by local ballads and dealing with animistic themes. He also cultivated adventure stories, mostly based on themes of the oriental and exotic. Despite the prose writings, he shows his skill and superior inspiration in the field of lyrical prose, where his rich descriptions demonstrate the poet's deep love for nature and the Castilian landscape, but highlighting the mystery, the supernatural,  and prodigious.   

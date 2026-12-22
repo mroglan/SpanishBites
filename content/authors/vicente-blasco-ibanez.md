@@ -1,13 +1,15 @@
 ---
 deathDate: '1928'
 lastName: Blasco Ibáñez
-timePeriod: naturalism
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1615593319/test/bricy4pnhfmr6ma4ra5a.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1615593319/test/bricy4pnhfmr6ma4ra5a.jpg
 keyPoints:
   - He was a journalist and a politician..
   - Founded the controversial newspaper El Pueblo (The People)
   - HIs works show the influence of Naturalism.
-  - 'Heredity, the environment, and social conditions are the theme of his novels.'
+  - >-
+    Heredity, the environment, and social conditions are the theme of his
+    novels.
   - His literary works show a strong left political element.
   - 'He''s critical about the role of the church in educating the poor. '
 influences: []
@@ -38,6 +40,6 @@ relevantWorks:
     link: ''
 firstName: 'Vicente '
 birthDate: '1867'
+timePeriodSlug: naturalism
 ---
-
 

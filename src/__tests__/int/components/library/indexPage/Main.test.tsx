@@ -24,8 +24,8 @@ describe('Main Library', () => {
 
     const libraryItems:any = {
         authors,
-        bite: {_id: '', name: '', author: '', image: '', work: '', text: '', desc: '', dates: []},
-        books: [{_id: '', title: '1', desc: '', image: '', detailedInfo: '', genres: [], authors: [], timePeriod: {}}],
+        bite: {slug: '', name: '', author: '', image: '', work: '', text: '', desc: '', dates: []},
+        books: [{slug: '', title: '1', desc: '', image: '', detailedInfo: '', genres: [], authors: [], timePeriod: {}}],
         timePeriods: [], genres: [], passages: []
     }
 

@@ -1,17 +1,11 @@
 ---
 image: ''
-authors:
-  - rafael-alberti
-timePeriod: generation-of-27
 title: Marinero en tierra (1924)
-genres:
+detailedInfo: ''
+timePeriodSlug: generation-of-27
+authorSlugs:
+  - rafael-alberti
+genreSlugs:
   - poetry
 ---
-
-<!-- field: desc -->
-
 The book consists of a series of short poems where the poet expresses with great beauty his longing for the sea.
-
-<!-- field: detailedInfo -->
-
-

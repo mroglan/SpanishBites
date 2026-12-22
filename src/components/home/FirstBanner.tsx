@@ -33,7 +33,7 @@ export default function Banner() {
                         <Box mt={3}>
                             <Grid container spacing={3} justify="center">
                                 <Grid item>
-                                    <Link href="/library">
+                                    <Link legacyBehavior href="/library">
                                         <a className={styles.link}>
                                             <BluePrimaryButton variant="contained">
                                                 <Typography variant="body1" color="inherit">
@@ -44,7 +44,7 @@ export default function Banner() {
                                     </Link>
                                 </Grid>
                                 <Grid item>
-                                    <Link href="/about">
+                                    <Link legacyBehavior href="/about">
                                         <a className={styles.link}>
                                             <BlueSecondaryButton variant="outlined">
                                                 <Typography variant="body1" >

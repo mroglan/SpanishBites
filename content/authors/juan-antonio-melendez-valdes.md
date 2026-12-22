@@ -1,8 +1,8 @@
 ---
 deathDate: '1817'
 lastName: Meléndez  Valdés
-timePeriod: neoclassicism
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608844565/test/konpmohywva7k7q1vsqi.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608844565/test/konpmohywva7k7q1vsqi.jpg
 keyPoints:
   - Very influenced by the ideas of the French philosophical school
   - Wrote poems of delicacy of expression and grace
@@ -24,6 +24,6 @@ relevantWorks:
     link: ''
 firstName: Juan Antonio
 birthDate: '1754'
+timePeriodSlug: neoclassicism
 ---
-
 

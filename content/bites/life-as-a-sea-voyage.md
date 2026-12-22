@@ -5,10 +5,9 @@ work: Cancionero de Estúñiga
 dates: []
 author: Juan de Dueñas
 desc: >-
-  Life as a voyaga. According to this topic, the human being is the navigator on the sea voyage of
-  life.
+  Life as a voyaga. According to this topic, the human being is the navigator on
+  the sea voyage of life.
 ---
-
 *En altas ondas del mar*  
 *navegando con fortuna,*  
 *al tiempo vela ninguna*  

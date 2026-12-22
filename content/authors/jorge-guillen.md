@@ -1,8 +1,8 @@
 ---
 deathDate: '1984'
 lastName: Guillén
-timePeriod: generation-of-27
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608669565/test/qpawzbpryoyjfmazv8lt.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608669565/test/qpawzbpryoyjfmazv8lt.jpg
 keyPoints:
   - 'Spanish poet, member of the Generation of ''27'
   - He cultivated pure poetry in the style of Juan Ramón Jimenez
@@ -21,8 +21,8 @@ relevantWorks:
     link: ''
 firstName: 'Jorge '
 birthDate: '1893'
+timePeriodSlug: generation-of-27
 ---
-
 Guillén is considered the highest representative of pure poetry, along with Juan Ramón Jiménez. The author carries out a very personal stylization of reality. He gets often inspired by a particular fact of reality and extracts from them the most quintessential ideas or feelings. To compose the highly conceptual aspect of his poetry he follows a meticulous procedure of elimination and selection, arriving at a language devoid of flattery that directly touches the sensitivity of the reader. Each phrase, each word, tries to condense the essence of what the poet wants to express. This attention to the essential responds to the unmistakable features of his style, such as the abundance of nouns and noun phrases, because nouns capture the essence of things, as opposed to verbs that reflect their existence.  
   
 For the most part, Guillén's is not of anguish or hopelessness, but of protest from a positive point of view. His complaints never entail tarnishing his faith in the individual and in life in general. He never gives in to discouragement, saying "yes" to the world even when he admits it contains also injustice and pain.  HIs is balanced poetry, full of care for the spiritual, paying homage to life despite the clamor for its distress.   

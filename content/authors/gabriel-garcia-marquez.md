@@ -1,13 +1,15 @@
 ---
 deathDate: '2014'
 lastName: García Márquez
-timePeriod: latinoamerican-literature
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601586207/test/lmhpv4kgf1o6xsi387zr.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601586207/test/lmhpv4kgf1o6xsi387zr.jpg
 keyPoints:
   - A prominent "magic realism" novelist and short story writer
   - Family upbringing had a great influence in his novels
   - Skillful screenwriter and journalist
-  - Literature that reflects the conflicts and contradictions of the Latino-American continent
+  - >-
+    Literature that reflects the conflicts and contradictions of the
+    Latino-American continent
   - His writings describe anomalies of reality as everyday life
   - His pro-communism political views conditioned the theme of his writings
   - Was awarded the Nobel Prize in Literature for his novels and short stories
@@ -25,8 +27,8 @@ relevantWorks:
     link: ''
 firstName: Gabriel
 birthDate: '1927'
+timePeriodSlug: latinoamerican-literature
 ---
-
 He is was a tireless advocate in defense of human rights, which occasionally has earned him abundant criticism, and a passionate supporter of the Caribbean culture. He considered himself a politician by necessity, a consequence of his irrepressible passion for life. It is for this reason that his books are addressed to two kinds of readers, that of his small group of friends capable of capturing the winks and complicities of his novels, and the general public.   
   
 Well known for the inclusion of magic in his novels, he asserts however that the best literary formula to write a novel is always to tell the truth. His characters are built by a combination of traits assembled like puzzle pieces from different people he knew in real life, including the author himself. Working in this manner, the starting point of his books is always a visual image, where the imagination is a creative instrument, but the source is always life itself, the novel becoming a poetic representation of reality.   

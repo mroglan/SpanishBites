@@ -3,27 +3,20 @@ import {Paper, Box, Typography, Divider} from '@material-ui/core'
 import Link from 'next/link'
 import styles from '../../../../styles/Resource.module.css'
 import {SecondaryLink} from '../../../items/links'
-import TextDisplay from '../../../mui-rte/TextDisplay'
-import { ClientBook, GeneralItem } from '../../../../database/dbInterfaces'
+import TextDisplay from '../../../markdown/TextDisplay'
+import { BookDetail, GeneralItem } from '../../../../content/types'
 import { GoldPrimaryButton, GoldSecondaryButton } from '../../../items/buttons'
-import useSWR, {mutate} from 'swr'
 import StarIcon from '@material-ui/icons/Star';
 
 interface Props {
-    book: ClientBook;
+    book: BookDetail;
 }
 
 export default function Main({book}:Props) {
 
-    const favorites = null; const isValidating = false
-
-    const [loading, setLoading] = useState(false)
 
 
-    const isFavorite = useMemo(() => {
-        if(!favorites) return false
-        return !!favorites.find(fav => fav.id === book._id)
-    }, [isValidating, favorites])
+
 
     return (
         <>
@@ -42,7 +35,7 @@ export default function Main({book}:Props) {
                         <Box pt={1}>
                             <Typography variant="h6">
                                 By {book.authors.map((author, i) => (
-                                    <Link key={i} href="/library/authors/[id]" as={`/library/authors/${author._id}`}>
+                                    <Link legacyBehavior key={i} href="/library/authors/[slug]" as={`/library/authors/${author.slug}`}>
                                         <a>
                                             <SecondaryLink variant="inherit">
                                                 {author.firstName + ' ' + author.lastName}
@@ -59,7 +52,7 @@ export default function Main({book}:Props) {
                     <Box px={3} pt={2}>
                         <Box>
                             <Typography variant="h6">
-                                Time Period: <Link href="/library/timeperiods/[id]" as={`/library/timeperiods/${book.timePeriod._id}`}>
+                                Time Period: <Link legacyBehavior href="/library/timeperiods/[slug]" as={`/library/timeperiods/${book.timePeriod.slug}`}>
                                     <a>
                                         <SecondaryLink variant="inherit">
                                             {book.timePeriod.name}
@@ -71,7 +64,7 @@ export default function Main({book}:Props) {
                         <Box pt={1}>
                             <Typography variant="h6">
                                 Genre: {book.genres.map((genre, i) => (
-                                    <Link key={i} href="/library/genres/[id]" as={`/library/genres/${genre._id}`}>
+                                    <Link legacyBehavior key={i} href="/library/genres/[slug]" as={`/library/genres/${genre.slug}`}>
                                         <a>
                                             <SecondaryLink variant="inherit">
                                                 {genre.name}

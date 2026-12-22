@@ -1,8 +1,8 @@
 ---
 deathDate: '1973'
 lastName: Neruda
-timePeriod: latinoamerican-literature
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608844813/test/pd60kg3ioogxugbteuc9.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608844813/test/pd60kg3ioogxugbteuc9.jpg
 keyPoints:
   - Wrote passionate love poems in a variety of styles
   - Excellent example of surrealism in poetry
@@ -28,8 +28,8 @@ relevantWorks:
     link: ''
 firstName: Pablo
 birthDate: '1904'
+timePeriodSlug: latinoamerican-literature
 ---
-
 Neruda is a remarkable writer and poet, publishing several books before turning twenty. His best-known work is *Veinte poemas de amor y una canción desesperada* (1924), a poetic book most read by young Spanish people of various generations. It is an exultant book of youth full of heartbreaking passion, in which the poet reflects on the sadness of lost love.  
   
  In many of his works, he incorporates the expressive findings of the literary avant-gardes. His powerful inspiration finds a suitable channel in Surrealism, which allows him maximum freedom of rhetorical imagination while diving into the depths of his soul, a good sample being  *Residencia en la tierra* (two parts 1933 and 1935),  a dazzling, audacious work of hermetic poetry composed of dark intuitions and hallucinatory images, revealing a nightmare vision, with verses that transpire a bitter and deeply negative concept of human being, a mortal creature lost in a chaotic, shattered, meaningless world.  

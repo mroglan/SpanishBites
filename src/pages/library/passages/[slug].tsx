@@ -1,9 +1,7 @@
-import {collection} from '../../../utils/content'
+import {passageCards, passageDetail} from '../../../content/catalog'
 import React from 'react'
 import {GetStaticPaths, GetStaticProps, GetStaticPropsContext} from 'next'
-import {DBPassage, FullyPopulatedClientPassage} from '../../../database/dbInterfaces'
-import {getPassage} from '../../../utils/passages'
-import useSWR from 'swr'
+import {PassageDetail} from '../../../content/types'
 import axios from 'axios'
 import Head from 'next/head'
 import styles from '../../../styles/Resource.module.css'
@@ -13,16 +11,15 @@ import ResourceNotFound from '../../../components/error/ResourceNotFound'
 import Main from '../../../components/library/passages/indiv/Main'
 
 interface Props {
-    passage: FullyPopulatedClientPassage;
+    passage: PassageDetail;
 }
 
 export default function Passage({passage}:Props) {
 
-    if(!passage || !passage._id) {
+    if(!passage || !passage.slug) {
         return <ResourceNotFound />
     }
 
-    const user = null
 
 
     return (
@@ -34,10 +31,10 @@ export default function Passage({passage}:Props) {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div>
-                    <Main passage={passage} user={user} />
+                    <Main passage={passage} />
                 </div>
                 <div className={styles.footer}>
                     <MainFooter />
@@ -47,11 +44,11 @@ export default function Passage({passage}:Props) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) => {
+export const getStaticProps:GetStaticProps = (ctx:GetStaticPropsContext) => {
     try {
-        const id = ctx.params.id as string
+        const id = ctx.params.slug as string
 
-        const passage = await getPassage(id)
+        const passage = passageDetail(id)
 
         return {props: {passage: JSON.parse(JSON.stringify(passage || {}))}, revalidate: 1800}
     } catch(e) {
@@ -59,4 +56,4 @@ export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) =
     }
 }
 
-export const getStaticPaths:GetStaticPaths = async () => ({paths: collection('passages').map(r => ({params: {id: r._id}})), fallback: false})
+export const getStaticPaths:GetStaticPaths = () => ({paths: passageCards.map(r => ({params: {slug: r.slug}})), fallback: false})

@@ -1,15 +1,19 @@
 ---
 deathDate: '1627'
 lastName: Góngora y Argote
-timePeriod: baroque
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601484646/test/mlqornaqvnuygkwclmpl.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601484646/test/mlqornaqvnuygkwclmpl.jpg
 keyPoints:
   - The most prominent poet of his time along with Francisco de Quevedo
-  - A simple poetry phase is followed by another of great difficulty of rhetorical comprehension.
+  - >-
+    A simple poetry phase is followed by another of great difficulty of
+    rhetorical comprehension.
   - Used his literary wit to fight his enemies
   - 'Founder of the literary style called "culteranismo", also "gongorismo"'
   - Mythological references mixed with Latin syntax abound in his compositions
-  - Poetry uses as many words as possible to convey little meaning or to conceal the meaning
+  - >-
+    Poetry uses as many words as possible to convey little meaning or to conceal
+    the meaning
 influences: []
 relevantWorks:
   - name: Fábula de Polifemo y Galatea
@@ -20,8 +24,8 @@ relevantWorks:
     link: ''
 firstName: Luis de
 birthDate: '1561'
+timePeriodSlug: baroque
 ---
-
 Góngora is the highest representative of the baroque literary movement called culteranismo. Culteranismo basically consists of covering a concept with sumptuous ornamental displays, exalted metaphors, Latinisms, and mythological allusions. Góngora gradually develops this characteristic style, being only in the last years of his life his style fully “culterano”.  
   
 There is an first period in his work where the author  in which the topics of his writings are serious at times and humorous at others. To express them he used the stanzas of the moment: romances, romancillos, redondillas, sonnets, triplets, silvas, and royal octaves mainly. Góngora's poetic inspiration presents a double face. On the one hand, it shows the beautiful, idealized, splendid world. On the other, he writes ragged satires or outrageous jokes. Both lines intermingle in some of his fundamental works, such as the Fable of Pyramus and Thisbe (1618). Such duality reflects a personality with an intensely nervous character, which passes with great ease from exaltation to the deepest dejection, if not uncontrolled anger.  

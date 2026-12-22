@@ -1,8 +1,8 @@
 ---
 deathDate: '2010'
 lastName: Delibes Stién
-timePeriod: post-civil-war-generation
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601585681/test/g9oqgvs3ofylmf7jmdht.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601585681/test/g9oqgvs3ofylmf7jmdht.jpg
 keyPoints:
   - 'Novelist, journalist and newspaper editor'
   - Leading figure of post-Civil War Spanish literature
@@ -26,6 +26,6 @@ relevantWorks:
     link: ''
 firstName: Miguel
 birthDate: '1920'
+timePeriodSlug: post-civil-war-generation
 ---
-
 

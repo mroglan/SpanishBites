@@ -1,13 +1,13 @@
 import React from 'react'
-import {Event} from '../../../database/dbInterfaces'
+import {TimelineEvent} from '../../../content/types'
 import {useState, useMemo, useEffect} from 'react'
 import {FormControl, InputLabel, Select, MenuItem, Box} from '@material-ui/core'
 import TimeLine from './TimeLine'
 import {findDate} from '../../../utils/dates'
 
 interface Props {
-    worldEvents: Event[];
-    spainEvents: Event[];
+    worldEvents: TimelineEvent[];
+    spainEvents: TimelineEvent[];
 }
 
 export default function Organizer({worldEvents:inputWorld, spainEvents:inputSpain}:Props) {

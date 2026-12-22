@@ -1,28 +1,23 @@
+import {authorCards, bookCards, passageCards, timePeriods, genres} from '../../content/catalog'
 import React from 'react'
 import Head from 'next/head'
 import styles from '../../styles/Library.module.css'
 import { GetServerSideProps } from 'next'
-import {ClientUnpopulatedAuthor, ClientUnpopulatedBook, ClientGenre, ClientTimePeriod, ClientPassage, ClientSpanishBite} from '../../database/dbInterfaces'
-import useSWR from 'swr'
+import {AuthorCard, BookCard, Genre, TimePeriod, PassageCard, FeaturedBite} from '../../content/types'
 
 import MainHeader from '../../components/nav/MainHeader'
 import MainFooter from '../../components/nav/MainFooter'
 import MainWrapper from '../../components/library/indexPage/MainWrapper'
 
-import {getAllAuthors, getAllUnpopulatedAuthors} from '../../utils/authors'
-import {getAllBooks, getAllUnpopulatedBooks} from '../../utils/books'
-import {getAllTimePeriods} from '../../utils/timePeriods'
-import {getAllGenres} from '../../utils/genres'
-import {getAllPassages} from '../../utils/passages'
-import {getTodayBite} from '../../utils/bites'
+import {getTodayBite} from '../../content/schedule'
 
 export interface LibraryItems {
-    authors: ClientUnpopulatedAuthor[];
-    books: ClientUnpopulatedBook[];
-    timePeriods: ClientTimePeriod[];
-    genres: ClientGenre[];
-    passages: ClientPassage[];
-    bite: ClientSpanishBite;
+    authors: AuthorCard[];
+    books: BookCard[];
+    timePeriods: TimePeriod[];
+    genres: Genre[];
+    passages: PassageCard[];
+    bite: FeaturedBite;
 }
 
 export interface Props {
@@ -36,7 +31,6 @@ export const initialSettings = {
 
 export default function Library({items}:Props) {
 
-    const user = null
     
     return (
         <>
@@ -47,7 +41,7 @@ export default function Library({items}:Props) {
             </Head>
             <div className={styles.root}>
                 <div style={{position: 'sticky', top: 0, zIndex: 2000}}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div>
                     <MainWrapper items={items} />
@@ -62,9 +56,10 @@ export default function Library({items}:Props) {
 
 export const getServerSideProps:GetServerSideProps = async () => {
 
-    const [authors, books, timePeriods, genres, passages, bite] = await Promise.all([
-        getAllUnpopulatedAuthors(), getAllUnpopulatedBooks(), getAllTimePeriods(), getAllGenres(), getAllPassages(), getTodayBite()
-    ])
+    const authors = authorCards
+    const books = bookCards
+    const passages = passageCards
+    const bite = getTodayBite()
 
     return {props: {
         items: {

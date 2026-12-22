@@ -1,14 +1,18 @@
 ---
 deathDate: '1896'
 lastName: Borges
-timePeriod: latinoamerican-literature
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601404204/test/bda2cu4mt7nm3mxj9anx.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601404204/test/bda2cu4mt7nm3mxj9anx.jpg
 keyPoints:
   - He wrote short stories interconnecting different themes
   - His first poems and essays had a surrealist style
-  - He's writings fall mostly under the category of philosophical literature and fantasy
+  - >-
+    He's writings fall mostly under the category of philosophical literature and
+    fantasy
   - Many of his stories deal with themes of time in its various aspects
-  - Critics consider his style the beginning of the Latin-American "magic realism"
+  - >-
+    Critics consider his style the beginning of the Latin-American "magic
+    realism"
   - His later poems contain references to a diversity of cultural figures
 influences: []
 relevantWorks:
@@ -26,8 +30,8 @@ relevantWorks:
     link: ''
 firstName: Jorge Luis
 birthDate: '1899'
+timePeriodSlug: latinoamerican-literature
 ---
-
 He begins his writing career in the ranks of Ultraism, a position he left to undertake a very personal line whose main elements would be the quintessence of the Argentine and the deepening of the problem of man. His prose is seemingly naked, cold, but meaningful and powerfully suggestive. It is characterized by notes of very subtle irony. The narrative is precise and contains sudden poetic discoveries, such as unusual associations of words or concepts.   
 His essays prove him to be an extremely keen meditator about culture, current affairs, and the most diverse problems. Whatever the subject, he always surprises the reader with unexpected approaches to the matter in question. It is his short stories t, such as *El jardín de los senderos que se bifurcan* (1941), *Ficciones* (1944), and *El aleph* (1949), that provide his narrative with a singular position over other storytellers. In these stories, he puts us in contact with a world of the exceptional and the unusual.  
   

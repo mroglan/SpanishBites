@@ -1,8 +1,8 @@
 ---
 deathDate: '1806'
 lastName: Gálvez de Cabrera
-timePeriod: neoclassicism
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601586362/test/ma42tdeqolzx3unm85cs.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601586362/test/ma42tdeqolzx3unm85cs.jpg
 keyPoints:
   - Neoclassicist poet and playwright
   - Admirer and firm supporter of the Enlightenment
@@ -23,6 +23,6 @@ relevantWorks:
     link: ''
 firstName: María Rosa
 birthDate: '1768'
+timePeriodSlug: neoclassicism
 ---
-
 

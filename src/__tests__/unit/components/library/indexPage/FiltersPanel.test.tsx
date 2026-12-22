@@ -4,9 +4,9 @@ import {shallow, mount} from 'enzyme'
 import FiltersPanel, {BookSelect} from '../../../../../components/library/indexPage/FiltersPanel'
 
 const items:any = [
-    {_id: '1', title: 'Alfonso Quijano'},
-    {_id: '2', title: 'Bob Bobbinson'},
-    {_id: '3', title: 'F.A. Hayek'}
+    {slug: '1', title: 'Alfonso Quijano'},
+    {slug: '2', title: 'Bob Bobbinson'},
+    {slug: '3', title: 'F.A. Hayek'}
 ]
 
 const value = ['1', '2', '3']

@@ -1,20 +1,18 @@
+import {passageCards} from '../../../content/catalog'
 import {GetStaticProps} from 'next'
-import {ClientPassage} from '../../../database/dbInterfaces'
-import {getAllPassages} from '../../../utils/passages'
+import {PassageCard} from '../../../content/types'
 import styles from '../../../styles/ResourceList.module.css'
 import Head from 'next/head'
 import MainHeader from '../../../components/nav/MainHeader'
 import MainFooter from '../../../components/nav/MainFooter'
-import useSWR from 'swr'
 import Main from '../../../components/library/passages/indexPage/Main'
 
 interface Props {
-    passages: ClientPassage[];
+    passages: PassageCard[];
 }
 
 export default function Passages({passages}:Props) {
 
-    const user = null
 
     return (
         <>
@@ -23,7 +21,7 @@ export default function Passages({passages}:Props) {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div>
                     <Main passages={passages} />
@@ -36,9 +34,9 @@ export default function Passages({passages}:Props) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async () => {
+export const getStaticProps:GetStaticProps = () => {
 
-    const passages = await getAllPassages()
+    const passages = passageCards
 
     return {props: {passages: JSON.parse(JSON.stringify(passages))}, revalidate: 1800}
 }

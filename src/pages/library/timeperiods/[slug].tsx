@@ -1,8 +1,6 @@
-import {collection} from '../../../utils/content'
+import {timePeriods, periodsBySlug} from '../../../content/catalog'
 import { GetStaticPaths, GetStaticProps, GetStaticPropsContext } from "next";
-import {DBTimePeriod, ClientTimePeriod} from '../../../database/dbInterfaces'
-import useSWR from 'swr'
-import {getTimePeriod} from '../../../utils/timePeriods'
+import type {TimePeriod} from '../../../content/types'
 import Head from 'next/head'
 import Link from 'next/link'
 import styles from '../../../styles/Resource.module.css'
@@ -14,16 +12,15 @@ import Organizer from '../../../components/library/timePeriods/Organizer'
 import ResourceNotFound from '../../../components/error/ResourceNotFound'
 
 interface Props {
-    timePeriod: ClientTimePeriod;
+    timePeriod: TimePeriod;
 }
 
 export default function TimePeriod({timePeriod}:Props) {
 
-    if(!timePeriod || !timePeriod._id) {
+    if(!timePeriod || !timePeriod.slug) {
         return <ResourceNotFound />
     }
 
-    const user = null
 
     return (
         <>
@@ -32,7 +29,7 @@ export default function TimePeriod({timePeriod}:Props) {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div>
                     <Box textAlign="center">
@@ -52,11 +49,11 @@ export default function TimePeriod({timePeriod}:Props) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) => {
+export const getStaticProps:GetStaticProps = (ctx:GetStaticPropsContext) => {
     try {
-        const id = ctx.params.id as string
+        const id = ctx.params.slug as string
 
-        const timePeriod = await getTimePeriod(id)
+        const timePeriod = periodsBySlug.get(id) || null
 
         return {props: {timePeriod: timePeriod}, revalidate: 1800}
     } catch(e) {
@@ -64,4 +61,4 @@ export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) =
     }
 }
 
-export const getStaticPaths:GetStaticPaths = async () => ({paths: collection('timePeriods').map(r => ({params: {id: r._id}})), fallback: false})
+export const getStaticPaths:GetStaticPaths = () => ({paths: timePeriods.map(r => ({params: {slug: r.slug}})), fallback: false})

@@ -1,8 +1,8 @@
 ---
 deathDate: '1956'
 lastName: Baroja Nessi
-timePeriod: generation-of-98
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601403890/test/vwzpsjmj7cqahoc3tgiv.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601403890/test/vwzpsjmj7cqahoc3tgiv.jpg
 keyPoints:
   - 'Wrote in a pessimistic, picaresque style'
   - 'Defined himself as a radical liberal, individualist and anarchist'
@@ -30,8 +30,8 @@ relevantWorks:
     link: ''
 firstName: Pio
 birthDate: '1872'
+timePeriodSlug: generation-of-98
 ---
-
 Pio Baroja's character was introverted and shy, being himself a somewhat lonely person. In radical discontent with the rules of society, in his youth, he had shown traits of a radical and nonconformist. From the anarchism of his youth, he always had an iconoclastic position that makes him feel a certain degree of hostility towards society. He plainly confessed not to believe in God nor in the good of in life. He used to say that life is just cruelty, ingratitude, and strength's disdain for weakness. The individual he considered a harmful, envious, cruel, and perfidious animal, full of low passions. All this said, there is in Baroja a deep tenderness for the underprivileged and marginalized, affirming that he would not bring happiness to the world if he had to make a child cry for it. His absolute sincerity, not deceiving anyone nor deceiving himself, is the basis of his personal morality. Despite the feeling of hopelessness being such a marked feature of his character, he always felt a great longing for action, opposing improvisation and energy to a bourgeois and shallow life.  
   
 The novel was for Baroja a miscellaneous container where everything fits, always starting to write a book with no closed and definitive argument. In a way, his novels are too realistic and objective, with a fairly open and fragmentary narrative, built on the base of the dialogues of his characters.  

@@ -9,7 +9,6 @@ keyWords:
   - visualization
   - peace of mind
 ---
-
 The topic locus amoenus, a literary device from classical literature, was used very often in medieval literature for the purpose of finding emotional tranquility through mental contemplation of an idyllic landscape. Both the reader and the writer know that the landscape is not real, what is sought is the inner peace produced by the visualization of the idyllically described place.  
   
 In Spain, this resource was developed mainly by writers on religious themes, such as Gonzalo de Berceo (1187-1264). References abound in Berceo's work to everything that provides a degree of quiet enjoyment of the senses: pleasant shade, green meadows, sound fountains, scented flowers, and the sweet singing of birds, among others. A good example is his  description of the meadow where the weary walker arrives in his Introduction to the book *Milagros de Nuestra Señora* (Miracles of Our Lady):  

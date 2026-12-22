@@ -9,7 +9,6 @@ keyWords:
   - ignorance
   - education
 ---
-
 *“Los hombres de corto genio son como los niños de escuela, que, si se arrojan a escribir sin pauta, en borrones y garabatos desperdician toda la tinta”.*  
                                                                                                                         Padre Feijoo, “Carta 33”  
     

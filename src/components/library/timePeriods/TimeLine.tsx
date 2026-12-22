@@ -1,9 +1,9 @@
 import React from 'react'
-import {Event as dbEvent} from '../../../database/dbInterfaces'
+import {TimelineEvent as dbEvent} from '../../../content/types'
 import styles from '../../../styles/Timeline.module.css'
 import {Box, Grid, Typography} from '@material-ui/core'
 import LocationOnIcon from '@material-ui/icons/LocationOn'
-import TextDisplay from '../../mui-rte/TextDisplay'
+import TextDisplay from '../../markdown/TextDisplay'
 
 interface Event extends dbEvent {
     type: string;

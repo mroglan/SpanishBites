@@ -21,7 +21,7 @@ export default function Context() {
                             Crucial to understanding any piece in literature is knowing its context- what events, movements, or ideas were shaping society when it was written. 
                             Without this, it’s hard to appreciate a literary work. With{' '}
                         </Typography>
-                        <Link href="/library/timeperiods">
+                        <Link legacyBehavior href="/library/timeperiods">
                             <a>
                                 <SecondaryLink display="inline" className={`${styles['catamaran']} ${styles['body-text']}`}>
                                     timelines

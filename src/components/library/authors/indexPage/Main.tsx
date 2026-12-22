@@ -1,5 +1,5 @@
 import React from 'react'
-import {ClientAuthor} from '../../../../database/dbInterfaces'
+import {AuthorDetail} from '../../../../content/types'
 import {Box, Typography, Grid} from '@material-ui/core'
 import Link from 'next/link'
 import {PrimaryLink} from '../../../items/links'
@@ -11,10 +11,10 @@ import {matchesSearch} from '../../../../utils/regex'
 import ListItem from '../../basic/ListItem'
 
 interface Props {
-    authors: ClientAuthor[];
+    authors: AuthorDetail[];
 }
 
-interface Author extends ClientAuthor {
+interface Author extends AuthorDetail {
     numDOB: number;
     numDOD: number;
 }
@@ -91,9 +91,9 @@ export default function Main({authors:inputAuthors}:Props) {
             </Box>
             {filters.mode === 'list' ? <Box className={styles['list-container']} mt={3}>
                 {filteredAuthors.map(author => (
-                    <Box my={1} key={author._id}>
+                    <Box my={1} key={author.slug}>
                         <div data-testid="listAuthorItem">
-                            <Link href="/library/authors/[id]" as={`/library/authors/${author._id}`}>
+                            <Link legacyBehavior href="/library/authors/[slug]" as={`/library/authors/${author.slug}`}>
                                 <a data-testid="authorName">
                                     <PrimaryLink variant="body1">
                                         {author.firstName} {author.lastName}
@@ -105,9 +105,9 @@ export default function Main({authors:inputAuthors}:Props) {
                 ))}
             </Box> : <Box className={styles['detailed-list-container']}>
                     {filteredAuthors.map(author => (
-                        <div data-testid="listitem-container" key={author._id}>
+                        <div data-testid="listitem-container" key={author.slug}>
                             <ListItem title={author.firstName + ' ' + author.lastName} subtitle={author.birthDate + ' - ' + author.deathDate}
-                            image={author.image} link={{href: '/library/authors/[id]', as: `/library/authors/${author._id}`}} />
+                            image={author.image} link={{href: '/library/authors/[slug]', as: `/library/authors/${author.slug}`}} />
                         </div>
                     ))}
             </Box>}

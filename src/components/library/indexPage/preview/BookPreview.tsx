@@ -1,11 +1,11 @@
 import React, {useMemo, useContext} from 'react'
-import {ClientUnpopulatedBook, ClientUnpopulatedAuthor} from '../../../../database/dbInterfaces'
+import {BookCard, AuthorCard} from '../../../../content/types'
 import {Box, Typography} from '@material-ui/core'
 import styles from '../../../../styles/Library.module.css'
-import TextDisplay from '../../../mui-rte/TextDisplay'
+import TextDisplay from '../../../markdown/TextDisplay'
 
-interface PreviewBook extends Omit<ClientUnpopulatedBook, 'authors'> {
-    authors: ClientUnpopulatedAuthor[];
+interface PreviewBook extends Omit<BookCard, 'authors'> {
+    authors: AuthorCard[];
 }
 
 interface Props {

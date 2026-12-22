@@ -1,8 +1,8 @@
 ---
 deathDate: '1901'
 lastName: Alas "Clarín"
-timePeriod: realism
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601323060/test/uonjfpz7qefes2atsgce.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601323060/test/uonjfpz7qefes2atsgce.jpg
 keyPoints:
   - His works are influenced by Naturalism and Karusism
   - Wrote journalistic articles
@@ -12,8 +12,8 @@ keyPoints:
   - Great descriptions of the provincial atmosphere and the city life
   - Writing style full of lively dialogue and detailed descriptions
   - >-
-    His search for God and humanism at the same time created controversial opinions about his
-    literary legacy
+    His search for God and humanism at the same time created controversial
+    opinions about his literary legacy
 influences: []
 relevantWorks:
   - name: La Regenta (1884-1885)
@@ -34,8 +34,8 @@ relevantWorks:
     link: ''
 firstName: Leopoldo
 birthDate: '1852'
+timePeriodSlug: realism
 ---
-
 His professional critic reviews of other author's writings reveal his ideas about the novel. His writings containing a background of a certain intellectual radicalism of a Jacobin style, he admires French writers like Balzac, Flaubert and Zola, and Galdós among the Spanish ones. His pseudonym, "Clarín" (the clear one), implies the features of his work,  critical and enlightening. One of the volumes in which he collected his works of social criticism. is ambiguously titled *Solos de Clarín.* This is a lonely, independent, and aggressive piece of literary criticism. To develop his writings he starts from a careful knowledge of the people he examines. Then from a solid culture and personal assumptions, he implacably criticizes everything that does not satisfy his demand for authentic values.  
   
 He does not have a particular fixed doctrine about how a novel should be constructed. Sometimes he is in favor of an "art for art's sake", away from morality and politics. In others, he defends a committed novel, in a progressive critical line. Both aspects will alternate in their fictional creation. It is in his most outstanding novel, *La regenta* (1884-85), where he creates a total novel, in which a great variety of human questions are contemplated in the panoramic view of an entire city. In it, the author performs a meticulous and accurate psychological penetration, through an absolute dissection of the characters. He is relentless with his critical vision and a tremendous force that is only sometimes balanced by feelings of compassion for what is observed, representing perhaps the best of the influence of the European spirit in Spain.  

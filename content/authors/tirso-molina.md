@@ -1,8 +1,8 @@
 ---
 deathDate: '1648'
 lastName: Molina
-timePeriod: baroque
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608844750/test/eh6zh5boogmh4xxlkeep.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1608844750/test/eh6zh5boogmh4xxlkeep.jpg
 keyPoints:
   - Outstanding dramatist of the Spanish Golden Age literature
   - A theologian of renown reputation
@@ -24,8 +24,8 @@ relevantWorks:
     link: ''
 firstName: Tirso
 birthDate: '1584'
+timePeriodSlug: baroque
 ---
-
 Tirso de Molina is a firm supporter of the new way of making comedies that began following the theoretical foundations established by the genius dramatist Lope de Vega. His theater is a manifesto of the freedom of the modern playwright and professes the optimism of the perfection of the ancients. He understands theater, in particular comedy, as an imitation of life, where the author must reflect in his works to better portrait the variety of situations that occurs in real life. He perfects the construction of comic worlds and coherently elaborates complex actions.   
   
 To improve the technique of comedy, The author explores multiple dimensions of human reactions,  such as mockery, jealousy, or bravery. Humor is an essential component of the world that surrounds him and he meticulously observes how this plays in the relationships between individuals. He intuitively understands relationships as plots to develop in his plays,  frequently including erotic allusions.  

@@ -14,7 +14,7 @@ export const SmallCollage = ({images, labels}:CollageProps) => {
         <div className={styles['small-root']}>
             {images.map((image, i) => (
                 <div key={i}>
-                    <Link href={image.linkHref} as={image.linkAs}>
+                    <Link legacyBehavior href={image.linkHref} as={image.linkAs}>
                         <a>
                             {!labels ? <img data-testid="smallCollageImage" src={image.url || '/no-profile.jpg'} /> : <Tooltip title={labels[i]}>
                                 <img data-testid="smallCollageImage" src={image.url || '/no-profile.jpg'} />

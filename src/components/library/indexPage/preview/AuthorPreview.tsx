@@ -1,11 +1,11 @@
 import React, {useState} from 'react'
-import {ClientUnpopulatedAuthor} from '../../../../database/dbInterfaces'
+import {AuthorCard} from '../../../../content/types'
 import {Box, Typography} from '@material-ui/core'
 import styles from '../../../../styles/Library.module.css'
 import {BulletList} from '../../../items/lists'
 
 interface Props {
-    author: ClientUnpopulatedAuthor;
+    author: AuthorCard;
 }
 
 export default function AuthorPreview({author}:Props) {

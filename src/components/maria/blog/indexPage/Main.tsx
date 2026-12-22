@@ -1,8 +1,8 @@
 import React, {useState} from 'react'
-import { ClientBlogPost } from '../../../../database/dbInterfaces'
+import type { BlogPost } from '../../../../content/types'
 import styles from '../../../../styles/Blog.module.css'
 import {Box, Paper, Typography, Grid} from '@material-ui/core'
-import BlogTextDisplay from '../../../mui-rte/BlogTextDisplay'
+import BlogTextDisplay from '../../../markdown/BlogTextDisplay'
 import dayjs from 'dayjs'
 import {BluePrimaryButton} from '../../../items/buttons'
 import ArrowForwardIcon from '@material-ui/icons/ArrowForward';
@@ -11,7 +11,7 @@ import Link from 'next/link'
 import axios from 'axios'
 
 interface Props {
-    posts: ClientBlogPost[];
+    posts: BlogPost[];
 }
 
 export default function Main({posts:dbPosts}:Props) {
@@ -21,7 +21,7 @@ export default function Main({posts:dbPosts}:Props) {
     const [springs, setSprings] = useSprings<any>(posts.length, p => ({scale: 1}))
 
     const [loadingMore, setLoadingMore] = useState(false)
-    const [morePostsToLoad, setMorePostsToLoad] = useState(dbPosts.length >= 10)
+    const [morePostsToLoad, setMorePostsToLoad] = useState(false)
 
     const animateLarger = (index:number) => {
         setSprings(i => {
@@ -36,24 +36,6 @@ export default function Main({posts:dbPosts}:Props) {
         })
     }
 
-    const loadMore = async () => {
-        setLoadingMore(true)
-        
-        const afterPost = [posts[posts.length - 1].releaseDate, posts[posts.length - 1]._id]
-
-        try {
-            const {data:newPosts} = await axios({
-                method: 'POST',
-                url: '/api/maria/blog/load-more-posts',
-                data: {afterPost}
-            })
-
-            if(newPosts.length < 10) setMorePostsToLoad(false)
-            setPosts([...posts, ...newPosts])
-        } catch(e) {}
-
-        setLoadingMore(false)
-    }
 
     return (
         <div className={styles['full-container']}>
@@ -61,7 +43,7 @@ export default function Main({posts:dbPosts}:Props) {
                 <Box mx="auto" maxWidth={800} mt={1} className={styles['post-list-container']}>
                     <div>
                         {posts.map((post, i) => (
-                            <Link key={i} href="/maria/blog/[date]" as={`/maria/blog/${post._id}`}>
+                            <Link legacyBehavior key={i} href="/maria/blog/[slug]" as={`/maria/blog/${post.slug}`}>
                                 <a>
                                     <Box style={{cursor: 'pointer'}} my={3}>
                                         <animated.div data-testid="post-container" 
@@ -114,7 +96,7 @@ export default function Main({posts:dbPosts}:Props) {
                     </div>
                     {morePostsToLoad && <Box my={2} pb={2}>
                         <Box mx="auto" maxWidth={300} textAlign="center">
-                            <BluePrimaryButton onClick={() => loadMore()} disabled={loadingMore} fullWidth>
+                            <BluePrimaryButton  disabled={loadingMore} fullWidth>
                                 Load More
                             </BluePrimaryButton>
                         </Box>

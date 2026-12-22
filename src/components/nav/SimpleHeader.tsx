@@ -14,7 +14,7 @@ export default function SimpleHeader({bg}:Props) {
             <Box className={styles['main-root']} style={{background: bg}}>
                 <Grid container justify="center">
                     <Grid item>
-                        <Link href="/">
+                        <Link legacyBehavior href="/">
                             <a className={styles.link}>
                                 <Grid container wrap="nowrap" spacing={1} alignItems="center">
                                     <Grid item>

@@ -1,9 +1,7 @@
-import {collection} from '../../../utils/content'
+import {bookCards, bookDetail} from '../../../content/catalog'
 import { GetStaticPaths, GetStaticProps, GetStaticPropsContext } from "next";
-import {DBBook, ClientBook} from '../../../database/dbInterfaces'
-import useSWR from 'swr'
+import {BookDetail} from '../../../content/types'
 import axios from 'axios'
-import {getBook} from '../../../utils/books'
 import Head from 'next/head'
 import Link from 'next/link'
 import styles from '../../../styles/Resource.module.css'
@@ -12,21 +10,20 @@ import {SecondaryLink} from '../../../components/items/links'
 import {BulletList} from '../../../components/items/lists'
 import MainHeader from '../../../components/nav/MainHeader'
 import MainFooter from '../../../components/nav/MainFooter'
-import TextDisplay from '../../../components/mui-rte/TextDisplay'
+import TextDisplay from '../../../components/markdown/TextDisplay'
 import ResourceNotFound from '../../../components/error/ResourceNotFound'
 import Main from '../../../components/library/books/indiv/Main'
 
 interface Props {
-    book: ClientBook;
+    book: BookDetail;
 }
 
 export default function Book({book}:Props) {
 
-    if(!book || !book._id) {
+    if(!book || !book.slug) {
         return <ResourceNotFound />
     }
 
-    const user = null
 
 
     return (
@@ -36,7 +33,7 @@ export default function Book({book}:Props) {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div className={styles.content}>
                     <Main book={book} />
@@ -49,12 +46,12 @@ export default function Book({book}:Props) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async (ctx:GetStaticPropsContext) => {
-    const id = ctx.params.id as string
+export const getStaticProps:GetStaticProps = (ctx:GetStaticPropsContext) => {
+    const id = ctx.params.slug as string
     
-    const book = await getBook(id)
+    const book = bookDetail(id)
 
     return {props: {book: JSON.parse(JSON.stringify(book || {}))}, revalidate: 1800}
 }
 
-export const getStaticPaths:GetStaticPaths = async () => ({paths: collection('books').map(r => ({params: {id: r._id}})), fallback: false})
+export const getStaticPaths:GetStaticPaths = () => ({paths: bookCards.map(r => ({params: {slug: r.slug}})), fallback: false})

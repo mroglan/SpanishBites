@@ -1,6 +1,5 @@
-import fs from 'fs'
-import path from 'path'
-import {collection} from './content'
+import schedule from '../../config/bite-schedule.json'
+import {bitesBySlug} from './catalog'
 
 export interface BiteSchedule {
     timezone: string;
@@ -16,11 +15,11 @@ export function scheduledBiteSlug(config: BiteSchedule, now: Date): string | nul
     return config.schedule[date] || null
 }
 
-export const getTodayBite = async (now = new Date()) => {
-    const config: BiteSchedule = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'config', 'bite-schedule.json'), 'utf8'))
+export const getTodayBite = (now = new Date()) => {
+    const config: BiteSchedule = schedule
     const slug = scheduledBiteSlug(config, now)
     if (!slug) return null
-    const bite = collection('bites').find(bite => bite._id === slug)
+    const bite = bitesBySlug.get(slug)
     if (!bite) throw new Error(`Scheduled bite does not exist: ${slug}`)
-    return bite
+    return {...bite, text: bite.content}
 }

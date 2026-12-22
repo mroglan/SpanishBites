@@ -1,28 +1,30 @@
 ---
 deathDate: '1541'
 lastName: Rojas
-timePeriod: middle-ages
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601500411/test/glhdcclex04zpyaa2gqx.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601500411/test/glhdcclex04zpyaa2gqx.jpg
 keyPoints:
   - >-
-    His only work, La Celestina, marks the transition from  the Spanish Middle Ages to the
-    Renaissance
-  - Wrote his masterpiece while still a law student at the University of Salamanca
+    His only work, La Celestina, marks the transition from  the Spanish Middle
+    Ages to the Renaissance
   - >-
-    Characters experienced in life, with personality and style different from the fixed types of
-    medieval literature
+    Wrote his masterpiece while still a law student at the University of
+    Salamanca
+  - >-
+    Characters experienced in life, with personality and style different from
+    the fixed types of medieval literature
   - His work constitutes a bitter critique of human nature
   - >-
-    Despite difficulties with the Inquisition due to his Jewish ancestry , the novel achieved
-    widespread success
+    Despite difficulties with the Inquisition due to his Jewish ancestry , the
+    novel achieved widespread success
 influences: []
 relevantWorks:
   - name: La Celestina
     link: ''
 firstName: Fernando de
 birthDate: ca- 1470
+timePeriodSlug: middle-ages
 ---
-
 Fernando de Rojas is known for his tragicomedy *La Celestina*, a prose work, but entirely written in dialogue. Despite the fact that he entitled it comedy and tragicomedy, it is not a representable work, given its great extension. It belongs to a characteristically medieval genre, called humanistic comedy, created by Petrarca, which reached great diffusion in the 14th and 15th centuries.  
   
 Two socially different worlds coexist in *La Celestina*, the one of Calisto and Melibea, rich lovers who sometimes mask their passion with a concealing spirituality, and the one of Celestina, full of whores and ruffians. The main character is the old bawd Celestina, who ends up giving the work its name. This character has deep roots in Spanish Medieval literature, such as the character of  Trotaconventos from the *El libro del buen amo*r, from Arcipreste de HIta.   

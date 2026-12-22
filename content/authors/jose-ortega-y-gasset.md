@@ -3,7 +3,6 @@ firstName: José
 lastName: Ortega y Gasset
 birthDate: '1883'
 deathDate: '1955'
-timePeriod: xx-century
 keyPoints:
   - Spanish philosopher and essayist
   - The main theme of his philosophy is life itself
@@ -23,6 +22,6 @@ relevantWorks:
     link: ''
 influences: []
 image: ''
+timePeriodSlug: xx-century
 ---
-
 

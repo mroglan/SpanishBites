@@ -1,8 +1,8 @@
 ---
 deathDate: '1905'
 lastName: Valera
-timePeriod: realism
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1609366361/test/grxnmfha8db0enmr4okx.png'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1609366361/test/grxnmfha8db0enmr4okx.png
 keyPoints:
   - 'Writer, diplomat, and politician'
   - One of the most cultured Spaniards of his time
@@ -24,8 +24,8 @@ relevantWorks:
     link: ''
 firstName: Juan
 birthDate: '1824'
+timePeriodSlug: realism
 ---
-
 Juan Valera stands out as a literary critic and as an essayist on the most diverse issues. His articles on literary themes characterize him for his culture and wit, with abundant assessments of the classics and contemporary literature. His philosophical, political, and religious essays reveal him as an ambitious thinker, of invaluable learning about the ideological currents of the Spanish and European politics of his time.   
   
 His temperament moves him far from the prevailing Romanticism in vogue. His ideals of refined elegance also explain his reluctance to the Realism that develops in Spain during his mature years. In between both tendencies, Valera firmly proclaims himself as an independent esthetician. For him, the mission of the novelist is neither to shake the feelings, nor to bear witness to human miseries or to propose theses, but rather to create attractive, intelligent, and beautiful works, focusing on beauty above all else. He's convinced that, even if the reality is depressing and dirty, the writer must lie for the comfort of his readers. Despite all of this, the writer often places his novels infeasible and contemporary settings, with credible characters, although eliminating whenever possible the painful and ugly aspects of reality.  

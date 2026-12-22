@@ -6,7 +6,10 @@
     "test": "jest",
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "content:build": "content-collections build",
+    "typecheck": "npm run content:build && tsc --noEmit",
+    "pretest": "npm run content:build"
   },
   "dependencies": {
     "@material-ui/core": "^4.11.0",
@@ -14,40 +17,46 @@
     "@material-ui/lab": "^4.0.0-alpha.57",
     "axios": "^0.21.1",
     "dayjs": "^1.10.4",
-    "formik": "^2.2.6",
     "gray-matter": "^4.0.3",
-    "next": "^10.0.4",
+    "next": "^16.5.3",
     "nookies": "^2.5.2",
     "nprogress": "^0.2.0",
-    "react": "16.13.1",
-    "react-dom": "16.13.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
     "react-markdown": "^5.0.3",
     "react-scrollspy": "^3.4.3",
-    "react-spring": "^8.0.27",
-    "swr": "^0.3.2",
-    "yup": "^0.32.9"
+    "react-spring": "^8.0.27"
   },
   "devDependencies": {
+    "@cfaester/enzyme-adapter-react-18": "^0.8.0",
+    "@content-collections/cli": "^0.1.10",
+    "@content-collections/core": "^0.15.6",
+    "@content-collections/next": "^0.2.13",
     "@types/enzyme": "^3.10.8",
-    "@types/enzyme-adapter-react-16": "^1.0.6",
-    "@types/jest": "^26.0.19",
-    "@types/node": "^14.6.4",
-    "@types/react": "^16.9.49",
-    "@types/react-dom": "^17.0.0",
-    "@types/yup": "^0.29.11",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^26.6.12",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
     "enzyme": "^3.11.0",
-    "enzyme-adapter-react-16": "^1.15.5",
-    "jest": "^26.6.3",
+    "jest": "^29.7.0",
     "jest-css-modules": "^2.1.0",
-    "ts-jest": "^26.4.4",
-    "typescript": "^4.0.2"
+    "jest-environment-jsdom": "^29.7.0",
+    "ts-jest": "^29.4.15",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
   },
   "jest": {
     "moduleNameMapper": {
-      "\\.(css|less|scss|sss|styl)$": "<rootDir>/node_modules/jest-css-modules"
+      "\\.(css|less|scss|sss|styl)$": "<rootDir>/node_modules/jest-css-modules",
+      "^content-collections$": "<rootDir>/.content-collections/generated"
     },
     "transform": {
-      "^.+\\.(ts|tsx)$": "ts-jest"
+      "^.+\\.(ts|tsx|js)$": [
+        "ts-jest",
+        {
+          "tsconfig": "tsconfig.jest.json"
+        }
+      ]
     },
     "testMatch": [
       "**/__tests__/**/*.(ts|tsx)?(x)",
@@ -60,10 +69,9 @@
       "./.next/",
       "./node_modules/"
     ],
-    "globals": {
-      "ts-jest": {
-        "tsConfig": "tsconfig.jest.json"
-      }
-    }
+    "testEnvironment": "jsdom"
+  },
+  "engines": {
+    "node": "26.x"
   }
 }

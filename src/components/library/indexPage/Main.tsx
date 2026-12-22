@@ -1,5 +1,5 @@
 import React, {useState, createContext, useMemo, useEffect, useCallback} from 'react'
-import {GeneralItem} from '../../../database/dbInterfaces'
+import {GeneralItem} from '../../../content/types'
 import {LibraryItems} from '../../../pages/library/index'
 import styles from '../../../styles/Library.module.css'
 import SideBar from './SideBar'
@@ -16,10 +16,9 @@ import ListDisplay from './ListDisplay'
 import axios from 'axios'
 import {parseCookies} from 'nookies'
 import { Settings } from './Settings'
-import useSWR from 'swr'
 
 export const LibraryItemsContext = createContext<LibraryItems>({authors: [], books: [], timePeriods: [], genres: [], passages: [], 
-    bite: {_id: '', name: '', author: '', image: '', work: '', text: '', desc: '', dates: []}})
+    bite: {slug: '', name: '', author: '', image: '', work: '', text: '', desc: '', dates: []}})
 
 export const FavoritesContext = createContext<GeneralItem[]>([])
 

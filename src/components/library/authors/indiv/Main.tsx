@@ -4,31 +4,23 @@ import {Paper, Box, Typography, Divider} from '@material-ui/core'
 import Link from 'next/link'
 import {SecondaryLink} from '../../../items/links'
 import {BulletList} from '../../../items/lists'
-import { ClientAuthor, GeneralItem, ClientCookieUser } from '../../../../database/dbInterfaces'
+import { AuthorDetail, GeneralItem, } from '../../../../content/types'
 import { GoldPrimaryButton, GoldSecondaryButton } from '../../../items/buttons'
-import useSWR, {mutate} from 'swr'
 import StarIcon from '@material-ui/icons/Star';
 import axios from 'axios'
-import TextDisplay from '../../../mui-rte/TextDisplay'
+import TextDisplay from '../../../markdown/TextDisplay'
 
 interface Props {
-    author: ClientAuthor;
-    user: ClientCookieUser;
+    author: AuthorDetail;
 }
 
-export default function Main({author, user}:Props) {
+export default function Main({author}:Props) {
 
-    const favorites = null; const isValidating = false
 
     const detailedInfo = author.detailedInfo ? author : null
 
-    const [loading, setLoading] = useState(false)
 
 
-    const isFavorite = useMemo(() => {
-        if(!favorites) return false
-        return !!favorites.find(fav => fav.id === author._id)
-    }, [isValidating, favorites])
 
     return (
         <>
@@ -48,7 +40,7 @@ export default function Main({author, user}:Props) {
                             <Box pt={1}>
                                 <Typography variant="h6">
                                     {author.birthDate} - {author.deathDate},{' '}
-                                    <Link href="/library/timeperiods/[id]" as={`/library/timeperiods/${author.timePeriod?._id}`}>
+                                    <Link legacyBehavior href="/library/timeperiods/[slug]" as={`/library/timeperiods/${author.timePeriod?.slug}`}>
                                         <a>
                                             <SecondaryLink variant="inherit">
                                                 {author.timePeriod?.name}

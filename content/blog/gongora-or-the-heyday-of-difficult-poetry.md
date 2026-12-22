@@ -7,7 +7,6 @@ keyWords:
   - golden age poetry
   - modernism
 ---
-
 The extraordinarily difficult work of the poet Luis de Góngora y Argote represents the pinnacle of 'conceptismo' in Spanish literature. Góngora took to its maximum expression the conceptual development of the mythological poem, albeit burlesque in tone. His style gradually became more complicated with the studied artifice of twisting the phrase, which unfolds in a multitude of allusive Latinizing periphrases and superimposed tropes.  
   
  His poetry, a reflection of the dissatisfied and somewhat sullen character of the author, departs from reality with a somewhat stoic longing, seeking a refined world whose contemplation is only reached by deciphering the intellectual difficulty of his poetic writings. In landscapes such as Soledades, between fields, riverbanks, and jungles, he shows a radically secular vision of nature, in keeping with Renaissance aesthetics, where the ultimate goal is the perfection of poetic expression.  

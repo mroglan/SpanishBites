@@ -1,8 +1,8 @@
 ---
 deathDate: '1794'
 lastName: Tadeo González
-timePeriod: neoclassicism
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1609366169/test/wopmijgsp3qxlszxq5v3.png'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1609366169/test/wopmijgsp3qxlszxq5v3.png
 keyPoints:
   - Spanish poet of the Second Salamanca Poetic School
   - Under the pseudonym Delio he wrote many poems of Platonic style
@@ -20,6 +20,6 @@ relevantWorks:
     link: ''
 firstName: Diego (Fray)
 birthDate: '1733'
+timePeriodSlug: neoclassicism
 ---
-
 

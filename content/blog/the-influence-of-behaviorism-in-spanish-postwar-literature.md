@@ -9,7 +9,6 @@ keyWords:
   - objectivism
   - ''
 ---
-
 Adapting formulas from the cinematographic techniques of the United States, the literature of the Spanish post-civil war obtains objectivism that keeps its authors safe from the prevailing caesura of the moment. Behaviorism (John Watson 1878-195810) reduces the study of the individual to the acts that he/she performs in the outside world. Following these parameters, the post-war omniscient narrator only transcribes the actions of the characters in the novel.   
   
 Nowadays, the reader is accustomed to this type of narrative, but at the time writers were criticized for the fact that this literary style structures a human life made up of unconnected moments, lacking a unit of motivation that gives meaning to the narrative. This kind of objectivism was however intentional in post-war authors, whose dispassionate and impassive narration, without comment on reality, made their work less vulnerable to censorship.  

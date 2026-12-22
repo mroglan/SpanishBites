@@ -11,53 +11,47 @@ and relationships. Quote dates and numeric-looking strings. Relationships use
 slugs, never copies of another record:
 
 ```yaml
-authors:
+authorSlugs:
   - garcilaso-de-la-vega
-timePeriod: renaissance
-genres:
+timePeriodSlug: renaissance
+genreSlugs:
   - poetry
 ```
 
 Use actual filenames from the corresponding folder when adding references.
-The loader rejects missing references and invalid filenames. Library cards and
+Content Collections validates schemas and rejects missing references and invalid filenames. Library cards and
 individual pages read these same files.
 
 The body supports Markdown headings, bullets, numbered lists, bold, italics,
 links, images, blockquotes, and code. End a poetry line with two spaces to retain
 its line break; leave a blank line between stanzas. Raw HTML is escaped.
 
-Authors, periods, blog posts, and bites have a single body (biography, intro,
-article, and quotation respectively). Books and passages use field markers to
-separate independently rendered sections. Keep these markers even when a field
-is empty; headings inside the sections remain ordinary Markdown:
+Authors, periods, blog posts, and bites use the Markdown body for their biography,
+intro, article, and quotation. Books use the body for their description and an
+optional empty `detailedInfo` string in frontmatter for additional analysis.
+Passages use the body for commentary; Spanish and English text are multiline
+Markdown strings in ordinary YAML frontmatter:
 
-```markdown
-<!-- field: spanishText -->
-
-First Spanish line  
-Second Spanish line
-
-<!-- field: englishText -->
-
-English translation…
-
-<!-- field: commentary -->
-
-## Key themes
-
-- Love
-- Nature
+```yaml
+spanishText: |-
+  Primera línea  
+  Segunda línea
+englishText: |-
+  First line  
+  Second line
+bookSlug: egloga-i-1542
 ```
 
-Books use `desc` and `detailedInfo` markers. Passage vocabulary stays in
-frontmatter as `term`/`def` pairs. Timeline events stay in their period's
-frontmatter; each event's `desc` supports Markdown. Genres contain only metadata.
+Passage vocabulary stays in frontmatter as `term`/`def` pairs. Timeline events
+stay in period frontmatter; each event's `desc` supports Markdown. Genres contain
+metadata and an empty body. `content-collections.ts` defines the exact schema.
+There are no HTML field markers or custom section parsers.
 
 Keep local images in `public/content-images` and reference them as
 `/content-images/example.jpg`. Existing remote image links have been retained;
 their availability is not guaranteed. Missing source text remains empty.
 
-Run `npm test -- --runInBand` and `npx tsc --noEmit` after changes. No database,
+Run `npm test -- --runInBand` and `npm run typecheck` after changes. No database,
 recovery directory, or Drive connection is required to run the website.
 
 ## Daily bite schedule

@@ -1,14 +1,16 @@
 ---
 deathDate: '1885'
 lastName: ' Castro'
-timePeriod: romanticism
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1609364145/test/wbazxoniq66shhsm7rrg.png'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1609364145/test/wbazxoniq66shhsm7rrg.png
 keyPoints:
   - Most relevant figure of the Galician Romantic movement
   - Forerunner of modern Spanish poetry
   - 'Highly educated, wrote in Spanish and Galician'
   - Cultivated a nostalgic and melancholic poetry style
-  - 'His poetry is a tribute to the Galician community, its language and traditions'
+  - >-
+    His poetry is a tribute to the Galician community, its language and
+    traditions
   - His prose presents customs and beliefs characteristic of popular culture
   - Prominent advocate of women's rights
 influences: []
@@ -29,8 +31,8 @@ relevantWorks:
     link: ''
 firstName: Rosalía de
 birthDate: '1837'
+timePeriodSlug: romanticism
 ---
-
 She was born into a noble Galitzian family. She suffered a great emotional crisis in her adolescence after the discovery she was the illegitimate daughter of a priest, after which her delicate health never improved. Very devoted to her family, she felt extraordinary sorrow after the deaths of her mother and of one of his children. A poet exceptionally intuitive, she shows vital anxiety and anguished restlessness when facing strange forebodings and premonitions that she perceives in her close surroundings. Her painful sensitivity projects a set of magnificent visions of the Galician landscape in which a gray atmosphere of indefinable sadness predominates, conceiving nature as an animated and mysterious reality that transmits messages of the suffering and anguish of life.  
   
 During his stay in Castile, she wrote the book *Cantares gallegos* (1863), in which she reflects a  deep longing for her native land Galicia. The book constitutes a song to its rural Galicia and a denunciation of the exploitation of the Galician pickers in Castile. Her book *Cantares Gallegos*, written entirely in the Galician language, begins the poetic renaissance of this regional language,  a mission that would soon be supported by other authors. *Follas novas* (1880), also in Galician, expresses the intimate anguish with which the author reflects on the death and loneliness of the human being. A few years later she writes *En las orillas del  Sar* (1884), is a tormented confession of his most intimate feelings  

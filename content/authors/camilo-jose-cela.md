@@ -1,8 +1,8 @@
 ---
 deathDate: '2002'
 lastName: Cela
-timePeriod: post-civil-war-generation
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601484212/test/czjkp4tyre4laerzvjzj.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601484212/test/czjkp4tyre4laerzvjzj.jpg
 keyPoints:
   - ' Innovator novelist, poet and essayist'
   - He was a virtuoso of the Spanish language
@@ -27,8 +27,8 @@ relevantWorks:
     link: ''
 firstName: Camilo José
 birthDate: '1916'
+timePeriodSlug: post-civil-war-generation
 ---
-
 Camilo José Cela's literary production is very varied, dominating a general negative concept of the world in his style. Above all, he is a virtuoso in command of the language. Although sometimes branded by critics as rhetorical and contrived, his style is the result of deep knowledge of the language, of its richness and expressive and rhythmic possibilities, with the usual handling of multiple registers: bitter harshness, torn humor, and poetic tone.  
   
 His creations are vigorous, where a cruel and bitter tone are the main characteristics of his realistic narrative and with a ruthless criticism against the ruin or ridiculous in the human being and in society.  Sometimes he collects anecdotes directly from reality to serve as the of his novels, and others he consciously distorts that reality to obtain a  satirical tone of the prose, very close to Quevedo's or the grotesque one of the bizarre Valle-Inclán.   

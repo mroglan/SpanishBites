@@ -1,8 +1,7 @@
+import {blogPosts} from '../../../content/catalog'
 import React from 'react'
 import Head from 'next/head'
-import { getInitialRecentBlogPosts } from '../../../utils/blog'
 import {GetStaticProps} from 'next'
-import useSWR from 'swr'
 import styles from '../../../styles/Basic.module.css'
 import MainHeader from '../../../components/nav/MainHeader'
 import MainFooter from '../../../components/nav/MainFooter'
@@ -10,7 +9,6 @@ import Main from '../../../components/maria/blog/indexPage/Main'
 
 export default function Blog({posts}) {
 
-    const user = null
 
     return (
         <>
@@ -19,7 +17,7 @@ export default function Blog({posts}) {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div className={styles.main}>
                     <Main posts={posts} />
@@ -32,9 +30,9 @@ export default function Blog({posts}) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async () => {
+export const getStaticProps:GetStaticProps = () => {
 
-    const posts = await getInitialRecentBlogPosts()
+    const posts = blogPosts
 
     return {props: {posts: JSON.parse(JSON.stringify(posts))}, revalidate: 1800}
 }

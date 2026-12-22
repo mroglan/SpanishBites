@@ -1,18 +1,22 @@
 ---
 deathDate: '-'
 lastName: Allende
-timePeriod: latinoamerican-literature
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1642379006/test/hojhjz5sxwbgrk0khxtd.jpg'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1642379006/test/hojhjz5sxwbgrk0khxtd.jpg
 keyPoints:
   - Most widely read Spanish woman author
   - She also worked as a translator and freelance journalist
-  - Political trauma during her early years gave extraordinary authenticity to her prose
   - >-
-    The living atmosphere in a patriarcal family as well as political exile marked her attitude
-    towards life
+    Political trauma during her early years gave extraordinary authenticity to
+    her prose
+  - >-
+    The living atmosphere in a patriarcal family as well as political exile
+    marked her attitude towards life
   - Her novel starkly reflect personal experiences
   - 'A post-Boom writer, her prose reflects the influences of "magical realism"'
-  - Harvard University awarded her the honorary degree of  Doctor in Letters in 2014
+  - >-
+    Harvard University awarded her the honorary degree of  Doctor in Letters in
+    2014
 influences: []
 relevantWorks:
   - name: La casa de los espíritus (1982)
@@ -29,6 +33,6 @@ relevantWorks:
     link: ''
 firstName: Isabel
 birthDate: '1942'
+timePeriodSlug: latinoamerican-literature
 ---
-
 

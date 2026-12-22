@@ -1,16 +1,18 @@
 ---
 deathDate: 1615 ?
 lastName: Alemán
-timePeriod: renaissance
-image: 'https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601403534/test/xdel90vzu0pgst3ybci5.png'
+image: >-
+  https://res.cloudinary.com/dqtpxyaeo/image/upload/v1601403534/test/xdel90vzu0pgst3ybci5.png
 keyPoints:
   - Spanish novelist and writer of an excellent education
   - Probably a descendent from Jews converted to Catholicism
   - Stablished and consolidated the characteristics of the picaresque novel
-  - 'Uses didactic-moralizing digressions and ancient, modern, sacred and profane scholarly examples'
   - >-
-    His novel Guzmán de Alfarache consolidated the formula for the picaresque novel in Spain and
-    Europe
+    Uses didactic-moralizing digressions and ancient, modern, sacred and profane
+    scholarly examples
+  - >-
+    His novel Guzmán de Alfarache consolidated the formula for the picaresque
+    novel in Spain and Europe
 influences: []
 relevantWorks:
   - name: Guzmán de Alfarache
@@ -19,8 +21,8 @@ relevantWorks:
     link: ''
 firstName: 'Mateo '
 birthDate: '1547'
+timePeriodSlug: renaissance
 ---
-
 Mateo Alemán is a Middle Age Spanish writer of  Hebrew origin who received a curated and excellent education. He graduated with a bachelor's degree in arts and philosophy and enrolled in the first course of medicine at the University of Seville. He then continues these same studies at other various universities in Spain and, although he sometimes used the title of a medical doctor, he never practiced such a profession.  
   
 His main work is *Guzmán el Alfarache*. The first part of Guzmán ends at the end of 1597 and goes on sale in 1599. As soon as it appears, the editions multiply and sell very quickly. The book-style contains a marked alternation between the narrative of actions and the moral commentary, along with a pedagogical digression, among many other rhetorical formulations and literary devices.  In 1604  was published the Second Part of Guzmán de Alfarache, which it is stressed even more the conflict between the known moral rules that are nevertheless not obeyed. That intimate tear is where lies the most defining aspect of the protagonist's personality. The central story contains many folkloric materials, short stories, and anecdotes from various sources which are integrated to give unity to the book, such as repertoires of scholarship, and ancient history stories, to name a few.  

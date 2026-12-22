@@ -18,7 +18,7 @@ export default function FindingBooks() {
                         There is a lot of Spanish literature, and finding an author, book, or movement in literature that interests you is important.
                         Spanish Bites allows you do this by giving you a{' '}
                         </Typography>
-                        <Link href="/library?libraryItem=passages">
+                        <Link legacyBehavior href="/library?libraryItem=passages">
                             <a>
                                 <SecondaryLink display="inline" className={`${styles['catamaran']} ${styles['body-text']}`}>
                                     collection of passages

@@ -1,19 +1,18 @@
 import React from 'react'
 import styles from '../../../../styles/Resource.module.css'
 import {Paper, Box, Typography} from '@material-ui/core'
-import TextDisplay from '../../../mui-rte/TextDisplay'
-import { ClientCookieUser } from '../../../../database/dbInterfaces'
+import TextDisplay from '../../../markdown/TextDisplay'
+import { } from '../../../../content/types'
 
 interface Props {
     info: {
         annotations?:string;
         commentary?:string;
     };
-    user: ClientCookieUser;
     passageId: string;
 }
 
-export default function AnalysisDisplay({info, user, passageId}:Props) {
+export default function AnalysisDisplay({info}:Props) {
 
     if (!info?.annotations && !info?.commentary) return null
 

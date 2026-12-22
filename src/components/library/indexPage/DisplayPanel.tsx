@@ -1,6 +1,6 @@
 import React, {useEffect, useRef, useState, useMemo, useContext, useCallback, memo} from 'react'
 import styles from '../../../styles/Library.module.css'
-import {ClientTimePeriod, ClientPassage, ClientUnpopulatedAuthor, ClientUnpopulatedBook} from '../../../database/dbInterfaces'
+import {TimePeriod, PassageCard, AuthorCard, BookCard} from '../../../content/types'
 import {Divider, Grid, Typography} from '@material-ui/core'
 import {useSprings, animated} from 'react-spring'
 import ArrowBackIosIcon from '@material-ui/icons/ArrowBackIos';
@@ -14,7 +14,7 @@ interface Props {
     settings: Settings;
 }
 
-export type DisplayItem = (ClientTimePeriod|ClientPassage|ClientUnpopulatedAuthor|ClientUnpopulatedBook) & {type:string; title:string; image?:string}
+export type DisplayItem = (TimePeriod|PassageCard|AuthorCard|BookCard) & {type:string; title:string; image?:string}
 
 interface PanelProps {
     i: number;
@@ -193,10 +193,10 @@ export default function DisplayPanel({items, settings}:Props) {
     const updatedItems = useMemo(() => displayItems.map((item:any) => {
         if(item.type === 'author') return item
         if(item.type === 'book') return {...item, authors: item.authors.map(author => {
-            return libraryItems.authors.find(a => a._id === author)
+            return libraryItems.authors.find(a => a.slug === author)
         })}
         return {...item, book: item.book && {...item.book, authors: item.book.authors.map(author => {
-            return libraryItems.authors.find(a => a._id === author)
+            return libraryItems.authors.find(a => a.slug === author)
         })}}
     }), [displayItems])
 
