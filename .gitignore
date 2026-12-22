@@ -43,3 +43,6 @@ yarn-error.log*
 # Browser test output
 /playwright-report/
 /test-results/
+
+# Managed by Next.js
+/next-env.d.ts
