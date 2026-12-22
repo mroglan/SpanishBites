@@ -1,7 +1,7 @@
 import React from 'react'
 import Head from 'next/head'
 import styles from '../../styles/Library.module.css'
-import { GetStaticProps } from 'next'
+import { GetServerSideProps } from 'next'
 import {ClientUnpopulatedAuthor, ClientUnpopulatedBook, ClientGenre, ClientTimePeriod, ClientPassage, ClientSpanishBite} from '../../database/dbInterfaces'
 import useSWR from 'swr'
 
@@ -60,7 +60,7 @@ export default function Library({items}:Props) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async () => {
+export const getServerSideProps:GetServerSideProps = async () => {
 
     const [authors, books, timePeriods, genres, passages, bite] = await Promise.all([
         getAllUnpopulatedAuthors(), getAllUnpopulatedBooks(), getAllTimePeriods(), getAllGenres(), getAllPassages(), getTodayBite()
@@ -75,5 +75,5 @@ export const getStaticProps:GetStaticProps = async () => {
             passages: JSON.parse(JSON.stringify(passages)),
             bite: JSON.parse(JSON.stringify(bite))
         },
-    }, revalidate: 1800}
+    }}
 }

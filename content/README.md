@@ -59,3 +59,15 @@ their availability is not guaranteed. Missing source text remains empty.
 
 Run `npm test -- --runInBand` and `npx tsc --noEmit` after changes. No database,
 recovery directory, or Drive connection is required to run the website.
+
+## Daily bite schedule
+
+Edit `config/bite-schedule.json`. Its `timezone` controls the calendar day; each
+`schedule` key is a `YYYY-MM-DD` date and its value is a filename slug from
+`content/bites` (without `.md`). The initial schedule alternates the two recovered
+bites every day from December 21, 2026 through December 31, 2030, including leap
+day. Replace individual entries as more bites are restored.
+
+Unscheduled dates show no bite. A reference to a missing bite is an error. Home
+and library pages resolve the schedule on each request, so a fresh page load
+after midnight shows the new bite. Already-open tabs need a refresh.

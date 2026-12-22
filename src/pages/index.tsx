@@ -1,6 +1,6 @@
 import React from 'react'
 import Head from 'next/head'
-import {GetStaticProps} from 'next'
+import {GetServerSideProps} from 'next'
 import {getTodayBite} from '../utils/bites'
 import styles from '../styles/Home.module.css'
 import {ClientSpanishBite} from '../database/dbInterfaces'
@@ -43,9 +43,9 @@ export default function Home({bite}:Props) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async () => {
+export const getServerSideProps:GetServerSideProps = async () => {
 
     const bite = await getTodayBite()
 
-    return {props: {bite: JSON.parse(JSON.stringify(bite))}, revalidate: 1800}
+    return {props: {bite: JSON.parse(JSON.stringify(bite))}}
 }

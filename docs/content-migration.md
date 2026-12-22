@@ -19,6 +19,6 @@ represented by italic emphasis because standard Markdown has no underline.
 Embedded base64 images were extracted into local image files. Remote image URLs
 remain external. Missing data was not invented or inferred.
 
-The first alphabetically sorted bite is currently featured; no daily schedule
-has been reconstructed. Filename changes update URLs and must also update any
+Daily bites follow `config/bite-schedule.json`, a new editorial schedule rather
+than a reconstruction of the historical schedule. Filename changes update URLs and must also update any
 incoming slug references.

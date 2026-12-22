@@ -14,7 +14,7 @@ export default async function Library(req:NextApiRequest, res:NextApiResponse) {
             getAllUnpopulatedBooks(), getAllTimePeriods(), getAllGenres(), getAllPassages(), getTodayBite()])
 
 
-        res.setHeader('Cache-control', 's-maxage=1800, stale-while-revalidate')
+        res.setHeader('Cache-control', 'no-store')
         return res.status(200).json({authors, books, timePeriods, genres, passages, bite})
     } catch(e) {
         return res.status(500).json({})
