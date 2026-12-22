@@ -101,3 +101,22 @@ authorSlugs:
 bookSlug: cinco-horas-con-mario
 ---
 
+**Género:** Prosa
+
+**Período:** posguerra (Siglo XX)
+
+**Tema:** crítica mentalidad estrecha de miras
+
+### Argumento
+
+Monólogo interior de una mujer que vela a su marido muerto. La protagonista, Carmen, va hilvanando los pensamientos y los recuerdos más heterogéneos y ello descubre su mentalidad tradicional y conciencia pequeño burguesa.
+
+### Análisis y estilo
+
+Mediante la forma lingüística del discurso, la impresión que prevalece en el texto es de una inteligente manipulación artística del nivel coloquial, del lenguaje familiar común, propio de la amplia capa de españoles de la clase media. La mujer deja correr su pensamiento mediante enlaces afectivos en un aparente desorden, en un monólogo que refleja sus obsesiones y frustraciones, en combinación con la falta de línea temporal que caracteriza la exterioridad de esos pensamientos. Las meditaciones y selección de recuerdos de Carmen van perfilando la mentalidad de la mujer, madura, de clase media de provincias, ultraconservadora, superficial, ignorante de las inquietudes intelectuales de su esposo y de gustos pequeño burgueses. Ella representa al español medio de los años sesenta, los años del comienzo del desarrollo económico en la España de la posguerra. De la crítica de su esposa, se deduce que Mario es un intelectual liberal y progresista, un género de individuo que también empieza a aparecer en el país por aquella época. Es la divergencia de mentalidades lo que imposibilita la comunicación del matrimonio, en particular en tres ámbitos: recuerdos de la guerra, escasez de conversación entre ellos y la educación de los hijos.
+
+Sintácticamente se da una yuxtaposición de elementos, con la aparición esporádica de construcciones concesivas (“todo me divertía, aunque contigo ni entonces ni después se podía hablar”, condicionales (“como no hablásemos del dinero astuto…tú a callar”, adversativas (“al principio bien, pero al minuto salías con que te preocupaba ese chico”, y causales (“le pegué una paliza de muerte…porque si hay algo que pueda es un niño sin sentimientos”). El elemento de enlace más frecuente es el lenguaje coloquial y polivalente que sustituye como palabra cliché a cualquier otro tipo de relación sintáctica, “que las había que chillaban como locas…”, “que cada veza que empezaba esto…”, “que me aburrías…”. Abunda la oración sincopada, en la que se suprimen elementos no necesarios para la comprensión con lo que el mensaje se reduce a un esquema que deja descarnados sus términos mínimos, “yo no (me acusaba), (te doy mi) palabra”, “Si yo te contaba una ocurrencia…, al principio (te parecía) bien”. También se suprimen los verbos dicendi en las construcciones completiva en estilo directo, “que cada vez que empezaba con esto tú (decías) calla, por favor”. Exclamaciones, interrogaciones retóricas, vocativos y formulas orientadas a mantener el contacto (“ya ves”) son otros de los muchos recursos que el escritor utiliza para dar viveza al monólogo.
+
+### Conclusiones
+
+La novela repasa con claridad la conciencia de una mujer española de los primeros años de posguerra, abriéndose como un abanico hacia los más diversos aspectos de las relaciones familiares y sociales. El autor demuestra de modo magistral su habilidad para reflejar la mentalidad y el lenguaje prototipo de la mujer española de su tiempo, convirtiendo en materia artística lo pobre y prosaico de sus ideas.

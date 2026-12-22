@@ -161,3 +161,30 @@ authorSlugs:
 bookSlug: el-conde-lucanor-1335
 ---
 
+**Género:** Prosa (Obra didáctica/cuento moral)
+
+**Período:** Edad Media, Siglo XIV
+
+### Tema
+
+Hacerse respetar cuando existen diferencias de clase social y temperamento.
+
+**Contexto:** Literatura medieval en que se utiliza un cuento para enseñar una lección.
+
+### Argumento
+
+El conde Lucanor presenta a Patronio el problema de si un hombre debe casarse con una mujer que es rica, pero tiene mucho carácter, “es muy fuerte y brava”. Patronio responde con un ejemplo de una situación similar. En el ejemplo, el marido sigue una estratagema para amedrentar a la mujer y hacer que le obedezca desde el primer día de casados. Después de la boda, el joven empezó a dar órdenes a los animales de la casa y, al no obedecerle, los mataba brutalmente. El objetivo era que cuando posteriormente le dio una orden a su esposa ella le obedeció. Según el ejemplo, sólo si el marido se muestra firme y cruel desde el principio conseguirá que la mujer le respete para siempre: “Si la comienzo no muestras quién eres, nunca podrás después cuando quisieres”, es la moraleja de la historia.
+
+### Análisis y estilo
+
+La estructura narrativa se repite, hay una Introducción, la presentación del narrador. Luego el Conde Lucanor expone un problema, vinculado a la realidad social de la época. Patronio toma el caso, adoctrina, piensa, alude a un ejemplo, genera la intriga y desarrolla el relato que servirá de ejemplo. Este relato también tiene una presentación (donde se introducen los personajes, la situación, se plantea el problema, se genera la intriga), desarrollo y desenlace narrativo (en general rápido). Luego Patronio conecta esta historia con el tema de la principal, muestra la solución, es decir, extrae la enseñanza. El narrador concluye. El Conde Lucanor actúa siguiendo el consejo de Patronio, el problema se resuelve y Don Juan Manuel comenta al final.
+
+Utiliza hipérboles: “que aquella mujer era la más fuerte y más brava cosa del mundo”, “hombre del mundo no quería casar con aquel diablo”. También se da una yuxtaposición entre el carácter de los novios, “todo lo que éste tenía de buen carácter, lo tenía ella de malo” que da énfasis al contraste entre ambos personajes. El uso de aliteraciones (“había un hombre honrado”, “mucho miedo” “malherido o muerto”) contribuyen a hacer fluir mejor la historia. Hay un contraste entre apariencia y arte de la decepción: el hombre engañó a su esposa fingiendo estar loco de ira y de ese modo consiguió controlarla. Se produce una correspondencia entre el problema del conde y el relato de Patronio.
+
+La historia esta relatada de modo muy fluido, combinando el relato con breves intervenciones escritas para hacerlo más vivo y ameno. Las varias frases exclamatorias señalan la intensidad emocional de la escena de los recién casados (l. 8, ll.11-13). El lenguaje es claro, con breves y concisas descripciones, tal como sucede en los cuentos, si bien el narrador utiliza a veces expresiones hiperbólicas, como cuando explica que el esposo estaba tan decidido a traumatizar a su esposa que mataría “mil caballos y hombres y mujeres que le obedeciesen” (ll.2-3). El lenguaje exagerado contrasta, sin embargo, con el terror que el comportamiento del esposo produce en su mujer. Se sabe que la intención del libro es la de dar consejos para la vida, y que posiblemente la historia pertenezca a un cuento que Juan Manuel recogió de fuentes previas. Puesto en perspectiva histórica, el objetivo de la historia es justificar la idea de que es preciso ser asertivo desde el principio cuando te enfrentas a una nueva situación. Desafortunadamente, los elementos elegidos para elaborar la historia, la afirmación de que tras el trauma en que vive permanentemente la mujer (l.15) los esposos “vivieron muy felices” (ll. 32-33) y la elección de vocablos como “domar” (l. 41), es decir, la utilización estudiada de la violencia sobre un animal, producen profunda repulsión ética en nuestros días.
+
+Se da un doble estándar entre las mujeres, que tienen que ser sumisas, y los hombres, que deben ejercer el mando. Utiliza la demostración de violencia como medio de ejercer control. A pesar de lo moralmente repulsivo que el hecho de controlar a otro ser humano (con agravante en el caso de ser la esposa) resulta de modo inmediato, una lectura detallada pone de manifiesto que el control del hombre en la mujer era más un deseo que una realidad. En este sentido, resulta significativo el hecho de que el suegro del joven, impresionado por los resultados de éste, trate en vano de amedrentar a su esposa matando un gallo. Esto pone de manifiesto que el dominio total de la mujer por el marido era entonces una, quizás perversa, fantasía, siendo el relato un caso excepcional, tal vez por eso llamativo.
+
+### Conclusión
+
+El libro tiene una gran influencia del cuento de origen oriental, quizás persa. La influencia más directa de esta obra es *Calia e Dimma*. El “exemplo” es una historia con una enseñanza que pretende ser didáctica. Los ejemplos también tienen mucha relación con los sermones religiosos de la época. A diferencia de otros autores medievales no vincula su obra con ejemplos de la Antigüedad, sino con personajes y sucesos contemporáneos. El Conde Lucanor propone el logro material en la tierra y la preparación para la vida futura. A un hombre hay que juzgarlo por las obras que hace a Dios y al mundo.

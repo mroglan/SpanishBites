@@ -103,3 +103,24 @@ authorSlugs:
 bookSlug: pepita-jiemenez-1874
 ---
 
+**Género:** prosa/novela psicológica
+
+**Período:** Siglo XIX
+
+**Tema:** amor vs religiosidad
+
+### Argumento
+
+la novela cuenta el amor que poco a poco va experimentando por dos jóvenes el seminarista Luis de Vargas (22) hacia la joven viuda Pepita Jiménez (20). El fragmento corresponde a la segunda parte del libro, titulada “Paralipómenos”. Ambos personajes han manifestado previamente en la novela sus sentimientos y obligaciones que cada uno siente hacia el otro. Don Luis tiene que volver al seminario, pero antes de marchar sostiene una última entrevista con Pepita.
+
+### Análisis y estilo
+
+El libro al que pertenece este fragmento está escrito sobre el modelo epistolario. Valera es un escritor que trata en gran detalle las sutilizas de la psicología del individuo, como se puede ver en el escrito sujeto a análisis.  El texto pertenece a una carta que el seminarista don Luis escribe a su tío, relatándole una visita con su padre a la joven viuda, Pepita Jiménez, a la que éste pretende. Valera es un escritor que defiende el arte por el arte, dejando muestra de ello en la cuidada y pulida sintaxis que guía al lector de modo ameno y sin sobresaltos. El texto, a pesar de ser una carta, apoya el entendimiento del contenido casi como un dialogo, con continuas expresiones como, “mi padre me habló” (l. 7), “yo le respondí” (ll. 8-9), “según él me explicó” (ll. 17-18). El particular carácter de la cuidada estética de Valera de Valera hace que el autor elimine todo lo feo y desagradable que pueda mostrar esa realidad.
+
+El tono contenido y sereno de la narración se extiende al comportamiento de los personajes, que no parecen responder de modo natural a situaciones desagradables de la vida. El padre de Luis se quiere casar de nuevo y por eso éste, lógicamente, informa al hijo Luis que tiene suficiente fortuna para que no se preocupe por el futuro, aun cuando él se case con Pepita, Luis va a tener suficiente herencia. Eso es normal. Lo que no es normal es la actitud de Luis, al que deja sorprendido el comentario, respondiendo que su “mayor contento sería verle dichoso con mujer e hijos” (ll. 10-11). (Tal vez esta falta de preocupación responde al interés de Luis por hacerse seminarista.) Este espíritu contradictorio se repite otra vez cuando Luis dice que Pepita “no quería retirarse a un convento ni se inclinaba a la vida penitente, a pesar de su recogimiento y de su devoción religiosa” (ll. 25-26). La única explicación que don Luis encuentra es, de nuevo otra contradicción, la mezcla de orgullo, “en gran parte fundado”, (l.30), dice don Luis, que disimula con modestia (l. 32). Queda patente que Valera pretende mostrar una visión objetiva de la realidad. Sin embargo, al describirla mediante cartas de clara actitud subjetiva, el autor selecciona los aspectos que más le interesan de esa realidad. La moderación de sentimientos que domina la cuidada narración de Valera produce sin embargo sorpresa en el lector, dando lugar a la duda sobre si esa moderada reacción de los caracteres ante los hechos negativos de la vida es un sentimiento auténtico o, por el contrario, disfrazada hipocresía.
+
+La novela tiene dos partes en que el autor cambia notablemente el punto de vista del narrador. En la primera parte de la novela el autor se identifica con el seminarista, don Luis. Éste se cartea con su tío y a través de sus se comprende el carácter de don Luís y sus reacciones ante el mundo en que vive. En la segunda parte, (a la que pertenece el texto que se analiza), el narrador no es don Luís sino su tío. Por eso en el texto se describe cómo se siente don Luís en tercera persona, “Don Luís sintió una invencible ternura, una piedad funesta.” La técnica de cambio de punto de vista del narrador, unido a la honda reflexión emotiva e intelectual de los personajes, contribuye a dar profundidad al relato.
+
+Si bien Valera quiere ser fiel a la realidad, no quiere hacer énfasis en su aspecto más desagradable, a diferencia de la mayor parte de los escritores realistas. Por este motivo, el lenguaje utilizado por los dos protagonistas es muy cuidado, lo que resta espontaneidad y autenticidad a los diálogos. Obsérvese que todos los adjetivos tienen como objeto primordial su puro valor estético. Todo ello lleva a la conclusión de que Valera estaba interesado en la creación de su propio estilo literario, más que en seguir las reglas de otro establecido.
+
+Pepita responde a las aspiraciones míticas de don Luís con todos los atributos físicos que de él admira, “su boca, sus ojos, sus negros cabellos, … su dulce voz”. Don Luís parece haber sublimado sus sentimientos más prosaicos, puesto que en la primera parte de la obra le dice a su tío en una carta que de Pepita Jiménez le gusta “su andar airoso y reposado, su esbelta estatura, lo terso y despejado de su frente, la suave pura luz de su mirada”.

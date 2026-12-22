@@ -103,3 +103,16 @@ authorSlugs:
 bookSlug: ''
 ---
 
+Oración sobre la necesidad de unir el estudio de la literatura al de las ciencias. Real Instituto Asturiano. Gijón, 1797.
+
+**Género:** prosa/discurso
+
+**Período:** Siglo XVIII
+
+**Tema:** necesidad de aunar el estudio de las ciencias y las letras para la completa formación del individuo.
+
+### Análisis y estilo
+
+El afán de persuasión que caracteriza el estilo de Jovellanos es muy propio del siglo de las luces. Siguiendo las fórmulas características del discurso, el texto utiliza formas conativas del lenguaje, como el imperativo con que comienza el fragmento, “no temáis, hijos mios” (l. 1), “así como interrogaciones retóricas, “¿qué son las ciencias sin su auxilio?” (l. 18), que aportan intensidad al mensaje comunicado. Ello se combina con largas estructuras sintácticas introducidos por frases anafóricas, “ellas solas pueden ilustrar vuestro espíritu, ellas solas enriquecerle, ellas solas comunicaros” (ll. 4-6), con que el autor realiza una firme defensa de las humanidades. Frases comparativas antitéticas es otro de los recursos que magistralmente utiliza el autor para hacer una elegante comparación entre las cualidades de las ciencias y de las humanidades, “si las ciencias esclarecen el espíritu, la literatura le adorna” (ll. 18-19), “si las ciencias rectifican el juicio (…) la literatura le da discernimiento” (ll. 20-22). La abundancia y exuberancia de vocablos calificativos no sólo demuestra el prodigioso dominio que el autor tiene del lenguaje, sino que también produce un pausado ritmo que colabora a la recepción del mensaje, “discernimiento y gusto, y la hermosea y perfecciona” (l. 22). Sin duda el discurso aboga por un papel fundamental en el estudio de las humanidades, en este caso de la literatura, que es el de la comunicación y difusión (l. 34) de los sublimes conocimientos que aporta el estudio de las ciencias, ya que ésta “pule y engalana” (l. 33) ese conocimiento de la realidad “hasta su más alto origen”(ll.30-31) que provee la ciencia.
+
+Jovellanos entiende que la enseñanza de la gramática desempeña una función fundamental en la correcta adquisición y comunicación del pensamiento. Por ello el discurso apela por la necesidad de que los científicos posean una buena formación humanística, siendo el estudio de las humanidades no un simple ornamento o complemento del de las ciencias, sino el instrumento insustituible para su adecuada y necesaria difusión.

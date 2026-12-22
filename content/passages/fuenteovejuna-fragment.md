@@ -112,3 +112,16 @@ authorSlugs:
 bookSlug: fuenteovejuna-1619
 ---
 
+**Género:** Teatro (en verso)
+
+**Período:** Sigo XVII (Barroco)
+
+**Tema:** Alago de la labor de los reyes y denuncia la tiranización del pueblo a manos del gobierno local
+
+### Análisis y estilo
+
+El argumento se basa en un pueblo que se levanta contra el poder opresor de un gobernante injusto. Un pequeño pueblo recibe a un nuevo Comendador, sustituyendo temporalmente al Maestre a cargo del gobierno pueblo. Este no es un buen hombre e intenta abusar de una de las mujeres del pueblo, Lucrecia, cuando esta no le corresponde por estar enamorada de Frondoso. El comendador encarcela a Frondoso el día de su boda con Lucrecia, a lo que el pueblo entero responde defendiendo al liberando a Frondoso y matando al Comendador por su arbitrariedad.  Ante el desorden producido, un ayudante del Comendador pide ayuda a los Reyes Católicos, que se presentan en el pueblo para investigar lo sucedido, pero nadie en el pueblo confiesa por separado, el pueblo entero se inculpa en grupo. Los reyes terminan por aprobar la actuación del pueblo, por entenderla justa en respuesta a la injusticia. El Comendador es un personaje malvado, personificando el amor lascivo, sin control de sus bajas pasiones. Considerándose todopoderoso sobre sus vasallos, está acostumbrado a imponer siempre su voluntad.
+
+### Conclusiones
+
+La obra constituye una defensa de un poder real fuerte, en un momento en que se esta produciendo el declive de la nobleza a favor de la figura del rey, proceso que había comenzado con los Reyes Católicos.

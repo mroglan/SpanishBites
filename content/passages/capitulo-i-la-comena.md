@@ -81,3 +81,22 @@ authorSlugs:
 bookSlug: la-colmena-1950
 ---
 
+**Género:** Prosa/ Novela realista
+
+**Período:** Realismo postguerra/literatura social/ Siglo XX
+
+**Tema:** crítica de la vida cotidiana de la postguerra
+
+### Argumento
+
+Es el mes de marzo, en un café de Madrid. Dos mujeres pensionistas conversan despectivamente sobre la realidad que les rodea.
+
+### Análisis y estilo
+
+La novela se estructura en fragmentos que suman en una multitud de escenas los retazos de la vida de los seres que configuran la colmena humana que es la gran ciudad. No hay argumento dominante. Lo personajes que pululan por las páginas de la novela se articulan en episodios muy breves con pequeños espacios en blanco entre cada uno. La fragmentación se complementa con una reducción del tiempo narrativo (dos días y medio en trescientas páginas) y del espacio. Los personajes quedan reducidos a meros esbozos, breves bosquejos de alguna de sus características que, de algún modo, insinúan más de lo que dicen.
+
+Coexisten dos tipos de lenguaje, el del narrador y el de los personajes. La importancia del segundo hace de la novela un texto esencialmente dialogado, si bien la voz del narrador permite matizar el objetivismo del relato. El autor interfiere sutilmente en la narración unas veces con apostillas finales y otras asumiendo el lenguaje de los personajes, con gran permeabilidad ante el lenguaje popular. Los personajes hablan en gran variedad de registros, formulario, pedante, jerga, coloquial, etc, desempeñando el elemento que descubre de la realidad española. En el texto analizado, Cela consigue a través del dialogo de las dos pensionistas dar una imagen de sus valores morales, predominantes en la sociedad de posguerra. El narrador degrada la condición humana de las dos mujeres con una metáfora animalizadora y degradante, al describirlas como “loros”, predisponiendo al lector sobre la conversación que se avecina con esa sola palabra. Las dos mujeres viven instaladas en el disimulo, en las apariencias y la hipocresía, interpretando la realidad de modo que se adapte a sus conveniencias. El lenguaje de las dos mujeres es coloquial, llano y espontáneo, con construcciones y calificativos a menudo insultantes, ejemplos de clichés de la fraseología popular, “esa es igual que un sapo”, “la Elvira de marras, también tiene sus conchas”. El lenguaje enmascara y desfigura una realidad que se quiere ocultar porque no conviene que se conozca en todos sus matices.
+
+### Conclusiones
+
+El texto es una pintura áspera y entrañable de una dolorosa realidad, donde las lentes del autor deforman la realidad para acentuar la amargura y disconformidad ante la realidad. La colmena inaugura un nuevo periodo en la novelística española de posguerra. De forma soterrada, late una crítica social que sutilmente esquivo la censura de la época, preocupada esta última por el ataque directo a cuestiones morales y políticas. Sin perder su profunda carga existencial y su corte tremendista, supone una gran novedad técnica y la irrupción de los social en la generación de los escritores de los cincuenta.

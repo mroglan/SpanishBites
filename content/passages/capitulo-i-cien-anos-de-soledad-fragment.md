@@ -117,3 +117,20 @@ authorSlugs:
 bookSlug: cien-anos-de-soledad-1967
 ---
 
+**Género:** prosa/realismo mágico
+
+**Período:** Siglo XX/ Boom latinoamericano
+
+**Tema:** una saga familiar a través de 100 años
+
+### Análisis y estilo
+
+En el fragmento con que se inicia esta novela, con un lenguaje sustancialmente literario, detallista y de exquisito cuidado en la adjetivación, el narrador omnisciente envuelve el texto en una estructura circular, donde lo cíclico preside la acción, dando estructura a toda la obra. Hay una abundancia de los tiempos verbales típicamente narrativos, como el pretérito imperfecto y el indefinido, “había de recordar” (l. 2). Estos tiempos evocan los hechos en su transcurso, con una proyección hacia el presente del narrador, lo que imprime lentitud al texto, además de presentar la acción con carácter durativo. En el fragmento analizado, se relata una escena de la llegada de los gitanos a la aldea, los cuales vuelven “todos los años por el mes de marzo” (l. 9). Su llegada marca el tiempo del año, marzo, y aun siendo rutinaria su presencia en el pueblo, son ellos los que traen la novedad, “con pitos y timbales daban a conocer los nuevos inventos” (ll.11-12). En este caso, el nuevo invento es un par de lingotes imantados, con los que el gitano Melquíades va de casa en casa haciendo una demostración de la propiedad de atracción que el imán tiene sobre metales. El propio Melquíades presenta las propiedades del imán como algo mágico, “Las cosas tiene vida propia”, dice el gitano, “todo es cuestión de despertarles el ánima” (ll. 24-26). No se sabe hasta que punto Melquíades conoce la ciencia de la imantación, pero no cabe duda de que a la gente a la que se dirige le presenta el nuevo objeto como algo mágico, como un instrumento para despertar el ánima de los objetos por definición inanimados. Por ello, desde el punto de vista de la narración, se produce una tensión entre utopía y realidad. La supuesta objetividad del narrador, su actitud expositiva, otorgan naturalidad y aire de cotidianidad un relato por lo demás insólito o fabuloso, transformando lo real imaginado en realidad física.
+
+José Arcadio tiene la ingenua idea de buscar oro con el instrumento imantado, desconfiando de la honradez del gitano que le dice con franqueza que “para eso no sirve” (l. 31). La acción que se desenvuelve a partir de aquí es puramente quijotestca. Con lenguaje fluido en que se intercala la narración con el diálogo entre Arcadio y su mujer, éste vende los pocos animales que posee, un “mulo y una partida de chivos” (l. 33) sin que su sensata esposa le pueda persuadir de su alocada idea. El fantasma de don Quijote domina el párrafo que describe las infructuosas aventuras de Arcadio y su equipo en busca del oro y coincidentemente lo único de cierto valor que terminan encontrando es una armadura en cuyo interior un “esqueleto calcificado” (l. 46) perteneciente a otro idealista como Arcadio, que posiblemente terminó sus días en aventuras inciertas por un amor nunca alcanzado y del que sólo guarda un rizo en el relicario colgado al cuello. De este modo, el relato hace real la utopía y la niega al mismo tiempo, llevando al lector a confrontar la prosaica realidad con el idealismo del pensamiento mágico.
+
+.Estas formas verbales producen un ritmo fluido y natural que se concreta en una sintaxis pausada y sencilla. Las frases, sin estridencias, se suceden con discreción y sin llamar la atención. Únicamente la presencia de algunas expresiones intercaladas aseveran y refuerzan lo narrado. Por otra parte, cuando la descripción preside el texto
+
+### Conclusiones
+
+La novela es una metáfora del abandono y el miedo del hombre sobre la tierra, con la soledad presidiendo cada página como tema central. La violencia, la guerra, el tiempo y el olvido, se combinan para satirizar los complejos caminos que pueden seguir las relaciones familiares y humanas en general

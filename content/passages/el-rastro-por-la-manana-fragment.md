@@ -137,3 +137,14 @@ authorSlugs:
 bookSlug: el-rastro-por-la-manana-1770
 ---
 
+**Género:** teatro (sainete)
+
+**Período:** Siglo XVIII
+
+**Tema:** costumbres de los madrileños de la época: un día en el fleamarket
+
+### Análisis y estilo
+
+El fragmento pertenece a un sainete, pieza teatral cómica normalmente representada entre actos de una obra teatral más larga. En esta pieza el autor se limita a presentar una galería de retratos populares, representando el Madrid de la época, como majos, manolos, petimetres, mezclados con gentes de clase media y alta, como aristócratas y abates. En la acotación teatral con que comienza el fragmento el autor describe en breves trazos y de modo sucesivo una serie de personajes diferentes que acuden al mercado a comprar. La comicidad es fundamentalmente verbal, utilizando con fines humorísticos la imitación del habla rústica o extranjera, como en la mezcla de francés y español para caracterizar al suizo Merino (ll. 5-8). Por otra parte, el autor acentúa el carácter típico de sus personajes con la reproducción del habla popular madrileña y la frescura de expresiones de uso común en un mercado, “que sea bueno” (l. 10), lo que hace que el espectador se familiarice e identifique rápidamente con el asunto.
+
+Claramente, los personajes tratados con más simpatía son los que pertenecen a las clases más populares, como la vendedora Ladvenana, una mujer de carácter desenfadado que utiliza un lenguaje hiperbólico para ridiculizar al paje Codina, cuyo poder adquisitivo no está al parecer a la altura de su apariencia y modales, lo que provoca la ironía de los vendedores. Éste se queja del trozo de carne que le quieren vender, dice que “es rancio y está puerco” (l.18), pero su propio aspecto físico, con el pelo sucio y grasiento, deja al descubierto que él no es la persona adinerada que finge ser con sus exigencias sobre el producto que quiere compara. Por eso Ladvenana hace un chiste donde cruelmente caracteriza su pelo de producto alimentario, “con la mitad de sebo que trae en el tupé tiene para cocer un puchero” (l. 21-24). El fragmento pone de manifiesto como este género teatral menor gozó de enorme popularidad en su momento, cumpliendo a la perfección la tarea de entretener y divertir al público por un breve momento entre jornadas de una pieza de mayor calibre, exponiendo unos tipos de caracteres y costumbres hondamente arraigadas en el público.

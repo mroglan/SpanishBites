@@ -193,3 +193,48 @@ authorSlugs:
 bookSlug: la-vida-es-sueno-1635
 ---
 
+**Género:** Teatro
+
+**Período:** Siglo XVII
+
+**Tema:** El libre albedrío.
+
+### Estilo y análisis
+
+El príncipe Segismundo se cuestiona sobre el sentido de la vida mientras se encuentra en cautiverio. Su padre, el rey Basilio de Polonia, lo ha encerrado desde el nacimiento por miedo a que se cumplan las predicciones de su carta astral que dicen que su hijo será un tirano.
+
+El monólogo de Segismundo consta de 70 versos octosílabos agrupados en siete décimas, considerada la décima apropiada en el teatro barroco para expresar lamentaciones y sentimiento íntimos. La rima es consonante (a, b, b, a, a, c, c, d, d, c)
+
+*Apurar, cielos, pretendo, a*
+
+*ya que me tratáis así, b*
+
+*qué delito cometí b*
+
+*contra vosotros naciendo. a*
+
+*Aunque si nací, ya entiendo a*
+
+*qué delito he cometido; c*
+
+*bastante causa ha tenido c*
+
+*vuestra justicia y rigor, d*
+
+*pues el delito mayor d*
+
+*Del hombre es haber nacido*. c
+
+Comienza la escena a la que pertenece el monólogo con un caballo, “hipogrifo violento” dice el autor, que tropieza y hace caer a su jinete, la dama Rosaura.  Esta caída no simplemente ambientación de la escena, la caída representa al que alma también ha caído, que está aprisionada en el cuerpo. La localización física de la escena inevitablemente tiene ecos del mito de la caverna de Platón, donde el alma está prisionera, confundiendo la realidad con sus sombras. La torre donde está preso Segismundo es localizada por la dama Rosaura porque significativamente en ella se encuentra una luz, la del alma que debe comenzar su ascenso.
+
+Segismundo trata de encontrar sentido a su vida y reflexiona sobre el mundo haciendo referencia a los cuatro elementos con que antiguamente se entendía todo estaba   compuesto: aire, alma, (“el ave”), aire, vida, (“el arroyo”), agua, libre albedrío, (“el pez”) y tierra, instinto, (“el bruto”).
+
+Calderón domina magistralmente el lenguaje retórico. La cuidada belleza lírica del lenguaje metafórico y la grandiosidad sonora del verso cargan de emoción al monólogo de Segismundo. Se trata de un estilo muy elaborado, con elementos conceptistas y culteranos al servicio de la exposición de conceptos abstractos. Culterano es la utilización habitual de anáforas (v. 4, 7, 16, 21…repetición de v.24, 34, 44, 54) y la repetición otras veces de frases similares (v. 30-31, 40-41). Se suceden las metáforas, “flor de pluma” y “ramillete con alas” (el ave), “etéreas salas (cielo, aire), “signo de estrellas” y “monstruo del laberinto (de Creta)) (el bruto, las estrellas quizás como alusión a la constelación de Tauro), “docto pincel” (naturaleza, que es imagen de Dios), “aborto de ovas y lamas” y “bajel de escamas”(pez), “centro frío” (el agua o el corazón del pez), “culebra que se desata” y “sierpe de plata” (arroyo). Los elementos conceptistas quedan reflejados en el uso de conceptos abstractos, “necesidad” (v.37), “crueldad” (v. 38), “inmensidad” (v.47), “capacidad” (v. 48), “piedad” (v. 57), “majestad” (v. 58), que sirven al dramaturgo para unir la belleza formal de los seres  descritos con la grandiosidad de un universo donde se encuentran.
+
+El monologo, instrumento de la expresión de la lucha interna, empieza con el clamor angustiado apóstrofe con el que invocar a un ser inanimado (quizás el Cielo o el Creador) “Apurar, cielos pretendo,/ ya que me trataís así”, lleno de intensidad existencial por entender su penosa situación en el mundo. El telón de fondo de su injusta situación de cautiverio le lleva a afirma hiperbólicamente que “el delito mayor/del hombre es haber nacido”.
+
+La utilización de elementos parejos y la yuxtaposición de vocablos sinónimos (“vuestra justicia y rigor”, “cuando atrevido y cruel”, “aborto de ovas y lamas”, “un volcán, un Etna hecho”) es un procedimiento estilístico frecuentemente utilizado por escritores barrocos para dar un ritmo reiterativo al texto, expresando la vehemencia del leguaje retórico del razonamiento de Segismundo. La sintaxis llena de conjunciones es (“ya que…”, “ que más…”, etc) es el esqueleto del razonamiento que sigue el carácter.  El autor consigue gran belleza acústica, recurso mnemotécnico para ayudar al oyente a seguir el argumento y lo complementa con una sintaxis simétrica y paralelística: “Nace el ave…que le dan belleza suma…cuando las etéreas…y teniendo yo…Nace el bruto…que dibujan manchas…cuando atrevido y cruel…y yo con…Nace el pez…que no respira…cuando a todas partes gira… y yo con más…Nace el arrollo… que entre flores…cuando músico celebra…y teniendo yo…”. Los versos cierran siempre con interrogaciones retóricas que indican el estado de desorientación de Segismundo sobre el motivo de su falta de libertad. Siguiendo la técnica de dismulación-recolección, típica del culteranismo, el autor sintetiza en la interrogación final todo los elementos mencionados por separado durante el desarrollo del monólogo: “¿qué ley, justicia o razón/negar a los hombres sabe/privilegio tan suave,/exención tan principal,/que Dios le ha dado a un cristal,/a un pez, a un bruto y a un ave?”
+
+### Conclusión
+
+La vida es sueño trata sobre si el libre albedrio puede ser más fuerte que el destino. El mundo de los sentidos y el ideal del sueño son los dos planos de realidad en que en los que el príncipe Segismundo lleva a cabo la lucha entre su destino y la fuerza de su albedrio. La trayectoria vital de este caracter es una alegoría del estado de transición del ser humano desde lo mundano a lo divino, de domino por las pasiones al calmado control de los sentidos y pensamientos, de lo dionisiaco a lo apolonio. El monologo es el punto de arranque para el desarrollo del tema que el autor va a desarrollar a lo largo de la pieza teatral, la reflexión sobre el sentido de la vida humana y la capacidad del libre albedrio para doblar los designios del destino. La mágia del momento en que se lleva a cabo esa lucha produce un destello de lo inefable.

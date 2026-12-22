@@ -129,3 +129,18 @@ authorSlugs:
 bookSlug: poesia-1583
 ---
 
+**Género:** Oda renancentista
+
+**Período:** Siglo XVI
+
+El poeta se evade con el poema de las luchas dentro de la universidad de Salamanca, donde es profesor catedrático de Sagradas Escrituras, y las que mantuvo con varias órdenes religiosas.
+
+**Tema:** la vida tranquila y recogida
+
+### Análisis y estilo
+
+El contexto del poema es el deseo del poeta de evasión de las luchas dentro de la universidad de Salamanca, donde es profesor catedrático de Sagradas Escrituras, y las que mantuvo con varias órdenes religiosas. El poeta admira a quienes se alejan de la vida en sociedad y viven apartados con discreción, ajenos a todo deseo de fama, poder y riqueza.
+
+El fragmento pertenece a la oda que el autor compuso en alabanza a la vida solitaria, como su propio nombre indica, siendo este el marco más adecuado para la expresión los sentimientos bucólicos con que se recrea el poeta. Desde el punto de vista formal, el poeta elabora una cuidada lira, con cinco versos combinados en heptasílabos y endecasílabos, estableciendo una correcta medida de los versos mediante la utilización frecuente de sinalefas, diéresis y sinéresis a lo largo del poema. El conjunto contiene una singular belleza, incrementada por el uso de diversidad de figuras retóricas. Las alteraciones de la estructura habitual de la frase en hipérbaton como, “de los soberbios grandes el estado” (v. 5), “No cura si la fama” (v. 11), “un no rompido sueño” (v. 26), las frecuentes aliteraciones en “s”, “de los soberbios grandes el estado”(v. 7), “si en busca de este viento”(v. 18),asi como el encuentro habitual de arcaísmos, (“ni cura”, “deste”, “aquesta”), otorgan un tono de singular belleza contenida a todo el poema. Pero es sin duda el contraste de concepto entre la vida recogida y la vida de la corte lo que mueve al lector a experimentar los sentimientos que quiere transmitir el poeta. En el poema trasluce la idea bíblica de que todo lo que poseemos en la vida terrenal es vanidad. El poeta critica la “lengua lisonjera”(v. 14)  y los “grandes del estado” (v. 7),  quienes “la sangre ensal[zan] o el dinero” (v. 30), que se consideran mejor porque tienen más ricos, tópico este conocido como Vanitas Vaniatum en la literatura medieval. Llegado a este punto, comparando su vida con un navío casi roto (v. 23), vuelve su atención en el reposo espiritual y comienza a describir un mundo bucólico de la naturaleza, donde le “[despierten el cantar de] las aves” (v. 31). La apelación al mundo idealizado de la naturaleza es clara inspiración del epodo II de Horacio, que comienza con las palabras ‘Beatus ille’, alabando la vida tranquila de quienes habitan en el campo, entregados al cuidado de sus cultivos y su ganado, ajenos a toda ansia de poder y riqueza.
+
+El poeta busca la virtud en la renuncia a la vida mundana. Frente a la arbitrariedad e inestabilidad de las leyes humanas, el mundo espiritual es la única realidad estable y placentera. Como literatura religiosa ascética, muestra el camino de aspiración humana hacia lo divino. El tono moralizante del poema, siguiendo las enseñanzas cristianas, consigue evitar El virtuosismo del ejercicio retórico queda al servicio del tono moralizante del poema, transmitiendo en un lenguaje elegante unos sentimientos sinceros de tristeza y frustración, superados mediante el ejercicio mental de contemplación idílica de la vida espiritual imperecedera.

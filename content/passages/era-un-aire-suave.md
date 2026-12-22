@@ -59,3 +59,10 @@ authorSlugs:
 bookSlug: prosas-profanas-1896
 ---
 
+### Análisis y estilo
+
+Es este un poema de versos dodecasílabos de origen francés impregnados de una gran musicalidad y efectos fonéticos que imprimen auténtica sonoridad a la escena. La escena se desarrolla en un marco voluntariamente intemporal, donde domina la sensualidad y la elegancia. La marquesa contempla a los rivales que compiten por su su atención, reducidos en el poema a “sedosos trajes” (v. 7), de nuevo la aliteración en “s”, que produce en el lector la autentica impresión de caricia sobre la lujosa tela.
+
+Nótese la exuberante belleza de las múltiples aliteraciones en “s”. El hada de la Harmonía vuela rítmicamente en un aire “suave, de pausados giros” (v. 1). El rumor de breve y superficial conversación es descrito como “frases vagas y tenues suspiros” (v. 3) y los elegantes trajes destacan sobre el trasfondo de “erguidas, […] blancas magnolias” (v. 8).  Incluso la alusión a la risa de la marquesa Eulalia contiene aliteración, “risas y desvíos” (v. 9), a imitación del auténtico sonido de la risa. Aliteraciones en “l” describen el rítmico movimiento de las ramas, que vibran al son de un viento “trémolo”. Dicho término, perteneciente al ritmo musical, acompaña las liras de aire en movimiento (v.6). El conjunto da lugar a un poema de vibrante y animada escena de lujo decadente, plagado de sonoridad, color y movimiento, donde la armonía, elegancia y sensualidad del verso se combinan para producir un conjunto de impecable belleza.
+
+El poema es un magistral ejemplo de poesía modernista, donde el poeta demuestra con temperamento vitalista y estética exquisita.

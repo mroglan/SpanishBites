@@ -14,7 +14,7 @@ export type AuthorDetail = Omit<AuthorCard, 'timePeriod'> & {timePeriod: Pick<Ti
 export type BookCard = Pick<Book, 'slug'|'title'|'image'|'detailedInfo'> & {desc: string; authors: string[]; genres: string[]; timePeriod: string}
 export type BookListItem = Omit<BookCard, 'authors'> & {authors: AuthorDetail[]}
 export type BookDetail = Omit<BookCard, 'authors'|'genres'|'timePeriod'> & {authors: AuthorDetail[]; genres: Genre[]; timePeriod: Pick<TimePeriod, 'slug'|'name'> | null}
-export type PassageCard = Pick<Passage, 'slug'|'name'|'desc'|'spanishText'|'englishText'|'vocab'> & {commentary: string; book: BookCard | null; authors?: AuthorDetail[]}
-export type PassageDetail = Omit<PassageCard, 'book'> & {book: BookDetail | null}
+export type PassageCard = Pick<Passage, 'slug'|'name'|'desc'|'spanishText'|'englishText'|'vocab'> & {book: BookCard | null; authors?: AuthorDetail[]}
+export type PassageDetail = Omit<PassageCard, 'book'> & {commentary: string; book: BookDetail | null}
 export type FeaturedBite = Omit<Bite, 'content'> & {text: string}
 export interface GeneralItem {type: string; id: string}

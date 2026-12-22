@@ -27,7 +27,7 @@ export function bookDetail(slug: string) {
 }
 export const bookList = bookCards.map(b => ({...b, authors: b.authorSlugs.map(authorDetail)}))
 const bookCardsBySlug = new Map(bookCards.map(book => [book.slug, book]))
-export const passageCards = allPassages.map(p => ({...withoutMeta(p), commentary: p.content,
+export const passageCards = allPassages.map(({content: _analysis, ...p}) => ({...withoutMeta(p),
     book: bookCardsBySlug.get(p.bookSlug) || null, authors: p.authorSlugs.map(authorDetail)}))
 export function passageDetail(slug: string) {
     const p = passagesBySlug.get(slug)

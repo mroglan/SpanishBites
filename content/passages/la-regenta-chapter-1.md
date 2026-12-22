@@ -104,3 +104,24 @@ authorSlugs:
 bookSlug: la-regenta-1884
 ---
 
+**Género:** prosa/novela costumbrista
+
+**Período:** Siglo XIX
+
+**Tema:** imposibilidad del desarrollo vital
+
+### Argumento
+
+El autor comienza la novela con una magistral descripción de la ciudad llamada Vetusta, donde vive Ana Ozores, la “regenta”, cuyo nombre deriva de ser la mujer de el Regente. Ella es una joven casada con un viejo, don Victor Quintanar, quien le muestra un amor paternal y delicado, pero que no la satisface vitalmente, por lo que ella se siente atrapada por la rutina y el aburrimiento de Vetusta.
+
+### Análisis y estilo
+
+El texto contiene una visión general de la cuidad de Vetusta, a la que describe como “heroica”, aunque dormida. El tema de la quietud se repite a lo largo del texto con la descripción del movimiento por el aire de los papeles y basura (líneas 5 y siguientes). Papeles, broza y arenilla es lo único que perturba la quietud de la ciudad, es decir, sólo el movimiento de la naturaleza, la leve brisa, interrumpe el silencio y la falta de actividad de la escena. Más adelante (l. 21) el autor añade los adjetivos “noble y leal”, en concordancia con el anterior calificativo de “heroica” para describir la ciudad. Es la impactante personificación con que inicia el segundo párrafo, “olla podrida” (ll. 22-23) donde el narrador confirma que todos esos calificativos con los que ha descrito a Vetusta son irónicos. Es esta tajante contradicción entre la presunta heroicidad y la realidad de la situación en que la cuidad se encuentra la que marcará el tono de toda la obra.
+
+En la detallada descripción de la escena elementos repetidos en grupos de dos y de tres, “se juntaban…parábanse… y brincaban” guían al lector en un ondulante movimiento que imita el del aire de la ciudad de Vetusta. El ambiente de pesimismo y vencimiento en que se desenvuelve la ciudad queda reflejado en objetos como las “migajas de basura” (ll.10-11) y los “carteles de papel mal pegado” (l. 16) que aparecen como repentinos destellos en la imaginación del lector, dando a la narración un marcado estilo impresionista. Se trata, en definitiva, de una cuidad aburrida de estilo provinciano, donde no pasa nada, donde sólo se escucha el “monótono y familiar zumbido de la campana”(l.25). La descripción del abandono de la cuidad se realiza a base de trazos sueltos, insistiendo una y otra vez sobre el mismo concepto. Ello se lleva a cabo mediante una sintaxis fluida, pero repetitiva, donde una oración principal da lugar a un gran número de subordinaciones y cada miembro admite gran cantidad de complementos.
+
+El sonido de “la campana del coro, que retumba” (ll.25-26) conduce al narrador a la descripción de la catedral. El autor utiliza esta ocasión para imprimir cierto carácter moral a la descripción de la catedral. La aguja del edificio, a diferencia de otras catedrales, no es “más flaca que esbelta, amanerada, como las señoritas cursis que aprietan demasiado el corsé”, sino “maciza pero sin perder nada de su espiritual grandeza”(ll. 38-39).  Admira en ello el narrador el estilo que, aunque gótico, es “moderado por un instinto de prudencia y armonía”(ll.30-31).
+
+### Conclusiones
+
+El texto en su conjunto es una sucesión de magistral puntillismo descriptivo, donde los sentimientos del narrador quedan ajustados en perfecta armonía con el ambiente descrito. La estampa de la ciudad se moldea instintivamente al son del sentir del ojo que la observa. Si bien el tono es irónico y pesimista, el narrador respeta la austeridad y serena belleza de la catedral, poniendo relieve el contraste con la realidad de la sociedad que vive en la ciudad.

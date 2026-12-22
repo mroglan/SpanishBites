@@ -33,7 +33,7 @@ export default function AnalysisDisplay({info}:Props) {
                                     ml: 2
                                 }}>
                                 <Typography variant="h4">
-                                    Commentary
+                                    Analysis
                                 </Typography>
                             </Box>
                             <Box

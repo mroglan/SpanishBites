@@ -124,3 +124,40 @@ authorSlugs: []
 bookSlug: ''
 ---
 
+**Género:** Poesía mística
+
+**Período:** Siglo XVI
+
+Argumento y contexto: Caminos que recorre el alma (la amada) hasta su unión con Dios (el Amado).
+
+**Tema:** la unión mística
+
+Métrica: Poema formado por ocho liras, estrofa que consta de endecasílabos (segundo y quinto verso) y tres heptasílabos. Rima consonante con el esquema: 7ª, 11B, 7ª, 7b, 11B
+
+### Análisis y estilo
+
+.
+
+Via purgativa (2 primeras estrofas): el Alma se libera poco a poco de sus pasiones y purifica sus pecados.
+
+Via iluminativa (estrofas 3 y 4): el Alma se ilumina con la luz de la fe y la consideración de los bienes eternos
+
+Via unitiva (estrofas 5 y 6): el Alma alcanza la unión con Dios, unión definida por el autor como “matrimonio espiritual”
+
+Éxtasis místico (dos últimas estrofas)
+
+Es esta una poesía mística que acompaña el espíritu de Contrarreforma en España. La noche simboliza las diversos sacrificios y purgaciones de la pasiones y pecados que el alma ha de lleva a cabo para alcanzar la perfección que le permite elevarse hacia Dios.  Sólo después de este paso puede el alma elevarse hacia Dios Con la aliteración de la “s” en “estando la “casa sosegada” marca el reposo que el alma necesita para iniciar la ascensión.  El epíteto “oscura”, que se repite en el texto con múltiples variantes (“a oscuras y segura”, “a oscuras y encelada”) acompaña otro adjetivo repetido, el “secreto” con que ha de llevarse a cabo el ascenso del Alma. Estos dos elementos, la oscuridad (la luz interior es la que guía al ama) y el secreto, son los que escoltan al alma en su ascenso. En la estrofa quinta, toda ella una pura exclamación afectiva, el paralelismo sintáctico, “¡oh, noche que guiaste / oh noche que juntaste...”, y la repetición anafórica de noche, el alma exalta los valores positivos de ésta, noche guiadora, noche amable, noche que junta a los amantes. A partir de la sexta estrofa ya comienza la vía unitiva. En ella, mediante el polisíndeton se agolpan las acciones agradables, tomadas del amor profano, “ y yo le regalaba / y el ventalle de cedros aire daba”. Mediante la metáfora, el poeta identifica el aire que mueve las hojas de los cedros con un abanico que refresca a los amantes. La estrofa séptima, en las almenas de un castillo, por donde también pasa el aire, es donde se produce el denominado éxtasis místico, “y todos mis sentidos suspendía”. En la última estrofa se alcanza el clímax del poema, el Alma se une definitivamente al Amado y descansa del largo camino que ha tenido que recorrer. Mediante la aliteración del sonido “m” se intenta cargar de afectividad y amor esta escena:
+
+Quedéme y olvidéme;
+
+el rostro recliné sobre el Amado
+
+cesó todo y dejéme,
+
+dejando mi cuidado
+
+entre las azucenas olvidado.
+
+### Conclusiones
+
+Todo el poema esta dirigido hacia un objetivo, la ascensión del alma hacia su unión con Dios. Como unión entre algo de este mundo y algo, de algún modo, afuera del mundo, este tipo de unión es secreta y mística. El autor combina un lenguaje simbólico, a la vez profundo y sencillo, para describir con palabras lo indescriptible de la dicha de la unión con Dios.

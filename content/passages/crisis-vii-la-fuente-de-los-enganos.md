@@ -238,3 +238,22 @@ authorSlugs:
 bookSlug: el-criticon-1651
 ---
 
+**Género:** Prosa didáctica
+
+**Período:** Siglo XVII
+
+**Tema:** La vida como teatro de apariencias
+
+### Análisis y estilo
+
+En el texto analizado Critilo se encuentra a su hijo Andrenio tras sobrevivir un naufragio. El padre lleva a su hijo a conocer el mundo. En el fragmento analizado ambos asisten a la representación de una farsa teatral, símbolo de la farsa que es la vida.
+
+El texto contiene elementos ficticios o novelescos y didácticos. Se desprende una lección o enseñanza moral, dada la intención del autor de enseñar algo. De modo simbólico, Andrenio simboliza el estado natural del hombre, mientras que su padre Critilo representa la experiencia de la vida. Típico del espíritu del Barroco, en la historia se produce un fuerte contraste entre apariencia y realidad o perspectivismo, donde se pueden percibir diferentes visiones de la realidad según el ángulod desde el que se mire, de modo que el narrador pronto advierte que “La fiesta era una farsa con muchas tramoyas y apariencia” (ll. 1-2). Si Andronio es optimista y se deja entretener con la farsa, su padre Critilo, reflejo del propio Gracián, es más pesimista, con una concepción más amarga de la vida. En general, la sintaxis es fluida, dados los términos y nexos que el autor utiliza. Abundan en el texto las descripciones con una marcada estructura paralelistica, donde el autor, pone de manifiesto el mundo de las apariencias y el real, “en vez de música[…] pucheros” (ll. 5-6), “en lugar de acordes de instrumentos […]lloros” (ll. 5-6). El uso de estructuras sintácticas simétricas y la contraposición de términos antitéticos, “lo que con una mano le daba con la otra se la quitaba” (ll. 20) son propias de la elegancia de estilo de Gracián.
+
+El personaje sobre el que recaen todas las burlas que se presentan a continuación es un “hombrecillo[…] que comenzaba a ser hombre”, con lo que el narrador advierte al espectador que va a ser testigo de un largo proceso de situaciones donde se pone a prueba la capacidad del ser humano de advertir los peligros que le ofrece la vida. Típico del gusto por el concepto en  Gracián, en el texto se  aparecen en muchas ocasiones juegos de palabras.  Cuando dice el narrador que “sacaron muchos platos, aunque los mas comen sin plato”(ll.41-42) quiere decir que en realidad la mayor parte de los asistentes no comieron. La empanada, al ser descoronada produce un eco, lo que quiere decir es que es sólo corona, es decir, está hueca por dentro (l,49). El pernil del pollo es “nihil”(l. 50), esto es, nada.  El breve diálogo entre el prudente Critillo y su inexperto hijo Andrenio (l. 78 y ss.) da pie al autor a exponer el doble sentido de la farsa y desarrollar la típica concepción barroca de la vida como teatro. Desde estos postulados, la concepción del ser humano adquiere una dimensión trágica desde su nacimiento, culminando con la pesimista afirmación de Critillo de que “el que ayer fue hombre, hoy es polvo, y mañana nada.”(ll.122-123)
+
+Se da también elipsis, generalmente zeugmas, por la elisión de términos que han aparecido con anterioridad, “que todos gustan de ver el engaño ajeno. Faltándoles el conocimiento para el propio (engaño)”.   Gracián reúne y lleva a un extremo exagerado los motivos y temas que definen el estilo barroco, expresando sentimientos, comportamientos y en general una actitud ante la vida propia de su época. En un doble plano de la realidad, el relato muestra apariencias y realidades mezcladas en un mundo lleno de miseria y confusión, quedando finalmente de manifiesto que no solamente unos engañan a otros, sino que los propios engañadores viven engañados de lo que es la vida, un teatro de apariencias
+
+### Conclusión
+
+La filosofía del texto y su alegoría de la vida como teatro ponen de manifiesto su carácter conceptista, poniendo en correspondencia el plano metafórico de la primera parte (la farsa) con el real de la segunda (la interpretación de la farsa que Critilo hace a Andrenio).  En un juego de antítesis y contrastes, si bien es cierto que se dan elementos de humor en la historia, dominan al final la sátira y crítica social sobre los defectos del ser humano. Gracián muestra con su obra una profundo conocimiento y conciencia de la naturaleza del ser humano.

@@ -84,3 +84,14 @@ authorSlugs:
 bookSlug: rimas-y-leyendas-1871
 ---
 
+**Género:** Poesía postromántica
+
+**Período:** Siglo XIX
+
+**Tema:** El destino incognoscible
+
+### Análisis y estilo
+
+Pertenece la poesía de Bécquer al estilo postromántico, que se caracteriza por el uso habitual de la rima en asonante, con metros cortos y gusto por la utilización de estrofas populares, mediante un lenguaje depurado y profundo que produce una poesía de gran intensidad lírica. Becquér está obsesionado con las limitaciones del lenguaje humano para poder expresar la grandeza de la poesía. El idioma del hombre es insuficiente para para reflejar el mensaje poético, por eso el poeta huye del lenguaje lógico y racional para dotarle de nuevas cualidades que expresen su emoción poética. Se da en él una identificación de la poesía con la pintura, adelantándose a la característica fundamental de la poesía que se desarrollará con posterioridad por autores como Salinas o Aleixandre. La solución del poeta para poder expresar sus valores poéticos es someter la lengua ordinaria a un proceso de elaboración superior para que transmita, al menos de modo aproximado, su mensaje poético. De ahí que en Bécquer las palabras no son simples palabras, sino realidades portadoras de vivencias, sentimientos y sugerencias. Su poesía es sugeridora, inefable, pura, poesía como medio de conocimiento de la realidad íntima del poeta y lo que le rodea.
+
+La Rima II se refiere al mismo poeta como fuente de la poesía. Está construido alegóricamente, es decir, cada uno de sus miembros en el plano real se corresponde, de modo ordenado y progresivo, con otro miembro en el plano evocado. Las primeras cuatro estrofas definen metafóricamente al poeta, que es como una “saeta”, una “hoja”, una “ola” y una “luz” respectivamente. Su acción es “cruz(ar)” en la saeta, volar arrebatada por “el vendaval” en la hoja, dejarse llevar por “el viento (que) riza y empuja” a la ola, y brillar “próxima a expirar” para la luz.  El azar en la vida lo expresa con expresiones como “no se sabe”, “sin que nadie acierte” y “se ignora”. Por último, la idea de destino, “a dónde mis pasos me llevarán”, equivale a la pregunta de “dónde temblando se clavará” la saeta, “dónde el polvo volverá” la hoja, “qué playa buscando va” la ola, y “cuál el último será” el destino del poeta. Bécquer, sin duda el máximo representante de la poesía española del siglo XIX, intuye el camino para una poesía pura, pero que no puede conseguir su realización plena, siendo sus inquietudes por la insuficiencia del lenguaje y su concepción pura de la poesía conceptos adelantados a su tiempo que serán desarrollados por poetas posteriores.

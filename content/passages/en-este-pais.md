@@ -102,3 +102,20 @@ authorSlugs:
 bookSlug: articulo-en-la-revista-espanola-1833
 ---
 
+**Género:** prosa/artículo periodístico
+
+**Período:** Siglo XIX
+
+**Tema:** critica social
+
+### Argumento
+
+Larra critica a don Periquito, símbolo del español que, con una postura cómoda y superficial, explican los males de España con la muletilla de “En este país”, zanjando de un plumazo la cuestión de la inferioridad de la situación del país respecto al extranjero.
+
+### Análisis y estilo
+
+Larra narra lo que ve en el estilo periodístico de la época. El lenguaje es directo e inciso, ameno y fluido, demostrando un gran dominio del lenguaje mediante la utilización de frases largas con abundancia de subordinadas e intercalando a menudo en el texto trozos cortos dialogados, aportando dinamismo a la narración. La parte puramente narrativa pasa a un plano secundario, subordinada a la crítica particular del autor, con lo que se consigue dar más profundidad al artículo. El diálogo es vivo y directo, usando la técnica del contrapunto. El artículo es una crítica a la excusa de uso común con que muchos españoles de su tiempo excusan su mediocridad, de la que sólo ellos son responsables, con la expresión: “En este país” (l. 6, l. 11)). El propio nombre de su amigo, Periquito, un pájaro pequeño que repite todo lo que oye, es posiblemente un mote apropiado a su personalidad. El párrafo inicial presenta de modo fiel el tipo de persona que es Periquito, cuando el autor describe el ambiente del cuarto en que vive, un desorden de ropa y muebles (ll. 1-4). Cómplice con el lector, en ocasiones el narrador participa en la conversación con Periquito, pero se guarda para si mismo su opinión, totalmente opuesta a la de su amigo, lo que viene indicado con expresiones como “dije yo para mí” (l. 11). Esta técnica provoca continuos contrastes que intensifican la fuerza de la crítica de Larra.
+
+La variedad de registros del lenguaje queda de manifieste en el frecuente uso irónico de expresiones que el español utiliza habitualmente, “¡Cosas de España!”(l. 28), los eficaces epítetos caracterizadores de su amigo, en el que observa “notoria inutilidad” y en la habilidad con que inserta expresiones o palabras coloquiales que todavía rigen en la actualidad, “este cuarto está hecho una leonera”(l. 5). Este estilo de crítica ágil, cortante tiene influencia de Quevedo, con un tratamiento casi caricaturesco y deformante del personaje de don Periquito, persona de hablar desmedido y sin sentido.
+
+Larra critica la ignorancia que subyace en la simplista explicación y petulancia con que algunos españoles simulan haber filosofado profundamente sobre la situación de España, sin tener un buen conocimiento profundo ni de la situación su propio país ni de la nación extranjera con la que lo comparan. A pesar del profundo pesimismo del autor, éste aborda las cuestiones con lucidez y conocimiento incisivo de la realidad española de su época. En su afán reformador y su amor al progreso, Larra concibe la literatura como instrumento de educación y mejora de la sociedad.

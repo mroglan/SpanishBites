@@ -130,3 +130,20 @@ authorSlugs:
 bookSlug: romancero-gitano-1928
 ---
 
+**Género:** Poesía
+
+**Período:** Generación del ’98 (Siglo XX)
+
+**Tema:** pena profunda de una gitana por la ausencia de su amado
+
+### Análisis y estilo
+
+El poema se desenvuelve en una desbordante acumulación de metáforas y personificaciones, en combinación con vocablos que otorgan un tono lúgubre y sombrío, en coordinación con la pena por el despecho amoroso que sufre la gitana Soledad.   La metáfora sinestésica con que arranca el poema, “las piquetas de los gallos” (v. 1), aúna el sentido auditivo y el táctil para expresar con singular belleza el momento en que está sucediendo la acción, es decir, el amanecer. Con la personificación del canto del gallo, cuyos picos “cavan buscando la aurora” (v. 2) el poeta despliega ante los ojos del lector una viva escena de gran belleza visual y auditiva. El mundo de los gitanos se relaciona con el del trabajo de fraguas y metales. De ahí que la gitana aparece en escena tras el ruido metafóricamente metálico del cantar del gallo. Metáforas apositivas que comparan la mujer con la fragua producen una poderosa impresión del físico de la mujer. Así, su tono de piel tiene colores propios del metal, “cobre amarillo” (v. 5), y cuyos pechos describe como “Yunques ahumados” (v. 7), que sonoramente personifica al afirmar que estos “gimen canciones redondas” (v. 8).
+
+El sufrimiento se simboliza en la multitud de vocablos que sugieren el tono de oscuridad que permea toda la escena, “monte oscuro” (v. 3), “sombra”(v. 6), “pena negra”(v. 20), “azabache” (v. 32).  El poeta se refiere de modo metafórico a un “caballo que se desboca” (v. 16) para expresar la pasión descontrolada y no correspondida que atormenta a la gitana, cuyo nombre y apellidos únicamente reiteran su estado de ánimo, soledad de nombre y Montoya de apellido, sugestivo de la acción de “montar” a caballo.
+
+El poeta dialoga con Soledad acerca de su dolor en términos que simbolizan la pasión amorosa, “muslos de amapola”(v. 34), al lado de metáforas que reinciden en la pena negra, “lloras zumo de limón” (v. 25), “me estoy poniendo/ de azabache carne y ropa” (vv. 31-32). Con la metonimia del rocío del amanecer, “agua de las alondras”(v. 36), aves madrugadoras que simbolizan la pureza y despreocupación, el poeta aconseja a la gitana el olvido del amado. El poeta finaliza el poema con la descripción de la naturaleza, donde el rio remata en un “volante de cielo y hojas”(v. 40) a la falda de la montaña, como el volante que remata la falda del típico vestido andaluz. Este rio, en que se reflejan el cielo y los árboles, permanece indiferente al padecimiento de Soledad, mientras la luz del amanecer conquista el paisaje que reitera los atributos de pena negra de los gitanos en una asombrosa síntesis de vida, pasión y dolor.
+
+### Conclusiones
+
+Lorca consideraba este poema eje central de su libro *Romancero gitano*. El poeta expresa su dolor de vivir a través del dolor de la gitana, mediante una identificación de lo popular mezclado con una estilización culta, proyectando el poeta sus propias obsesiones y su sentimiento trágico de la vida, sus ansias de vivir que se topan contra la imposibilidad de vivir. En Soledad Montoya traslada el autor su el ansia vehemente de realización personal, latiendo la tragedia de la pasión desbordada condenada a la insatisfacción. El resultado producie una asombrosa síntesis de pasión y pena, de riqueza expresiva y estética excepcional.

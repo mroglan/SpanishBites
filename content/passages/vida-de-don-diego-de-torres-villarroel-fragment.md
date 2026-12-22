@@ -82,3 +82,28 @@ bookSlug: >-
   vida-ascendencia-nacimiento-crianza-y-aventuras-del-doctor-don-diego-de-torres-villarroel-1743
 ---
 
+**Género:** Prosa/Autobiografía
+
+**Período:** Siglo XVIII
+
+### Análisis
+
+Diego de Torres es un autor de carácter difícil y conflictivo, rasgos estos que se dejan entrever en este relato de su vida. El autor despliega su arte en el manejo del lenguaje con estudiadas comparaciones, repeticiones estilísticas que hilan el discurso y la utilización de complicadas y largas frases subordinadas. De modo contundente expresa el autor su simple tesis: los hombres somos todos somos unos (l. 1), es decir, todos somos iguales. Desarrolla entonces el argumento de defensa estructurándolo en una larga frase que se desenvuelve en torno a las repeticiones, “la misma carne” (l. 1), “unos mismos elementos” (l. 2), “unas mismas enfermedades” (l. 3), “unos mismos apetitos” (l. 4). A continuación, defiende su tesis mediante la afirmación de que diferencias externas entre los hombres de distinta categoría social, como la que existe entre el fino y pulido paño que cubre al príncipe y el “gordo de hiladura” (l. 7) que le cubre a él, no hacen por eso a un individuo más racional que al otro. Cierra la argumentación de su tesis con la similar afirmación “nuestra raza no es más que una”, haciendo eco de la tesis original con que se abrió el discurso.
+
+El siguiente argumento contiene tintes irónicos y burlescos que le acercan el mejor estilo amargo de Quevedo, mediante la comparativa metáfora entre dos árboles, en clara referencia a los prestigiosos árboles genealógicos, “el ábol más copetudo”(l. 11) y el “el tronco más rudo” (ll. 13-14). El primero, que representa al individuo que procede de familia adinerada y de elevado estatus social, dice el autor que también contiene elementos menos nobles, como son zapateros, “zoquetes[…] y mendrugos”(ll.12-13). Por su parte, el tronco más humilde, del que él se considera parte, también contiene miembros de gran relevancia, individuos que han merecido “estatuas” (l. 14), expertos en derecho, a los que califica metafóricamente de “oráculos en los tribunales” (l. 14) e individuos de gran santidad que han merecido “imágenes en los templos” (l. 15).  Es decir, nobles e individuos comunes todos tienen mejores y peores ascendientes en su árbol genealógico. Se cierra la argumentación con otra larga frase subordinada, vertebrada en torno a la repetición de la estructura gramatical “ni me” (ll. 20-22), con la que el autor desciende pausadamente y refuerza su defensa de la igualdad de todos los individuos.
+
+**Tema:** Burla de la medicina y falta de confianza en los médicos
+
+### Argumento
+
+Relata los acontecimientos más importantes de su historia personal. El autor hace una defensa de sí mismo, para explicar a sus contemporáneos y a sus críticos las razones existenciales de su modo de vivir. En el texto se relata los sufrimientos a que fue sometido por un grupo de médicos inéptos.
+
+### Análisis y estilo
+
+El texto es un cuadro de costumbres, anécdotas y observaciones sobre la vida española de la primera mitad de siglo. El autor describe la ineficiencia en la prescripciones y curas de los médicos en tono de burla y crítica social. Su obra es en cierto modo continuación de la de Quevedo, tanto en su contenido como en su forma. Villarroel hace gala de mordacidad e ingenio mediante el uso de juegos de palabras, metáforas, “cristal tártaro”, hipérboles, “sólo me diferenciaba de los difuntos en que respiraba a empujones”, “ciento y una sangrías”, etc. jugando con la correspondencia de los sonidos y los contrastes visuales. El texto presenta moldes y giros lingüísticos heredados de la novela picaresca, ya que Torres narra su propia vida, igual que Lázaro de Tormes. La falta de confianza en los médicos queda ampliamente suplida por la seguridad con que admira su propia opinión, de la que hace gala repitiendo textualmente su conversación con los médicos, “concluí mi confesión, diciéndoles estas u otras parecidas palabras…”. Su amplio dominio del lenguaje queda de manifestó en la utilización de palabras cultas, “fibras estomacales”, “hipocóndrio”, “menesterio”, “per consensum”, “cantáridas”, junto con expresiones coloquiales, “píldora católica”, “agua angélica”, cuando no incluso burdas, “cagar y sudar”.
+
+El autor usa frecuentemente listas de tres sustantivos, “de prevención, de antojo, de credulidad”, “a los aforismos, a las golosinas, embustes”, “ignorancias, vanidades y astucias”, etc. Esta repetición en tres va marcando el ritmo de la narración.
+
+### Conclusiones
+
+De modo contradictorio y ambivalente,  el texto refleja las supersticiones que aquejaban al vulgo, (el oficio de los médicos “sólo se debe a Dios”, reza padresnuestros) imbuido por el incipiente espíritu de la Ilustración, que impulsa el uso de la razón para comprender el mundo. Su tono satírico y costumbrista, a menudo con toques de desaliento, presenta en definitiva un pesimismo  que es más literario que real.

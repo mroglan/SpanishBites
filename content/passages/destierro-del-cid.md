@@ -184,3 +184,24 @@ authorSlugs:
 bookSlug: ''
 ---
 
+**Género:** Poesía lírica.
+
+**Período:** Principios del siglo XIV es la fecha del primer manuscrito conservado. Su composición ha sido fechada en 1140.
+
+### Argumento
+
+El extracto aquí analizado pertenece al comienzo del poema, concretamente el momento del injusto destierro del Cid por parte del rey Aflonso VI. El héroe y sus hombres están cansados y hambrientos. Llegan a la ciudad de Burgos y llaman a las puertas de las posadas en busca de comida y alojamiento, pero nadie les puede ayudar porque el rey lo ha prohibido.
+
+**Tema:** La nobleza del guerrero injustamente castigado
+
+### Análisis y estilo
+
+El poema es refleja el espíritu democrático castellano de la época. El Cid ha sido desterrado de Castilla por el rey Alfonso VI, por culpa de unos cortesanos de León que, envidiosos de su creciente influencia y fama alcanzada en el campo de batalla, lo acusan injustamente de haberse quedado con gran parte de los tributos que recaudó de los moros de Andalucía.
+
+El poema fue compuesto para ser recitado o cantado por plazas y castillos (de ahí el nombre de Cantar de mio Cid con que también se conoce al poema). Su autor (posiblemente varios) utilizó el verso épico, monorrimo de 16 sílabas en la mayor parte de los versos y dividido en dos hemistiquios. En todo poema épico se suelen dar tres partes: exposición, nudo y desenlace. El texto que se analiza pertenece a la primera parte, la exposición de las circunstancias en que se encuentra el héroe tras perder su honra al caer en desgracia y ser desterrado por el rey. El nudo lo constituyen las consecuentes situaciones que se desarrollan en el poema y consecuentemente se llega al desenlace, en este caso, la recuperación del Cid de su honra.
+
+El poema tiene un marcado carácter realista, como queda de manifiesto en el tratamiento que se da a los hechos y situaciones. El autor se detiene en detallar los gestos del Cid (el llanto, volver la cabeza, etc). Se citan lugares concretos, como Burgos o Castilla. Los personajes que intervienen tienen carácter histórico: el rey Alfonso, Alvar Fáñez. En general, el autor cuenta los hechos con sencillez y atendiendo a la verosimilitud, sin incluir elementos de carácter maravilloso o sobrenatural. El diálogo contribuye al carácter dinámico de la escena. El poema contiene gran plasticidad. El autor nos cuenta los hechos de forma que parece que el lector los estuviera viendo. Con ello, el público oyente asiste a la recitación como si de una representación teatral se tratase. La escena está marcada por la desolación y la tragedia. En el centro de esta dura escena de guerreros hambrientos entrando en una población la intervención de la niña que por fin da una respuesta al Cid introduce la nota humana. Es esta la antítesis del tema más clara de todo el fragmento. En general, existe una acomodación estilística del ambiente con las personas. Tanto el Cid y sus caballeros como la gente de la ciudad están tristes. La nobleza del Cid queda de manifiesto en el hecho de que acata la orden de destierro impuesta por su rey, si bien manteniendo en todo momento el objetivo de la defensa de su honra.
+
+### Conclusiones
+
+El Cid fue un personaje histórico, idealizado por las leyendas y el recuerdo popular. Aunque como poema épico (frente al lírico) debería ser objetivo, informando de hechos que no atañen al poeta, el juglar del poema de Cid no es totalmente objetivo, sino que toma partido en lo que cuenta, idealizando en cierta medida al héroe.

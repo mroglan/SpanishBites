@@ -135,3 +135,24 @@ authorSlugs:
 bookSlug: el-arbol-de-la-ciencia-1911
 ---
 
+**Género:** novela autobiográfica
+
+**Período:** Siglo XX
+
+**Tema:** el pesimismo vital
+
+### Argumento
+
+Andrés Hurtado se acaba de licenciar y llega al pueblo de Alcolea del Campo para desempeñar su labor de médico. (Baroja refleja en esa experiencia la suya propia en Cestona, de donde salió profundamente insatisfecho)
+
+### Análisis y estilo
+
+El texto tiene dos partes claramente diferenciadas, la descripción del paisaje y la parte posterior dialogada. En la descripción del paisaje que rodea al pueblo Baroja adopta una actitud pesimista y amarga, utilizando adjetivos como, “horrible”, “calcinado”, “cielo plomizo”(l.1-2), “lomas grises” (l. 8). La naturaleza ausente, “ni un bosque, ni un árbol” (l. 11) es un indicativo de la falta de vitalidad del lugar. Estos adjetivos predicen y enmarcan la triste experiencia de Andres, el joven médico recién licenciado, en el pueblo de Alcolea. La aridez de la tierra se complementa con el pesimismo que el autor transmite mediante el personaje de Andrés.  El joven médico hace un severo diagnóstico del paisaje y subsiguiente análisis de las costumbres y habitantes del pueblo de Acolea, a las que califica de “españolas puras, es decir, de un absurdo completo”(l. 16-17), extendiendo por añadidura su visión pesimista al conjunto del país.
+
+Andrés pone de manifiesto una profunda desconfianza en el ser humano, al que considera radicalmente individualista y egoísta. Ello queda de manifiesto cuando afirma que “el pueblo no tenía el menor sentido social”(l. 18) y concluye que “por falta de instinto colectivo el pueblo se había arruinado”(l.24-25). Hay cierta connotación de las raíces de acción política radical anarquista con que comenzó la experiencia vital del escritor, aunque ya éstas están templadas por un pesimismo vital. De ahí que responda con desánimo y desesperanza a la sugerencia de hacer algo positivo por el pueblo, como “[dar] conferencias de la higiene” (l. 39).
+
+No solamente la falta de solidaridad y sentimiento colectivo impiden el progreso del pueblo. La segunda causa del retraso y pobreza es, según Andrés, la moral católica, que hace que muchos de los habitantes del pueblo vivan determinados por prejuicios de la educación religiosa de su infancia. Son estos dos factores, la falta de espíritu asociativo y la instrucción en los principios del catolicismo, los que juntos colaboran a que los ricos, a los que Andrés considera más ineptos, se hagan más ricos y tengan todo el poder en el pueblo. Según el joven, es el caciquismo entre dos partidos políticos que se turnan en el poder, Mochuelos y Ratones, el origen del problema de la situación política rural de España en general. El pesimismo que empaña todo el relato lleva a la consecuencia lógica de que, ante la imposibilidad de revolución, el consejo de Andrés a los jóvenes republicanos sea “lo único que pueden hacer ustedes es marcharse de aquí”(l. 52).
+
+### Conclusiones
+
+El pensamiento político de Baroja evolucionó desde los postulados anarquistas en su juventud hacia una postura escéptica y nihilista. El texto analizado refleja el antagonismo y conflicto que se produce en Andrés entre acción y pensamiento. La intensa necesidad de mejorar el estado de cosas vigente le lleva a optar por la contemplación pasiva de lo que le rodea, desembocando en un profundo pesimismo y dolor ante la imposibilidad de remediar los conflictos y crueldad del ser humano.

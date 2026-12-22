@@ -258,3 +258,20 @@ authorSlugs:
 bookSlug: el-burlador-de-sevilla-1616
 ---
 
+**Género:** Teatro
+
+**Período:** Siglo XVII
+
+**Tema:** Engaño y responsabilidad por el pecado.
+
+### Argumento
+
+El texto es un extracto de la segunda parte, al final de la obra. La estatua de piedra de Don Gonzalo Ulloa (padre de Doña Ana), a quien Don Juan mató la noche en que quiso burlar a su hija, ha cobrado vida e invita al burlador a cenar en la capilla donde está enterrado.
+
+### Análisis y estilo
+
+El fragmento pertenece al momento álgido de la obra, al final de la jornada III, cuando don Juan está a punto de ser consumado por las llamas de la justicia divina. Que la escena es terrorífica lo demuestra el contraste con que reacciona su lacayo, el gracioso Catalinón, que se siente muerto sólo ante la presencia de don Gonzalo. Sin embargo, los chistes constantes del gracioso lacayo suavizan en el trasfondo la tensión de la escena, como cuando éste se refiere a los difuntos que descansan en las tumbas con la metáfora de “fiambre”, o el juego linguistico muy del estilo cultista de Quevedo con que afirma el guisado es “de sastre”, es decir, un desastre. La insensata valentía que hace a don Juan ignorar por completo el peligro queda contrastada con el consciente terror con que Catalinón percibe la realidad, “!Malo es esto, vive Cristo!”. Por eso Catalinón dice atemorizado que “he entendido este romance” mientras don Juan permanece inmune al miedo debido a su irreverente bravura y seguridad en si mismo. La canción que es cantada durante la comida anuncia y advierte con tono tétrico del peligro la justicia divina que se avecina, “que no hay plazo que no llegue/ ni deuda que no se pague”. La referencia al plazo de cobro es congruente el leitmotiv “Que largo me lo fiais” con que en la de la obra don Juan responde con fastidio a lo largo de la obra a todo el que le reprocha su comportamiento. Esta expresión burlona viene a significar que a don Juan le aburre y cansa el enfado del prójimo, que éste debería pronto superar su agravio y seguir adelante con su vida. En respuesta a ello, la canción anuncia que no es justo hacer esta afirmación “siendo tan breve el cobrarse”, es decir, que no hay lugar para cansarse de esperar como repetía cínicamente don Juan, ya que la justicia divina puede ser muy breve.
+
+Don Juan es cínico y burlador, pero no cobarde, como pensaba don Gonzalo. A pesar de que todo en la escena recuerda putrefacción y muerte, el color negro, la tumba, los lutos, los áspides e infierno, don Juan es valiente y sin sentirse atemorizado en el cementerio ni tener miedo del espectro de don Gonzalo.  Le explica a don Gonzalo que el motivo porque salió corriendo tras matarle no fue por miedo, sino por no ser reconocido. Es decir, lo que le importaba era su honor, perder su honor al ser reconocido haciendo algo socialmente reprochable. La burla a la hija de don Gonzalo ni siquiera la considera tal puesto que ella “vió mis engaños antes”, ella sabía que las intenciones de don Juan eran frívolas.
+
+Una vez don Juan ve que no hay modo de detener la ira de don Gonzalo, pide un confesor que le “confiese y absuelva”. El sacerdote es teóricamente el representante de Dios en la tierra y mediador con el pecador en la confesión. Es decir, Dios es el único que puede perdonar y absolver, pero lo hace a través del sacerdote en el momento de la confesión. Por el modo en que don Juan hace la petición da la sensación de que él da por hecho que obtendrá absolución, como si de un mero trámite rutinario se tratara. No es así como sucede en la realidad, puesto que no el perdón ni la absolución, sino la justicia divina le llega administrada directamente en don Gonzalo, ya que Dios “quiere que tus culpas/ a manos de un muerto pagues”. No es hasta este instante de ‘memento mori’ cuando don Juan se da cuenta por fin de que va a morir, de que su valor no va a salvarle del castigo merecido, que no trata con don Gonzalo sino con el mismo Dios y que él no va a recibir la absolución que daba por hecha, sino el merecido castigo por su transgresión moral.

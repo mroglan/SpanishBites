@@ -198,3 +198,18 @@ authorSlugs:
 bookSlug: raquel-1772
 ---
 
+**Género:** Teatro
+
+**Período:** Siglo XVIII
+
+**Tema:** abuso de poder del rey por sentimientos amorosos
+
+**Argumento:** La vieja nobleza castellana se opone a las influencias de la amante del rey, Raquel, elevada por éste al gobierno del reino. La Jornada Segunda constituye uno de los momentos claves de la obra, donde los personajes son sometidos a gran tensión dramática, manifestando posturas antagónicas que causarán el resultado trágico. Raquel, aconsejada por su confidente, el también judío Rubén, utiliza hábilmente los sentimientos amorosos del monarca para conseguir que revoque la sentencia de destierro (que le fue impuesta en la jornada previa) y además que le entregue el gobierno como prueba de su amor y de su confianza en ella. Cuando los nobles se enteran deciden sublevarse contra el rey.
+
+### Estilo y análisis
+
+Formalmente la obra se ajusta a los moldes del neoclasicismo. La acción se desarrolla linealmente, sin acciones secundarias que interrumpan la principal. Todos los acontecimientos tienen lugar en un mismo escenario, la Audiencia del Alcázar de Toledo, y transcurren en un tiempo muy corto. Sin embargo, en conjunción con los elementos neoclásicos, la obra contiene muchas características del anterior teatro nacional del Siglo de Oro.
+
+El asunto, los amores entre Alfonso VIII y una judía de Toledo, está tomado de la tradición española. El tono heroico, los apasionados sentimientos, la ideología que subyace en el fondo de la obra y la sonoridad de los versos, hacen que la crítica reconozca esta obra como propia del siglo XVII salvo por su estructura formal neoclásica de tres unidades. Raquel representa la nueva nobleza elevada al poder por decisión personal del monarca, sin contar con la opinión de la nobleza de sangre, representada en la obra por los personajes de García y Alvar Fáñez, en la que tradicionalmente se había apoyado la realeza. El rey, que abusa de su poder al elevar a Raquel al trono sin el beneplácito de sus súbitos, es culpable y será castigado con la pérdida de la mujer que ama.
+
+García de la Huerta procedía de una familia hidalga y era de gustos e ideas aristocrática, conservador y amante de lo que consideraba tradiciones hispanas, manifestándose en contra del afrancesamiento cultural y del absolutismo de la recientemente impuesta monarquía borbónica. Utiliza un asunto nacional para debatir problemas políticos contemporáneos: el enfrentamiento de la vieja nobleza de costumbres feudales, a la que el autor pertenecía, contra el absolutismo borbónico. Quizás con espíritu revanchista, dada la imposición del molde del teatro de rasgos afrancesados neoclásico en el pueblo español, que seguía prefiriendo el teatro nacional, el autor utilizó para la composición de esta obra el molde neoclásico, pero construyó una tragedia de carácter nacional. El género dramático neoclásico no respondió nunca a la demanda de un público mayoritario, sino que fue también impuesto desde arriba por la voluntad de una serie de escritores ilustrados. La lucha de voluntades originó el drama *Raquel*, considerada desde entonces la mejor tragedia neoclásica española.

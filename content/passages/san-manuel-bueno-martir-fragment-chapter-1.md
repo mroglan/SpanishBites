@@ -82,3 +82,22 @@ authorSlugs:
 bookSlug: san-manuel-bueno-martir-1931
 ---
 
+**Género:** Prosa/novela
+
+**Período:** Siglo XX
+
+**Tema:** la religiosidad
+
+**Argumento:** La novel relata la vida y muerte del párroco de Valverde de Lucena, un pueblecito situado a orillas del lago de Sanabria.
+
+### Análisis y estilo
+
+Al igual que la mayor parte de las novelas de Unamuno, no es esta una novela de descripciones, de escenografía o datos circunstanciales de ningún tipo, sino una novela de profundidad psicología, donde lo importante por lo tanto es siempre el nudo, es decir, el conflicto interior del individuo.
+
+La parte narrativa en el texto actua como marco en que posteriormente se insertan los diálogos de don Manuel con otros caracteres, ni siquiera perfilados, como “una viuda”. Otras veces parece que el narrador ficticiamente conversara con don Manuel. Claramente el tema es entender la interioridad de don Manuel, su afán por estar siempre ocupado, bien “redactando cartas” de las madres a sus hijos ausentes, trabajando “también manualmente” ayudando a los campesinos en sus labores, llendo “a la escuela a ayudar al maestro, a enseñar con el, y no sólo el catecismo”(nos aclara el autor). Es decir, don Manuel no quiere estar ocioso, no sólo porque “la ociosidad es la madre de todos los vicios”, como se nos dice al comienzo del texto, sino porque en su más profundo sentido existencialista don Manuel no quiere estar sólo. Es como si huyera de sí mismo. Esto queda claro cuando ya al final de la narración se le pregunta porque no lleva una vida ermitaña, donde pueda concentrarse en su sentir religioso y afirma que no sólo se queda de párroco por la práctica razón de mantener a su hermana viuda y sus hijos (una vez más descartando el escritor la justificación mental en este hecho, queriendo hacer un argumento límpio de las interioridades del pensar de don Manuel), sino  porque “la soledad me mataría el alma”, dice don Manuel. Su fe y sus convicciones existenciales están sustentadas sobre una superficie muy frágil, como un lago de hielo a punto de romper. Por eso no quiere estar sólo, no quiere pensar. Como él dice, “no podría llevar solo la cruz del nacimiento”.
+
+A pensar de ser este su sentir, don Manuel constantemente atiende a las necesidades físicas y espirituales de su gente, los aldeanos de religiosidad sencilla que le hacen preguntas como la viuda que le dice que quiere morir y el le responde que debe “quedarse aquí para enmendar su alma a Dios”. Sabe que él mismo no está seguro de lo que dice, pero tiene que hablar de este modo a la gente sencilla de su parroquia, para mantenerla siempre contenta, aunque su doble vida sólo acreciente amargamente su soledad. El es consciente que ayuda a los demás con sus sencillos problemas y sabe que para él no hay consuelo. Por eso le gustaría transformar ese lago de agua en un vino que mantuviera a la gente siempre alegre. Es consciente de que no está llevando su sentir existencial hasta las últimas conclusiones, de que no está reflexionando valientemente sobre si mismo y el sentido de la vida, cuando dice “yo no puedo perder a mi pueblo para ganarme el alma” (es decir, no se ha ganado el alma, cualquier cosa que esto sea para don Manuel).
+
+### Conclusiones
+
+La vida de Manuel Bueno es que Unamuno utiliza para enfrentar al lector con la íntima realidad del ser humano, mostrándonos sus más íntimos pensamientos y preocupaciones existenciales. En la definición del personaje central de Manuel Bueno, con su constante propósito de penetrar en la realidad de la vida y la personalidad humana, el autor posiblemente alcanza la mejor definición de sí mismo. El sentimiento ultimo de la vida, la religiosidad individual, la justificación de la existencia humana y la consecuente soledad, son los temas que como espectros pululan a lo largo de esta novela. Unamuno reflexiona y al mismo tiempo teme el precipicio que cree vislumbrar, en un constante movimiento alternativo de profundidad y superficialidad.

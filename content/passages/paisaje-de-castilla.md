@@ -80,3 +80,16 @@ authorSlugs:
 bookSlug: el-paisaje-de-espana-visto-por-los-espanoles-1917
 ---
 
+**Género:** prosa
+
+**Período:** Siglo XX
+
+**Tema:** Trazos de Castilla
+
+### Análisis y estilo
+
+El escritor consigue en esta narración eliminar prácticamente todos los elementos propios de la forma narrativa. Apenas hay argumento, ni acción ni diálogo. Sólo la búsqueda del concepto de Castilla sustenta y da estructura al escrito. El abundante uso de sustantivos y la ausencia casi total de verbos supone una relevancia máxima a lo descriptivo, en detrimento de la acción. El elemento decisivo en la prosa de Azorín es el adjetivo, utilizado con una función puramente estética. Azorín, con una técnica que recuerda a los breves trazos de la pintura impresionista, configura sus personajes ayudándose de fragmentos descriptivos que detallan el lugar en que vive y los objetos que les rodean. De este modo, el autor imagina que va a ver a un “caballero amojamado, alto, con barba puntiaguda y ojos hundidos y ensoñadores” (ll. 13 y 14), en clara referencia al la mítica figura de don Quijote, inmediatamente después de mencionar “una casa blanca que en los aledaños del pueblo forma el corral de un viejo caserón”, donde hay “una puerta desmesurada”(ll. 10-12), típico retazo de cualquier pequeño pueblo de Castilla. La minuciosa descripción de objetos de la época, crean el ambiente en que se desenvuelven sus personajes, como la piedra donde imagina un hombre que suspira estará sentado “aspirando la paz y luminosidad de la mañana” (ll. 20-21). Es esta una escena habitual en los pueblos de España, donde ancianos jubilados pasan largos ratos simplemente sentados disfrutando en una esquina de los cálidos rayos del sol.  El escritor utiliza también todo tipo de sensaciones para evocar en el lector el ambiente descrito, “el tañer de una campanita argentina” (l,22) y el sutil “rumoreo [como] de abejas que zumban suavemente, a intervalos” (l,24) con que el autor describe ese ruido de fondo de la quietud, del lugar donde no hay sonido. El autor rehúye de complicaciones sintácticas y evita el uso de oraciones subordinadas para comunicar al lector su mensaje de la forma más directa, buscando el ideal de un lenguaje desnudo y depurado.
+
+### Conclusiones
+
+En el texto los pequeños detalles se suceden para componer un conjunto hondamente revelador de la intensa emoción que despierta en el autor la observación de lo que le rodea. El autor imprime una intensa emoción a todo lo que observa, con breves pero punzantes descripciones que se transmites como fogonazos fotográficos en la mente del lector. Con claridad y sencillez máximas, consigue que el texto sea eminentemente lírico, rozando lo poético.

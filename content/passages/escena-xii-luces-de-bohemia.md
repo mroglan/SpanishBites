@@ -268,3 +268,22 @@ authorSlugs:
 bookSlug: luces-de-bohemia-1924
 ---
 
+**Género:** teatro
+
+**Período:** Siglo XX
+
+**Tema:** crítica social
+
+### Argumento
+
+Max Estrella, poeta ciego, recorre las calles de Madrid acompañado de don Latino, su lazarillo. Max acaba de salir de la cárcel, donde le habían metido por borracho, después de que sus amigos logren su libertad. Al salir de la cárcel oye los gritos de una mujer cuyo hijo ha sido asesinado.  Cansado de injusticias y aterido de frio, ya de madruga, se encuentra con don Latino a los pies del portal donde vive. Max muere poco tiempo después, intentando inútilmente llamar a la puerta, no sin antes explicar a don Latino su visión trágica de la vida en el esperpento.
+
+Aunque se trata de una obra de teatro, ésta no está dividida ni en actos ni en jornadas, sino simplemente en escenas que representan un ambiente o aspecto de la sociedad. A Valle-Inclán no le interesa retratar la vida de un solo personaje, ni ahondar en su psicología, en este caso la de Max Estrella, sino que el autor pretende reflejar la historia de toda la sociedad en el ambiente en que se desarrolla la obra. La importancia de la escena que se analiza es que en ella el autor explica el estilo literario del esperpento, creado por su autor.
+
+### Análisis
+
+Con decidida intención burlesca y satírica, el autor utiliza magistralmente una gran variedad de registros de lenguaje, desde la utilización de expresiones cultas, “si muges vendrá el Buey Apis” (l. 16) y alusiones a conceptos literarios, “Los ultraístas son unos farsantes”, (l. 19) hasta el uso de giros idiomáticos de carácter popular, sobre todo en los diálogos. El autor aboga por boca de Max por una estética teatral que desborde las normas del teatro convencional y encorsetado de la época. Por eso Max se queja tristemente a don Latino cuando le dice que “la tragedia nuestra no es tragedia”. En efecto, Max no tiene las cualidades y virtudes del héroe, sino que es un bohemio, borracho y ciego.  Pero es que tampoco el mundo en que se mueve es noble, sino mísero y desgraciado. Lo único que aporta carácter trágico es el hecho de que los personajes, destruidos por la sociedad, están condenados a un final trágico y grotesco, por eso su amigo le roba la cartera cuando se convence de que Max va a morir, justificando que lo hace para que no se la robe otro.
+
+En la obra, el escritor plasma su visión estética personal del mundo, con mirada aguda y rápidos esbozos de caracteres, como la descripción de las mujeres que le encuentran muerto al final de la escena. La descripción se reduce a una breve mención desdeñosa de su físico “jamona” (coloquialmente gorda) “greñas”, “canosa”, acompañando esta de objetos que visualmente definen de modo rápido en movimiento hacia las labores propias de su humilde condición social de las lavanderas, “pañuelo pingón sobre los hombros”, “saco de ropa cargado sobre la cadera” (ll. 74-76). Mucho más impresionante en el lector es la descripción del carácter mediante su comportamiento, como la intermitente deformación en el gesto que hace Max y tanto molesta y asusta a don Latino (l. 7 y l. 47), describiendo con gran realismo el estado de tensión y destrucción psicológica del personaje. Mucho mas perturbadora y esperpéntica es la técnica descriptiva de animalización de los caracteres, mediante la atribución al personaje rasgos propios de animales. Por ejemplo, Max confunde a don Latino con un buey y le pide que le eche el aliento, para poder localizarle ya que es ciego y no puede verle. Desconcertante es también la acotación que parece comparar a Max y su situación vital con un “perro golfo que corre en zig-zag. El en centro, encoge la pata y se orina. El ojo legañoso, como un poeta, levantado al azul de la última estrella” (ll. 38-40)
+
+Valle-Inclán toma conciencia ante la realidad social de su época de un modo muy personal, mediante el uso del esperpento. El esperpento es una visión y una reflexión sobre la historia de toda una sociedad, mecanismo con el que el autor pretende poner de relieve lo grotesco y la inmoralidad de una sociedad cuyos móviles son la injusticia y la mentira. Los personajes deformados de forma grotesca ponen de relieve los defectos de la sociedad de la época. En una visión paradójicamente idealista, Max pretende con su particular estética “trasformar con matemática de espejo cóncavo las normas clásicas”, es decir, encontrar la fórmula con que invertir una realidad asquerosa y deprimente en otra hermosa y equilibrada.

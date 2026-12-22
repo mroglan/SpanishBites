@@ -51,3 +51,16 @@ authorSlugs:
 bookSlug: marinero-en-tierra-1924
 ---
 
+**Género:** Poesía
+
+**Período:** Generación del ’27 (Siglo XX)
+
+**Tema:** añoranza del mar
+
+### Análisis y estilo
+
+Es este un poema de metro corto, con versos llenos de luz y color, donde el poeta hace gala de un gran virtuosismo formal. En clara aproximación a las estructuras métricas de la lírica popular, contiene en los tres primeros versos octosilábicos un estribillo en *soleá*, con rima en asonante en el primero y el tercero. El resto del poema, tras un verso de enlace, es el desarrollo de una glosa en romance, compuesto de una serie de octosílabos con asonancia en los pares. Destaca en los últimos versos el magistral uso del recurso literario llamado concatenación o encadenamiento de frases mediante la repetición al principio de cada una de ellas de la última palabra de la frase anterior. Este procedimiento fue de uso habitual en la lírica popular. Las palabras encadenadas, “ancla”, “estrella”, “viento” y “vela” evocan fuertemente imágenes marineras, en las que se condensa la añoranza del autor por el mar de su infancia. Es el poema una cancioncilla donde la ligereza del ritmo y la gracia expresan con suma belleza la intensidad poética de Alberti.
+
+### Conclusiones
+
+Alberti, condensando en su voz su existencia de modo minimalista, manifiesta la añoranza del mar y su deseo de no morir lejos de él, haciendo que su voz poética no desparezca con la muerte y sus sentimientos le mantengan para siempre junto al mar.
