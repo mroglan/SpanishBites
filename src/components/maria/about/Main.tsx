@@ -21,7 +21,7 @@ export default function Main() {
                         mx: "auto"
                     }}>
                     <Grid container spacing={5} wrap="nowrap" className={styles['maria-content-grid']}>
-                        <Grid className={styles['maria-sidebar']}>
+                        <Grid className={styles['maria-sidebar']} sx={{flexShrink: 0}}>
                             <Box
                                 sx={{
                                     mb: 2,
