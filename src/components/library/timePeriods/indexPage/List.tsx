@@ -1,11 +1,10 @@
-import React, {useState, useMemo} from 'react'
-import {TimePeriod, AuthorCard, BookCard, BookDetail} from '../../../../content/types'
+import {useState, useMemo} from 'react'
+import {TimePeriod, AuthorCard, BookDetail} from '../../../../content/types'
 import styles from '../../../../styles/ResourceList.module.css'
 import {Box, Typography, Divider, Grid, Collapse} from '@mui/material'
 import Link from 'next/link'
 import {PrimaryLink, SecondaryLink} from '../../../items/links'
 import TextDisplay from '../../../markdown/TextDisplay'
-import {SmallCollage} from '../../../items/collage'
 import Accordion from '@mui/material/Accordion';
 import AccordionSummary from '@mui/material/AccordionSummary';
 import AccordionDetails from '@mui/material/AccordionDetails';

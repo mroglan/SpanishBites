@@ -1,4 +1,4 @@
-import React, {useState, useReducer, useContext, useMemo} from 'react'
+import {useState, useReducer, useContext} from 'react'
 import styles from '../../../styles/Library.module.css'
 import {Grid, Typography, Box, FormControl, Select, MenuItem, InputLabel, TextField} from '@mui/material'
 import Autocomplete from '@mui/material/Autocomplete'
@@ -16,7 +16,6 @@ export interface Filters {
     genres: string[];
     books: string[];
     bite: boolean;
-    favorites: boolean;
 }
 
 export const initialFilters = {
@@ -27,14 +26,13 @@ export const initialFilters = {
     authors: [],
     genres: [],
     books: [],
-    bite: false,
-    favorites: false
+    bite: false
 }
 
 function filtersReducer(state, {type, payload}:{type:string;payload:string|string[];}) {
     switch(type) {
         case 'CHANGE_LIBRARY_ITEM':
-            return {...initialFilters, libraryItem: payload, favorites: state.favorites}
+            return {...initialFilters, libraryItem: payload}
         case 'CHANGE_TIME_PERIODS':
             return {...state, timePeriods: payload}
         case 'CHANGE_BIRTHDATE':

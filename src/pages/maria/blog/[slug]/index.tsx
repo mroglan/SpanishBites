@@ -1,7 +1,5 @@
 import {blogPosts, postsBySlug} from '../../../../content/catalog'
-import { GetStaticPaths, GetStaticPathsContext, GetStaticProps, GetStaticPropsContext } from 'next'
-import React, {useEffect} from 'react'
-import {useRouter} from 'next/router'
+import { GetStaticPaths, GetStaticProps, GetStaticPropsContext } from 'next'
 import BlogPostNotFound from '../../../../components/error/BlogPostNotFound'
 import Head from 'next/head'
 import styles from '../../../../styles/Basic.module.css'
@@ -9,7 +7,6 @@ import type { BlogPost } from '../../../../content/types'
 import MainHeader from '../../../../components/nav/MainHeader'
 import MainFooter from '../../../../components/nav/MainFooter'
 import Main from '../../../../components/maria/blog/indiv/Main'
-import dayjs from 'dayjs'
 
 interface Props {
     post: BlogPost;

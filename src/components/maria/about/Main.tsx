@@ -1,10 +1,9 @@
-import React from 'react'
 import {Box, Typography, Grid, Avatar} from '@mui/material'
 import InstagramIcon from '@mui/icons-material/Instagram';
 import FacebookIcon from '@mui/icons-material/Facebook';
 import TwitterIcon from '@mui/icons-material/Twitter';
 import styles from '../../../styles/About.module.css'
-import {BluePrimaryIconButton, RedPrimaryIconButton} from '../../items/buttons'
+import {BluePrimaryIconButton} from '../../items/buttons'
 import Link from 'next/link'
 
 export default function Main() {

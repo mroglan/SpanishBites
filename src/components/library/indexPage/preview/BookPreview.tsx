@@ -1,4 +1,4 @@
-import React, {useMemo, useContext} from 'react'
+import {useMemo} from 'react'
 import {BookCard, AuthorCard} from '../../../../content/types'
 import {Box, Typography} from '@mui/material'
 import styles from '../../../../styles/Library.module.css'

@@ -1,20 +1,11 @@
 import {Filters, initialFilters} from '../components/library/indexPage/FiltersPanel'
 import {ignoreCapsAndAccentsRegex} from './regex'
-import {BookListItem, PassageCard, AuthorCard, BookCard, GeneralItem} from '../content/types'
+import {PassageCard, AuthorCard, BookCard} from '../content/types'
 import {LibraryItems} from '../pages/library/index'
-import {GetServerSidePropsContext} from 'next'
-import {parseCookies} from 'nookies'
-import axios from 'axios'
-
-export const getInitialSettings = async (ctx) => {
-    const {librarySettings} = await parseCookies(ctx)
-    return JSON.parse(librarySettings)
-}
 
 export const getQueryParams = (search:string, filters:Filters) => {
     let queryParams:any = {}
 
-    if(filters.favorites) queryParams.favorites = filters.favorites
     if(filters.libraryItem !== 'none') queryParams.libraryItem = filters.libraryItem
     if(filters.authors.length > 0) queryParams.authors = filters.authors
     if(filters.birthDate) queryParams.birthDate = filters.birthDate
@@ -33,7 +24,6 @@ export const getInfoFromQuery = (params) => {
     return {filters: {
         ...initialFilters,
         ...params,
-        favorites: false,
         books: params.books ? Array(params.books) : [],
         authors: params.authors ? Array(params.authors) : [],
         genres: params.genres ? Array(params.genres) : [],
@@ -42,10 +32,9 @@ export const getInfoFromQuery = (params) => {
 }
 
 
-function searchThruAuthors(authors:AuthorCard[], search:string, filters:Filters, favorites:GeneralItem[]) {
-    return authors.filter(({firstName, lastName, timePeriod, birthDate, deathDate, slug}) => {
+function searchThruAuthors(authors:AuthorCard[], search:string, filters:Filters) {
+    return authors.filter(({firstName, lastName, timePeriod, birthDate, deathDate}) => {
         if(!`${firstName} ${lastName}`.match(ignoreCapsAndAccentsRegex(search))) return false
-        if(filters.favorites && !favorites.find(fav => fav.id === slug)) return false
         if(filters.timePeriods.length > 0 && !filters.timePeriods.includes(timePeriod)) return false
         if(filters.birthDate && filters.birthDate !== birthDate) return false
         if(filters.deathDate && filters.deathDate !== deathDate) return false
@@ -53,10 +42,9 @@ function searchThruAuthors(authors:AuthorCard[], search:string, filters:Filters,
     }).map(author => ({...author, type: 'author'}))
 }
 
-function searchThruBooks(books:BookCard[], search:string, filters:Filters, favorites:GeneralItem[]) {
-    return books.filter(({title, timePeriod, authors, genres, slug}) => {
+function searchThruBooks(books:BookCard[], search:string, filters:Filters) {
+    return books.filter(({title, timePeriod, authors, genres}) => {
         if(!title.match(ignoreCapsAndAccentsRegex(search))) return false
-        if(filters.favorites && !favorites.find(fav => fav.id === slug)) return false
         if(filters.timePeriods.length > 0 && !filters.timePeriods.includes(timePeriod)) return false
         if(filters.authors.length > 0 && !filters.authors.find(author => authors.includes(author))) return false
         if(filters.genres.length > 0 && !filters.genres.find(genre => genres.includes(genre))) return false
@@ -64,10 +52,9 @@ function searchThruBooks(books:BookCard[], search:string, filters:Filters, favor
     }).map(book => ({...book, type: 'book'}))
 }
 
-function searchThruPassages(passages:PassageCard[], search:string, filters:Filters, favorites:GeneralItem[]) {
-    return passages.filter(({name, book, slug}) => {
+function searchThruPassages(passages:PassageCard[], search:string, filters:Filters) {
+    return passages.filter(({name, book}) => {
         if(!name.match(ignoreCapsAndAccentsRegex(search))) return false
-        if(filters.favorites && !favorites.find(fav => fav.id === slug)) return false
         if(filters.books.length > 0 && !filters.books.includes(book ? book.slug : '')) return false
         if(filters.timePeriods.length > 0 && !filters.timePeriods.includes(book?.timePeriod)) return false
         if(filters.authors.length > 0 && !filters.authors.find(author => book.authors.includes(author))) return false
@@ -76,21 +63,21 @@ function searchThruPassages(passages:PassageCard[], search:string, filters:Filte
     }).map(passage => ({...passage, type: 'passage'}))
 }
 
-function searchThruAllItems(libraryItems:LibraryItems, search:string, filters:Filters, favorites:GeneralItem[]) {
+function searchThruAllItems(libraryItems:LibraryItems, search:string, filters:Filters) {
     const items = [];
-    items.push(...searchThruAuthors(libraryItems.authors, search, filters, favorites))
-    items.push(...searchThruBooks(libraryItems.books, search, filters, favorites))
-    items.push(...searchThruPassages(libraryItems.passages, search, filters, favorites))
+    items.push(...searchThruAuthors(libraryItems.authors, search, filters))
+    items.push(...searchThruBooks(libraryItems.books, search, filters))
+    items.push(...searchThruPassages(libraryItems.passages, search, filters))
     return items
 }
 
-export function findDisplayItems(libraryItems:LibraryItems, search:string, filters:Filters, favorites:GeneralItem[]) {
+export function findDisplayItems(libraryItems:LibraryItems, search:string, filters:Filters) {
     const {libraryItem:searchItem} = filters
     const lcSearch = search.toLowerCase()
-    if(searchItem === 'none') return searchThruAllItems(libraryItems, lcSearch, filters, favorites)
-    if(searchItem === 'authors') return searchThruAuthors(libraryItems.authors, lcSearch, filters, favorites)
-    if(searchItem === 'books') return searchThruBooks(libraryItems.books, lcSearch, filters, favorites)
-    return searchThruPassages(libraryItems.passages, lcSearch, filters, favorites)
+    if(searchItem === 'none') return searchThruAllItems(libraryItems, lcSearch, filters)
+    if(searchItem === 'authors') return searchThruAuthors(libraryItems.authors, lcSearch, filters)
+    if(searchItem === 'books') return searchThruBooks(libraryItems.books, lcSearch, filters)
+    return searchThruPassages(libraryItems.passages, lcSearch, filters)
 }
 
 

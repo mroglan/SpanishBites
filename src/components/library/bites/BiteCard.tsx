@@ -1,7 +1,6 @@
-import React from 'react'
 import {FeaturedBite} from '../../../content/types'
 import styles from '../../../styles/Library.module.css'
-import {Box, Paper, Typography, Grid, Divider} from '@mui/material'
+import {Box, Paper, Typography, Divider} from '@mui/material'
 import TextDisplay from '../../markdown/TextDisplay'
 
 interface Props {

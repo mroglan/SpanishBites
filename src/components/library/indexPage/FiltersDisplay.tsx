@@ -1,11 +1,9 @@
-import React, {useContext, useMemo, useRef, useEffect, useState} from 'react'
+import {useContext, useMemo} from 'react'
 import styles from '../../../styles/Library.module.css'
-import {Chip, Grid, emphasize, alpha} from '@mui/material'
-import {styled} from '@mui/material/styles'
+import {Chip, Grid} from '@mui/material'
 
 import {Filters} from './FiltersPanel'
 import {LibraryItemsContext} from './Main'
-import {LibraryItems} from '../../../pages/library/index'
 
 interface Props {
     filters: Filters;
@@ -17,28 +15,11 @@ interface FilterChipProps {
     onDelete: () => void;
 }
 
-export const GoldChip = styled(Chip)(({theme}) => ({
-    backgroundColor: theme.palette.gold.main,
-    color: theme.palette.primary.contrastText,
-    '&:hover, &:focus': {backgroundColor: emphasize(theme.palette.gold.main, 0.04)},
-    '& .MuiChip-deleteIcon': {color: alpha(theme.palette.primary.contrastText, 0.7)},
-}))
-
 export function FilterChip({title, onDelete}:FilterChipProps) {
     return (
         <Grid style={{display: 'inline-block'}}>
             <div data-testid="filter-chip">
                 <Chip label={title} onDelete={onDelete} color="primary" />
-            </div>
-        </Grid>
-    )
-}
-
-export function GoldFilterChip({title, onDelete}:FilterChipProps) {
-    return (
-        <Grid style={{display: 'inline-block'}}>
-            <div data-testid="filter-chip">
-                <GoldChip label={title} onDelete={onDelete} />
             </div>
         </Grid>
     )
@@ -81,14 +62,9 @@ export default function FiltersDisplay({filters, setFilters}:Props) {
         setFilters({...filters, books: filters.books.filter(book => book !== bookId)})
     }
 
-    const deleteFavorites = () => {
-        setFilters({...filters, favorites: false})
-    }
-
     return (
         <div className={styles['filters-display-root']}>
             <Grid container spacing={1} wrap="nowrap">
-                {filters.favorites && <GoldFilterChip title="Favorites" onDelete={() => deleteFavorites()} />}
                 {filters.libraryItem !== 'none' && <FilterChip title={filters.libraryItem} 
                 onDelete={() => setFilters({...filters, libraryItem: 'none'})} />}
                 {filters.birthDate && <FilterChip title={'Born ' + filters.birthDate}

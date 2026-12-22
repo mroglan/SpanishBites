@@ -1,5 +1,4 @@
 import {blogPosts} from '../../../content/catalog'
-import React from 'react'
 import Head from 'next/head'
 import {GetStaticProps} from 'next'
 import styles from '../../../styles/Basic.module.css'

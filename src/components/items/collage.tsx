@@ -1,4 +1,3 @@
-import React from 'react'
 import styles from '../../styles/Collage.module.css'
 import {Tooltip} from '@mui/material'
 import Link from 'next/link'

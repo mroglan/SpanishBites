@@ -1,7 +1,6 @@
-import React, {useMemo} from 'react'
+import {useMemo} from 'react'
 import {PassageCard, AuthorCard} from '../../../../content/types'
 import {Box, Typography} from '@mui/material'
-import styles from '../../../../styles/Library.module.css'
 import TextDisplay from '../../../markdown/TextDisplay'
 
 interface PreviewPassage extends Omit<PassageCard, 'book'> {

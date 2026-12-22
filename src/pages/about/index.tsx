@@ -1,4 +1,3 @@
-import React from 'react'
 import MainHeader from '../../components/nav/MainHeader'
 import MainFooter from '../../components/nav/MainFooter'
 import Main from '../../components/about/Main'

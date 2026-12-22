@@ -1,8 +1,6 @@
 import {passageCards, passageDetail} from '../../../content/catalog'
-import React from 'react'
 import {GetStaticPaths, GetStaticProps, GetStaticPropsContext} from 'next'
 import {PassageDetail} from '../../../content/types'
-import axios from 'axios'
 import Head from 'next/head'
 import styles from '../../../styles/Resource.module.css'
 import MainHeader from '../../../components/nav/MainHeader'

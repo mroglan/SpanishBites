@@ -1,4 +1,3 @@
-import React from 'react'
 import {Box, Grid, Typography} from '@mui/material'
 import {PrimaryLink} from '../../items/links'
 import Link from 'next/link'

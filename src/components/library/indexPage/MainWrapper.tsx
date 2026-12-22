@@ -1,7 +1,6 @@
-import React, {ReactNode, MutableRefObject, useRef, useState, useEffect} from 'react'
+import {MutableRefObject, useRef, useState, useEffect} from 'react'
 import {useRouter} from 'next/router'
 import { initialSettings, LibraryItems } from '../../../pages/library'
-import { Settings } from './Settings'
 import Main from './Main'
 import {parseCookies} from 'nookies'
 

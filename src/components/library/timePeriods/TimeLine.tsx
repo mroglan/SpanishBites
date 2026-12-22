@@ -1,4 +1,3 @@
-import React from 'react'
 import {TimelineEvent as dbEvent} from '../../../content/types'
 import styles from '../../../styles/Timeline.module.css'
 import {Box, Grid, Typography} from '@mui/material'

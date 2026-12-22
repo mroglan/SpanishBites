@@ -1,9 +1,8 @@
-import React, {useState} from 'react'
-import {} from '../../content/types'
+import {useState} from 'react'
 import {Box, Typography, Grid, Divider, Paper, Drawer, List, ListItemButton} from '@mui/material'
 import Link from 'next/link'
 import styles from '../../styles/Header.module.css'
-import {BlueDenseButton, BluePrimaryIconButton} from '../items/buttons'
+import {BluePrimaryIconButton} from '../items/buttons'
 import MenuIcon from '@mui/icons-material/Menu';
 import Router from 'next/router'
 

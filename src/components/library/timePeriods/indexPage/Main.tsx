@@ -1,5 +1,4 @@
-import React from 'react'
-import {TimePeriod, AuthorDetail, AuthorCard, BookCard} from '../../../../content/types'
+import {TimePeriod, AuthorCard, BookCard} from '../../../../content/types'
 import {Box, Typography} from '@mui/material'
 import List from './List'
 import TabNav from './TabNav'

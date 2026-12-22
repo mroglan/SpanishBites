@@ -1,9 +1,8 @@
 import {authorList} from '../../../content/catalog'
-import { GetStaticPaths, GetStaticProps } from "next";
+import { GetStaticProps } from "next";
 import {AuthorDetail} from '../../../content/types'
 import styles from '../../../styles/ResourceList.module.css'
 import Head from 'next/head'
-import Link from 'next/link'
 import MainHeader from '../../../components/nav/MainHeader'
 import MainFooter from '../../../components/nav/MainFooter'
 import Main from '../../../components/library/authors/indexPage/Main'

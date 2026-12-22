@@ -1,7 +1,5 @@
-import React from 'react'
 import styles from '../../styles/About.module.css'
 import {Box, Typography} from '@mui/material'
-import Image from 'next/image'
 import Link from 'next/link'
 import {SecondaryLink} from '../items/links'
 

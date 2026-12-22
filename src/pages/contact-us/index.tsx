@@ -1,4 +1,3 @@
-import React from 'react'
 import styles from '../../styles/Basic.module.css'
 import SimpleHeader from '../../components/nav/SimpleHeader'
 import MainFooter from '../../components/nav/MainFooter'

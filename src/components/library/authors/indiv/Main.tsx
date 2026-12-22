@@ -1,13 +1,9 @@
-import React, {useMemo, useState} from 'react'
 import styles from '../../../../styles/Resource.module.css'
 import {Paper, Box, Typography, Divider} from '@mui/material'
 import Link from 'next/link'
 import {SecondaryLink} from '../../../items/links'
 import {BulletList} from '../../../items/lists'
-import { AuthorDetail, GeneralItem, } from '../../../../content/types'
-import { GoldPrimaryButton, GoldSecondaryButton } from '../../../items/buttons'
-import StarIcon from '@mui/icons-material/Star';
-import axios from 'axios'
+import { AuthorDetail } from '../../../../content/types'
 import TextDisplay from '../../../markdown/TextDisplay'
 
 interface Props {

@@ -2,15 +2,10 @@ import {authorCards, authorDetail} from '../../../content/catalog'
 import { GetStaticPaths, GetStaticProps } from "next";
 import {AuthorDetail} from '../../../content/types'
 import Head from 'next/head'
-import Link from 'next/link'
 import styles from '../../../styles/Resource.module.css'
-import {Paper, Box, Typography, Divider} from '@mui/material'
-import {SecondaryLink} from '../../../components/items/links'
-import {BulletList} from '../../../components/items/lists'
 import MainHeader from '../../../components/nav/MainHeader'
 import MainFooter from '../../../components/nav/MainFooter'
 import ResourceNotFound from '../../../components/error/ResourceNotFound'
-import axios from 'axios'
 import Main from '../../../components/library/authors/indiv/Main'
 
 interface Props {

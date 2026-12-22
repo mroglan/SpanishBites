@@ -1,5 +1,4 @@
-import React from 'react'
-import {Dispatch, useState, useMemo, useEffect} from 'react'
+import {Dispatch, useState, useEffect} from 'react'
 import {Box, Grid, FormControl, InputLabel, Select, MenuItem} from '@mui/material'
 import {PrimarySearchBar} from '../../../items/searchBars'
 

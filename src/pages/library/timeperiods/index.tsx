@@ -1,6 +1,6 @@
 import {authorCards, bookCards, timePeriods} from '../../../content/catalog'
 import {GetStaticProps} from 'next'
-import {TimePeriod, AuthorDetail, AuthorCard, BookCard} from '../../../content/types'
+import {TimePeriod, AuthorCard, BookCard} from '../../../content/types'
 import Head from 'next/head'
 import styles from '../../../styles/ResourceList.module.css'
 import MainHeader from '../../../components/nav/MainHeader'

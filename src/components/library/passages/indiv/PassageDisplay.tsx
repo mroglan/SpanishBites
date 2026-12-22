@@ -1,7 +1,7 @@
-import React, {useState, ReactNode} from 'react'
+import {useState, ReactNode} from 'react'
 import TextDisplay from '../../../markdown/TextDisplay'
 import styles from '../../../../styles/Resource.module.css'
-import {Typography, Box, Paper, Tabs, Tab, Table, TableBody, TableContainer, TableHead, TableRow, TableCell} from '@mui/material'
+import {Box, Paper, Tabs, Tab, Table, TableBody, TableContainer, TableRow, TableCell} from '@mui/material'
 
 interface Props {
     englishText: string;

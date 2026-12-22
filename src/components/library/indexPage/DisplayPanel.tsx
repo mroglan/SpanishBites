@@ -1,7 +1,7 @@
-import React, {useEffect, useRef, useState, useMemo, useContext, useCallback, memo} from 'react'
+import {useEffect, useRef, useState, useMemo, useContext, useCallback, memo} from 'react'
 import styles from '../../../styles/Library.module.css'
 import {TimePeriod, PassageCard, AuthorCard, BookCard} from '../../../content/types'
-import {Divider, Grid, Typography} from '@mui/material'
+import {Grid, Typography} from '@mui/material'
 import {useSprings, animated} from '@react-spring/web'
 import ArrowBackIosIcon from '@mui/icons-material/ArrowBackIos';
 import ArrowForwardIosIcon from '@mui/icons-material/ArrowForwardIos';

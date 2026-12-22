@@ -68,11 +68,11 @@ it('submits search using Enter and clears it', async () => {
 })
 
 it.each(['authors','books','passages'])('sidebar selects %s and closes the mobile popup', async category => {
-    const update=vi.fn(),close=vi.fn();renderUI(<SideBar filters={initialFilters} setFilters={update} closePopup={close} signedIn={false} />)
+    const update=vi.fn(),close=vi.fn();renderUI(<SideBar filters={initialFilters} setFilters={update} closePopup={close} />)
     await userEvent.click(screen.getByTestId(`sidebar-${category}`));expect(update).toHaveBeenCalledWith({...initialFilters,libraryItem:category});expect(close).toHaveBeenCalled()
 })
 it('sidebar selects the daily bite',async()=>{
-    const update=vi.fn();renderUI(<SideBar filters={initialFilters} setFilters={update} signedIn={false} />)
+    const update=vi.fn();renderUI(<SideBar filters={initialFilters} setFilters={update} />)
     await userEvent.click(screen.getByText("Today's Bite"));expect(update).toHaveBeenCalledWith({...initialFilters,bite:true})
 })
 it('deletes a filter chip', async()=>{

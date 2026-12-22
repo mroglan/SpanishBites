@@ -1,4 +1,3 @@
-import React from 'react'
 import {TimelineEvent} from '../../../content/types'
 import {useState, useMemo, useEffect} from 'react'
 import {FormControl, InputLabel, Select, MenuItem, Box} from '@mui/material'

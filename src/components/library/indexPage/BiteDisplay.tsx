@@ -1,8 +1,7 @@
-import React, {useContext} from 'react'
+import {useContext} from 'react'
 import styles from '../../../styles/Library.module.css'
 import {LibraryItemsContext} from './Main'
-import {Box, Paper, Typography, Grid, Divider} from '@mui/material'
-import TextDisplay from '../../markdown/TextDisplay'
+import {Box, Grid} from '@mui/material'
 import {BlueDenseButton} from '../../items/buttons'
 import BiteCard from '../bites/BiteCard'
 

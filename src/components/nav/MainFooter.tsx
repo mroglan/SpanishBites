@@ -1,4 +1,3 @@
-import React from 'react'
 import {Box, Divider, Grid, Typography} from '@mui/material'
 import Link from 'next/link'
 import styles from '../../styles/Footer.module.css'
@@ -6,7 +5,7 @@ import {SecondaryLink} from '../items/links'
 import InstagramIcon from '@mui/icons-material/Instagram';
 import FacebookIcon from '@mui/icons-material/Facebook';
 import YoutubeIcon from '@mui/icons-material/YouTube';
-import {RedPrimaryButton, RedPrimaryIconButton} from '../items/buttons'
+import {RedPrimaryIconButton} from '../items/buttons'
 
 export default function MainFooter() {
 

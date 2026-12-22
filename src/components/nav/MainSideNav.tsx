@@ -1,5 +1,4 @@
-import React from 'react'
-import {List, ListItem, Box, Typography} from '@mui/material'
+import {List, ListItem, Box} from '@mui/material'
 import Link from 'next/link'
 import {PrimaryLink} from '../items/links'
 

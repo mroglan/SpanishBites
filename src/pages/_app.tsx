@@ -6,7 +6,6 @@ import {AppCacheProvider} from '@mui/material-nextjs/v16-pagesRouter'
 import {theme} from '../theme'
 export {theme} from '../theme'
 import Head from 'next/head';
-import React from 'react';
 import axios from 'axios'
 import Nprogress from 'nprogress'
 import 'nprogress/nprogress.css'

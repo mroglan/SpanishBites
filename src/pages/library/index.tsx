@@ -1,5 +1,4 @@
 import {authorCards, bookCards, passageCards, timePeriods, genres} from '../../content/catalog'
-import React from 'react'
 import Head from 'next/head'
 import styles from '../../styles/Library.module.css'
 import { GetServerSideProps } from 'next'

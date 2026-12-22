@@ -1,12 +1,9 @@
-import React, {useMemo, useState} from 'react'
 import {Paper, Box, Typography, Divider} from '@mui/material'
 import Link from 'next/link'
 import styles from '../../../../styles/Resource.module.css'
 import {SecondaryLink} from '../../../items/links'
 import TextDisplay from '../../../markdown/TextDisplay'
-import { BookDetail, GeneralItem } from '../../../../content/types'
-import { GoldPrimaryButton, GoldSecondaryButton } from '../../../items/buttons'
-import StarIcon from '@mui/icons-material/Star';
+import { BookDetail } from '../../../../content/types'
 
 interface Props {
     book: BookDetail;

@@ -1,10 +1,9 @@
-import React, {useState, useMemo, useContext, useEffect, Dispatch, SetStateAction} from 'react'
+import {useState, useEffect, Dispatch, SetStateAction} from 'react'
 import styles from '../../../styles/Library.module.css'
-import {Grid, ClickAwayListener} from '@mui/material'
+import {Grid} from '@mui/material'
 import {PrimaryLargeSearchBar} from '../../items/searchBars'
 import {BluePrimaryIconButton} from '../../items/buttons'
 import ExpandMoreOutlinedIcon from '@mui/icons-material/ExpandMoreOutlined'
-import SettingsOutlinedIcon from '@mui/icons-material/SettingsOutlined'
 import FiltersPanel, {initialFilters, Filters} from './FiltersPanel'
 import Settings, {Settings as ISettings} from './Settings'
 

@@ -1,13 +1,10 @@
-import React, {useMemo, useState} from 'react'
-import {Box, Typography, Divider, NoSsr} from '@mui/material'
+import {Box, Typography} from '@mui/material'
 import Link from 'next/link'
 import styles from '../../../../styles/Resource.module.css'
 import {SecondaryLink} from '../../../items/links'
-import TextDisplay from '../../../markdown/TextDisplay'
-import {PassageDetail, GeneralItem} from '../../../../content/types'
+import {PassageDetail} from '../../../../content/types'
 import PassageDisplay from './PassageDisplay'
 import AnalysisDisplay from './AnalysisDisplay'
-import {GoldSecondaryButton} from '../../../items/buttons'
 
 interface Props {
     passage: PassageDetail;

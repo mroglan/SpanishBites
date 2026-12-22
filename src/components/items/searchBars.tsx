@@ -1,4 +1,3 @@
-import React from 'react'
 import {FormControl, OutlinedInput, InputAdornment, IconButton} from '@mui/material'
 import SearchIcon from '@mui/icons-material/Search'
 import CloseIcon from '@mui/icons-material/Close'

@@ -1,4 +1,3 @@
-import React from 'react'
 import {renderToStaticMarkup} from 'react-dom/server'
 import {allAuthors, allBooks, allPassages, allTimePeriods, allGenres, allBlogPosts, allBites} from 'content-collections'
 import {bookDetail, authorDetail} from '../../../content/catalog'

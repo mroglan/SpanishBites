@@ -1,8 +1,7 @@
-import React, {useState, MouseEvent, SetStateAction, Dispatch} from 'react'
-import {Grid, Box, Popper, ClickAwayListener, Backdrop, Paper} from '@mui/material'
+import {useState, MouseEvent, SetStateAction, Dispatch} from 'react'
+import {Grid, Box, Popper, ClickAwayListener, Paper} from '@mui/material'
 import styles from '../../../styles/Library.module.css'
-import {BluePrimaryIconButton, BlueDenseButton} from '../../items/buttons'
-import FilterListIcon from '@mui/icons-material/FilterList';
+import {BlueDenseButton} from '../../items/buttons'
 import CategoryIcon from '@mui/icons-material/Category';
 import SideBar from './SideBar'
 import { Filters } from './FiltersPanel';
@@ -10,10 +9,9 @@ import { Filters } from './FiltersPanel';
 interface Props {
     filters: Filters;
     setFilters: Dispatch<SetStateAction<Filters>>;
-    signedIn: boolean;
 }
 
-export default function PopoutSidebar({setFilters, filters, signedIn}:Props) {
+export default function PopoutSidebar({setFilters, filters}:Props) {
 
     const [anchorEl, setAnchorEl] = useState(null)
 
@@ -39,7 +37,7 @@ export default function PopoutSidebar({setFilters, filters, signedIn}:Props) {
                 <Paper elevation={3} className={`${styles['sidebar']} ${styles['popup']}`}>
                     <ClickAwayListener onClickAway={handleClose}>
                         <div>
-                            <SideBar signedIn={signedIn} setFilters={setFilters} filters={filters} closePopup={handleClose} />    
+                            <SideBar setFilters={setFilters} filters={filters} closePopup={handleClose} />    
                         </div> 
                     </ClickAwayListener>
                 </Paper>

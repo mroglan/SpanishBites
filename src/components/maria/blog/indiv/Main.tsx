@@ -1,11 +1,8 @@
-import React from 'react'
 import type { BlogPost } from '../../../../content/types';
-import {Box, Typography, Paper} from '@mui/material'
-import TextDisplay from '../../../markdown/TextDisplay'
+import {Box, Typography} from '@mui/material'
 import BlogTextDisplay from '../../../markdown/BlogTextDisplay'
 import dayjs from 'dayjs'
 import styles from '../../../../styles/Blog.module.css'
-import { Bite } from '../../../items/bites';
 
 interface Props {
     post: BlogPost;

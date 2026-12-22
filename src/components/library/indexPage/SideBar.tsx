@@ -1,7 +1,6 @@
-import React, {SetStateAction, Dispatch} from 'react'
+import {SetStateAction, Dispatch} from 'react'
 import Link from 'next/link'
-import styles from '../../../styles/Library.module.css'
-import {SideBarBluePrimaryButton, SideBarGoldPrimaryButton} from '../../items/buttons'
+import {SideBarBluePrimaryButton} from '../../items/buttons'
 import {Typography} from '@mui/material'
 import {Filters, initialFilters} from './FiltersPanel'
 
@@ -9,24 +8,18 @@ interface Props {
     setFilters: Dispatch<SetStateAction<Filters>>;
     filters: Filters;
     closePopup?: () => void;
-    signedIn: boolean;
 }
 
-export default function SideBar({setFilters, closePopup, filters, signedIn}:Props) {
+export default function SideBar({setFilters, closePopup, filters}:Props) {
 
     const changeFilters = (libraryItem:string) => {
         if(Boolean(closePopup)) closePopup()
-        setFilters({...initialFilters, bite: false, favorites: filters.favorites, libraryItem})
+        setFilters({...initialFilters, bite: false, libraryItem})
     }
 
     const openBite = () => {
         if(Boolean(closePopup)) closePopup()
-        setFilters({...initialFilters, favorites: false, bite: true})
-    }
-
-    const openFavorites = () => {
-        if(Boolean(closePopup)) closePopup()
-        setFilters({...filters, favorites: true, bite: false})
+        setFilters({...initialFilters, bite: true})
     }
 
     return (
@@ -39,13 +32,6 @@ export default function SideBar({setFilters, closePopup, filters, signedIn}:Prop
                         </Typography>
                     </SideBarBluePrimaryButton>
                 </li>
-                {signedIn && <li>
-                    <SideBarGoldPrimaryButton data-testid="sidebar-favorites" onClick={() => openFavorites()}>
-                        <Typography variant="body1">
-                            Favorites
-                        </Typography>
-                    </SideBarGoldPrimaryButton>
-                </li>}
                 <li>
                     <SideBarBluePrimaryButton data-testid="sidebar-authors" onClick={() => changeFilters('authors')}>
                         <Typography variant="body1">

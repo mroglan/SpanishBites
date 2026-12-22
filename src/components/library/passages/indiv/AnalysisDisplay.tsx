@@ -1,8 +1,6 @@
-import React from 'react'
 import styles from '../../../../styles/Resource.module.css'
 import {Paper, Box, Typography} from '@mui/material'
 import TextDisplay from '../../../markdown/TextDisplay'
-import { } from '../../../../content/types'
 
 interface Props {
     info: {

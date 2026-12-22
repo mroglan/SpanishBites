@@ -1,7 +1,6 @@
-import React from 'react'
 import styles from '../../styles/Home.module.css'
 import {Box, Typography, Grid, useMediaQuery} from '@mui/material'
-import {RedPrimaryButton, RedSecondaryButton, BluePrimaryButton, BlueSecondaryButton} from '../items/buttons'
+import {BluePrimaryButton, BlueSecondaryButton} from '../items/buttons'
 import Link from 'next/link'
 
 const bannerImage = (mobile:boolean, small:boolean) => {

@@ -1,28 +1,20 @@
-import React, {useState} from 'react'
 import type { BlogPost } from '../../../../content/types'
 import styles from '../../../../styles/Blog.module.css'
 import {Box, Paper, Typography, Grid, Button} from '@mui/material'
 import BlogTextDisplay from '../../../markdown/BlogTextDisplay'
 import dayjs from 'dayjs'
-import {BluePrimaryButton} from '../../../items/buttons'
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import { useSprings, animated } from '@react-spring/web'
 import Link from 'next/link'
-import axios from 'axios'
 
 interface Props {
     posts: BlogPost[];
 }
 
-export default function Main({posts:dbPosts}:Props) {
-
-    const [posts, setPosts] = useState(dbPosts)
+export default function Main({posts}:Props) {
 
     const [springs, setSprings] = useSprings<any>(posts.length, p => ({scale: 1}))
-
-    const [loadingMore, setLoadingMore] = useState(false)
-    const [morePostsToLoad, setMorePostsToLoad] = useState(false)
 
     const animateLarger = (index:number) => {
         setSprings.start(i => {
@@ -147,22 +139,6 @@ export default function Main({posts:dbPosts}:Props) {
                             </Link>
                         ))}
                     </div>
-                    {morePostsToLoad && <Box
-                        sx={{
-                            my: 2,
-                            pb: 2
-                        }}>
-                        <Box
-                            sx={{
-                                mx: "auto",
-                                maxWidth: 300,
-                                textAlign: "center"
-                            }}>
-                            <BluePrimaryButton  disabled={loadingMore} fullWidth>
-                                Load More
-                            </BluePrimaryButton>
-                        </Box>
-                    </Box>}
                 </Box>
             </div>
         </div>

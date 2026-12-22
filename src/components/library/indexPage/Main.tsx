@@ -1,16 +1,15 @@
-import React, {useState, createContext, useMemo, useEffect, useCallback} from 'react'
-import {GeneralItem} from '../../../content/types'
+import {useState, createContext, useMemo, useEffect, useCallback} from 'react'
 import {LibraryItems} from '../../../pages/library/index'
 import styles from '../../../styles/Library.module.css'
 import SideBar from './SideBar'
 import DisplayPanel from './DisplayPanel'
 import SearchPanel from './SearchPanel'
-import {initialFilters, Filters} from './FiltersPanel'
+import {Filters} from './FiltersPanel'
 import FiltersDisplay from './FiltersDisplay'
 import BiteDisplay from './BiteDisplay'
 import PopoutSidebar from './PopoutSidebar'
-import {Box, NoSsr, Grid, Typography} from '@mui/material'
-import Router, {useRouter} from 'next/router'
+import {NoSsr, Grid, Typography} from '@mui/material'
+import Router from 'next/router'
 import {getQueryParams, getInfoFromQuery, findDisplayItems} from '../../../utils/library'
 import ListDisplay from './ListDisplay'
 import axios from 'axios'
@@ -19,8 +18,6 @@ import { Settings } from './Settings'
 
 export const LibraryItemsContext = createContext<LibraryItems>({authors: [], books: [], timePeriods: [], genres: [], passages: [], 
     bite: {slug: '', name: '', author: '', image: '', work: '', text: '', desc: '', dates: []}})
-
-export const FavoritesContext = createContext<GeneralItem[]>([])
 
 interface Props {
     items: LibraryItems;
@@ -49,8 +46,6 @@ export function Loading() {
 
 export default function Main({items:libraryItems, query, settings:initialSettings}:Props) {
 
-    const favorites = null; const isValidating = false
-
     const [displayItems, setDisplayItems] = useState([])
 
     const [filters, setFilters] = useState(getInfoFromQuery(query).filters)
@@ -69,17 +64,10 @@ export default function Main({items:libraryItems, query, settings:initialSetting
     }, [])
 
     useEffect(() => {
-        if(isValidating) return
-        if(!filters.favorites) return
-        setDisplayItems(findDisplayItems(libraryItems, search, filters, favorites || []))
-    }, [isValidating])
-
-    useEffect(() => {
         if(loading) setLoading(false)
         updateQueryParams(search, filters)
         if(filters.bite) return
-        if(!favorites && isValidating) return
-        setDisplayItems(findDisplayItems(libraryItems, search, filters, favorites || []))
+        setDisplayItems(findDisplayItems(libraryItems, search, filters))
     }, [filters, search])
 
     useMemo(() => {
@@ -108,34 +96,32 @@ export default function Main({items:libraryItems, query, settings:initialSetting
     return (
         <div className={styles['main-section-root']}>
             <aside data-testid="library-sidebar" className={`${styles['sidebar']} ${styles['main']}`}>
-                <SideBar setFilters={setFilters} filters={filters} signedIn={!!favorites} />
+                <SideBar setFilters={setFilters} filters={filters} />
             </aside>
-            <FavoritesContext.Provider value={favorites}>
-                <LibraryItemsContext.Provider value={libraryItems}>
-                    <main style={{display: filters.bite ? 'none' : 'grid'}} className={styles['user-panel-root']}>
-                        <section data-testid="searchpanel-section">
-                            <SearchPanel search={search} setSearch={setSearch} filters={filters} setFilters={setFilters}
-                            settings={settings} setSettings={setSettings} />
-                        </section>
-                        <section data-testid="filtersdisplay-section" className={styles['filters-display-overflow']}>
-                            <FiltersDisplay filters={filters} setFilters={setFilters} />
-                        </section>
-                        <section data-testid="displaypanel-section">
-                            <NoSsr>
-                                {loading ? <Loading /> : 
-                                settings.viewMode === 'list' ? <ListDisplay items={displayItems} /> : 
-                                <DisplayPanel items={displayItems} settings={settings} />}
-                            </NoSsr>
-                            <aside className={styles['popout-sidebar']}>
-                                <PopoutSidebar setFilters={setFilters} filters={filters} signedIn={!!favorites} />
-                            </aside> 
-                        </section>
-                    </main>
-                    {filters.bite && <main data-testid="bitedisplay-section">
-                        <BiteDisplay hideBite={hideBite} />
-                    </main>}
-                </LibraryItemsContext.Provider>
-            </FavoritesContext.Provider>
+            <LibraryItemsContext.Provider value={libraryItems}>
+                <main style={{display: filters.bite ? 'none' : 'grid'}} className={styles['user-panel-root']}>
+                    <section data-testid="searchpanel-section">
+                        <SearchPanel search={search} setSearch={setSearch} filters={filters} setFilters={setFilters}
+                        settings={settings} setSettings={setSettings} />
+                    </section>
+                    <section data-testid="filtersdisplay-section" className={styles['filters-display-overflow']}>
+                        <FiltersDisplay filters={filters} setFilters={setFilters} />
+                    </section>
+                    <section data-testid="displaypanel-section">
+                        <NoSsr>
+                            {loading ? <Loading /> : 
+                            settings.viewMode === 'list' ? <ListDisplay items={displayItems} /> : 
+                            <DisplayPanel items={displayItems} settings={settings} />}
+                        </NoSsr>
+                        <aside className={styles['popout-sidebar']}>
+                            <PopoutSidebar setFilters={setFilters} filters={filters} />
+                        </aside> 
+                    </section>
+                </main>
+                {filters.bite && <main data-testid="bitedisplay-section">
+                    <BiteDisplay hideBite={hideBite} />
+                </main>}
+            </LibraryItemsContext.Provider>
         </div>
     )
 }

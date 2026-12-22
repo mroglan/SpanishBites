@@ -1,16 +1,10 @@
 import {bookCards, bookDetail} from '../../../content/catalog'
 import { GetStaticPaths, GetStaticProps, GetStaticPropsContext } from "next";
 import {BookDetail} from '../../../content/types'
-import axios from 'axios'
 import Head from 'next/head'
-import Link from 'next/link'
 import styles from '../../../styles/Resource.module.css'
-import {Paper, Box, Typography, Divider} from '@mui/material'
-import {SecondaryLink} from '../../../components/items/links'
-import {BulletList} from '../../../components/items/lists'
 import MainHeader from '../../../components/nav/MainHeader'
 import MainFooter from '../../../components/nav/MainFooter'
-import TextDisplay from '../../../components/markdown/TextDisplay'
 import ResourceNotFound from '../../../components/error/ResourceNotFound'
 import Main from '../../../components/library/books/indiv/Main'
 

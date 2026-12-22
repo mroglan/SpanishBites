@@ -1,4 +1,3 @@
-import React from 'react'
 import {Box} from '@mui/material'
 import TextDisplay from './TextDisplay'
 export default function BlogTextDisplay({text, preview = false}: {text: string; preview?: boolean}) {

@@ -1,4 +1,3 @@
-import React from 'react'
 import {Box} from '@mui/material'
 import Title from './Title'
 import BiteSize from './BiteSize'
