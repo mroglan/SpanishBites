@@ -24,7 +24,7 @@ export default function ListItem({title, subtitle, image, link}:Props) {
                     <Grid container wrap="nowrap" spacing={2} sx={{
                         alignItems: "center"
                     }}>
-                        <Grid>
+                        <Grid sx={{flexShrink: 0}}>
                             <img src={image || '/no-profile.jpg'} alt={title}
                             title={title} data-testid="listitem-image" />
                         </Grid>

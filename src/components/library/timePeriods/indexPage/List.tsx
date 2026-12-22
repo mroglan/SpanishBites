@@ -30,7 +30,7 @@ export function ContentItem({title, subtitle, img}:ContentItem) {
             <Grid container wrap="nowrap" spacing={2} sx={{
                 alignItems: "center"
             }}>
-                <Grid>
+                <Grid sx={{flexShrink: 0}}>
                     <img src={img || '/no-profile.jpg'} alt={title.text}
                     title={title.text} style={{maxHeight: 100}} />
                 </Grid>
