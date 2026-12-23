@@ -53,13 +53,4 @@ npm run build
 
 Typecheck and tests generate content first, so they work on a fresh checkout.
 
-Component interaction tests use React Testing Library and Vitest. Browser smoke
-tests use Playwright against a running site:
-
-```sh
-npx playwright install chromium
-npm run build
-npm start
-# In another terminal:
-npm run test:browser
-```
+Component interaction tests use React Testing Library and Vitest.

@@ -41,8 +41,6 @@ yarn-error.log*
 *.tsbuildinfo
 
 # Browser test output
-/playwright-report/
-/test-results/
 
 # Managed by Next.js
 /next-env.d.ts
