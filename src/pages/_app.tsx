@@ -10,6 +10,7 @@ import axios from 'axios'
 import Nprogress from 'nprogress'
 import 'nprogress/nprogress.css'
 import Router from 'next/router'
+import { Analytics } from '@vercel/analytics/next'
 
 Nprogress.configure({showSpinner: false})
 
@@ -54,6 +55,7 @@ export default class MyApp extends App {
             `}</style>
 
               <Component {...pageProps} />
+              <Analytics />
 
         </ThemeProvider>
       </AppCacheProvider>
