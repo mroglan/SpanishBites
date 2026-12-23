@@ -41,4 +41,14 @@ firstName: Alfonso X
 birthDate: '1221'
 timePeriodSlug: middle-ages
 ---
+- Con Alfonso X comienzan a redactarse en castellano los documentos oficiales (antes en latín)
 
+- Alfonso X llevo a cabo una importante tarea de organización política
+
+- El rey tenía un gran interés por lograr una prosa castellana apropiada y expresiva, de sintaxis y vocabulario organizados
+
+- Su obra supone la incorporación de la ciencia árabe a Occidente
+
+- Interés por lo universal
+
+- Secularización de la cultura (antes monopolio de la Iglesia)
