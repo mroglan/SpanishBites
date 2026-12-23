@@ -75,19 +75,7 @@ export default function Main({book}:Props) {
                             pt: 1
                         }}>
                             <Typography variant="h6">
-                                Genre: {book.genres.map((genre, i) => (
-                                    <Link
-                                        key={i}
-                                        href="/library/genres/[slug]"
-                                        as={`/library/genres/${genre.slug}`}>
-
-                                        <SecondaryLink variant="inherit">
-                                            {genre.name}
-                                            {i + 1 < book.genres.length ? ', ' : ''}
-                                        </SecondaryLink>
-
-                                    </Link>
-                                ))}
+                                Genre: {book.genres.map(genre => genre.name).join(', ')}
                             </Typography>
                         </Box>
                         <Box sx={{
