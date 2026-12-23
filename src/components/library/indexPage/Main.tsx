@@ -77,8 +77,7 @@ export default function Main({items:libraryItems, query, settings:initialSetting
     const hideBite = () => setFilters({...filters, bite: false})
 
     useEffect(() => {
-        const cookieSettings = parseCookies().settings
-        if(JSON.stringify(settings) === JSON.stringify(cookieSettings)) return
+        if(JSON.stringify(settings) === (parseCookies().librarySettings || '')) return
         const saveSettings = async () => {
             try {
                 await axios({
