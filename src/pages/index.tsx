@@ -1,24 +1,19 @@
-import React from 'react'
 import Head from 'next/head'
 import {GetStaticProps} from 'next'
-import {getTodayBite} from '../utils/bites'
+import {getTodayBite} from '../content/schedule'
 import styles from '../styles/Home.module.css'
-import {ClientSpanishBite} from '../database/dbInterfaces'
-import {Box} from '@material-ui/core'
+import {FeaturedBite} from '../content/types'
 import MainHeader from '../components/nav/MainHeader'
-import MainSideBar from '../components/nav/MainSideNav'
 import MainFooter from '../components/nav/MainFooter'
 import FirstBanner from '../components/home/FirstBanner'
 import Library from '../components/home/Library'
-import useSWR from 'swr'
 
 interface Props {
-    bite: ClientSpanishBite;
+    bite: FeaturedBite;
 }
 
 export default function Home({bite}:Props) {
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
 
     return (
         <>
@@ -27,7 +22,7 @@ export default function Home({bite}:Props) {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="hsl(50, 100%, 80%)" user={user} />
+                    <MainHeader bg="hsl(50, 100%, 80%)" />
                 </div>
                 <div className={styles['sub-ad']}>
                     <FirstBanner />
@@ -45,7 +40,7 @@ export default function Home({bite}:Props) {
 
 export const getStaticProps:GetStaticProps = async () => {
 
-    const bite = await getTodayBite()
+    const bite = getTodayBite()
 
     return {props: {bite: JSON.parse(JSON.stringify(bite))}, revalidate: 1800}
 }

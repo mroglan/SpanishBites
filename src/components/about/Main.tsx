@@ -1,10 +1,8 @@
-import React from 'react'
-import {Box} from '@material-ui/core'
+import {Box} from '@mui/material'
 import Title from './Title'
 import BiteSize from './BiteSize'
 import FindingBooks from './FindingBooks'
 import Context from './Context'
-import BookClub from './BookClub'
 
 export default function Main() {
 
@@ -21,9 +19,6 @@ export default function Main() {
             </section>
             <section>
                 <Context />
-            </section>
-            <section>
-                <BookClub />
             </section>
         </Box>
     )

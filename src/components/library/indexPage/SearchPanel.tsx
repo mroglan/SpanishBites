@@ -1,10 +1,9 @@
-import React, {useState, useMemo, useContext, useEffect, Dispatch, SetStateAction} from 'react'
+import {useState, useEffect, Dispatch, SetStateAction} from 'react'
 import styles from '../../../styles/Library.module.css'
-import {Grid, ClickAwayListener} from '@material-ui/core'
+import {Grid} from '@mui/material'
 import {PrimaryLargeSearchBar} from '../../items/searchBars'
 import {BluePrimaryIconButton} from '../../items/buttons'
-import ExpandMoreOutlinedIcon from '@material-ui/icons/ExpandMoreOutlined'
-import SettingsOutlinedIcon from '@material-ui/icons/SettingsOutlined'
+import ExpandMoreOutlinedIcon from '@mui/icons-material/ExpandMoreOutlined'
 import FiltersPanel, {initialFilters, Filters} from './FiltersPanel'
 import Settings, {Settings as ISettings} from './Settings'
 
@@ -43,19 +42,21 @@ export default function SearchPanel({filters, setFilters, search, setSearch, set
 
     return (
         <div className={styles['search-panel-root']}>
-            <Grid style={{position: 'relative'}} container alignItems="center">
-                <Grid item className={styles['searchbar-grid-item']}>
+            <Grid style={{position: 'relative'}} container sx={{
+                alignItems: "center"
+            }}>
+                <Grid className={styles['searchbar-grid-item']}>
                     <PrimaryLargeSearchBar search={search} setSearch={updateSearch} disabled={dropDown.open} />
                 </Grid>
-                <Grid item className={styles['search-panel-options-item']}>
+                <Grid className={styles['search-panel-options-item']}>
                     <Grid container>
-                        <Grid item>
+                        <Grid>
                             <BluePrimaryIconButton data-testid="filters-dropdown-btn" disabled={dropDown.open} 
                             onClick={() => setDropDown({open: true, updateFilters: false, updateSearch: false})} >
                                 <ExpandMoreOutlinedIcon />
                             </BluePrimaryIconButton>
                         </Grid>
-                        <Grid item>
+                        <Grid>
                             <Settings disabled={dropDown.open} settings={settings} setSettings={setSettings} />
                         </Grid>
                     </Grid>
@@ -65,5 +66,5 @@ export default function SearchPanel({filters, setFilters, search, setSearch, set
                 </div>}
             </Grid>
         </div>
-    )
+    );
 }

@@ -1,0 +1,206 @@
+---
+desc: >-
+  The poem highlights the inequality and injustice suffered by women, due to
+  machismo and female discrimination.
+vocab:
+  - term: acusáis
+    def: you acuse
+  - term: razón
+    def: reason
+  - term: desdén
+    def: disdain
+  - term: incitáis
+    def: you incite
+  - term: gravedad
+    def: seriously
+  - term: liviandad
+    def: lightness
+  - term: denuedo
+    def: boldness
+  - term: empaña
+    def: tarnishes
+  - term: blurlándoos
+    def: mocking
+  - term: os espantáis
+    def: to seem alarmed
+  - term: instancia (old Spanish)
+    def: claim
+name: '"Hombres necios que acusais"'
+spanishText: |-
+  Hombres necios que acusáis  
+  a la mujer sin razón  
+  sin ver que sois la ocasión  
+  de lo mismo que culpáis:  
+    
+  si con ansia sin igual  
+  solicitáis su desdén  
+  ¿por qué queréis que obren bien  
+  si las incitáis al mal?  
+    
+  Combatís su resistencia  
+  y luego, con gravedad,  
+  decís que fue liviandad  
+  lo que hizo la diligencia.  
+    
+  Parecer quiere el denuedo  
+  de vuestro parecer loco  
+  al niño que pone el coco  
+  y luego le tiene miedo.  
+    
+  Queréis, con presunción necia,  
+  hallar a la que buscáis,  
+  para pretendida, Thais,  
+  y en la posesión, Lucrecia.  
+    
+  ¿Qué humor puede ser más raro  
+  que el que, falto de consejo,  
+  él mismo empaña el espejo  
+  y siente que no esté claro?  
+    
+  Con el favor y el desdén  
+  tenéis condición igual,  
+  quejándoos, si os tratan mal,  
+  burlándoos, si os quieren bien.  
+    
+  Opinión, ninguna gana;  
+  pues la que más se recata,  
+  si no os admite, es ingrata,  
+  y si os admite, es liviana.  
+    
+  Siempre tan necios andáis  
+  que, con desigual nivel,  
+  a una culpáis por crüel  
+  y otra por fácil culpáis.  
+    
+  ¿Pues cómo ha de estar templada  
+  la que vuestro amor pretende  
+  si la que es ingrata, ofende,  
+  y la que es fácil, enfada?  
+    
+  Mas, entre el enfado y pena  
+  que vuestro gusto refiere,  
+  bien haya la que no os quiere  
+  y quejáos en hora buena.  
+    
+  Dan vuestras amantes penas  
+  a sus libertades alas,  
+  y después de hacerlas malas  
+  las queréis hallar muy buenas.  
+    
+  ¿Cuál mayor culpa ha tenido  
+  en una pasión errada:  
+  la que cae de rogada,  
+  o el que ruega de caído?  
+    
+  ¿O cuál es más de culpar,  
+  aunque cualquiera mal haga:  
+  la que peca por la paga,  
+  o el que paga por pecar?  
+    
+  Pues ¿para qué os espantáis  
+  de la culpa que tenéis?  
+  Queredlas cual las hacéis  
+  o hacedlas cual las buscáis.  
+    
+  Dejad de solicitar,  
+  y después, con más razón,  
+  acusaréis la afición  
+  de la que os fuere a rogar.  
+    
+  Bien con muchas armas fundo  
+  que lidia vuestra arrogancia,  
+  pues en promesa e instancia  
+  juntáis diablo, carne y mundo.
+englishText: |-
+  Silly, you men-so very adept  
+  at wrongly faulting womankind,  
+  not seeing you're alone to blame  
+  for faults you plant in woman's mind.  
+    
+  After you've won by urgent plea  
+  the right to tarnish her good name,  
+  you still expect her to behave—  
+  you, that coaxed her into shame.  
+    
+  You batter her resistance down  
+  and then, all righteousness, proclaim  
+  that feminine frivolity,  
+  not your persistence, is to blame.  
+    
+  When it comes to bravely posturing,  
+  your witlessness must take the prize:  
+  you're the child that makes a bogeyman,  
+  and then recoils in fear and cries.  
+    
+  Presumptuous beyond belief,  
+  you'd have the woman you pursue  
+  be Thais when you're courting her,  
+  Lucretia once she falls to you.  
+    
+  For plain default of common sense,  
+  could any action be so queer  
+  as oneself to cloud the mirror,  
+  then complain that it's not clear?  
+    
+  Whether you're favored or disdained,  
+  nothing can leave you satisfied.  
+  You whimper if you're turned away,  
+  you sneer if you've been gratified.  
+    
+  With you, no woman can hope to score;  
+  whichever way, she's bound to lose;  
+  spurning you, she's ungrateful—  
+  succumbing, you call her lewd.  
+    
+  Your folly is always the same:  
+  you apply a single rule  
+  to the one you accuse of looseness  
+  and the one you brand as cruel.  
+    
+  What happy mean could there be  
+  for the woman who catches your eye,  
+  if, unresponsive, she offends,  
+  yet whose complaisance you decry?  
+    
+  Still, whether it's torment or anger—  
+  and both ways you've yourselves to blame—  
+  God bless the woman who won't have you,  
+  no matter how loud you complain.  
+    
+  It's your persistent entreaties  
+  that change her from timid to bold.  
+  Having made her thereby naughty,  
+  you would have her good as gold.  
+    
+  So where does the greater guilt lie  
+  for a passion that should not be:  
+  with the man who pleads out of baseness  
+  or the woman debased by his plea?  
+    
+  Or which is more to be blamed—  
+  though both will have cause for chagrin:  
+  the woman who sins for money  
+  or the man who pays money to sin?  
+    
+  So why are you men all so stunned  
+  at the thought you're all guilty alike?  
+  Either like them for what you've made them  
+  or make of them what you can like.  
+    
+  If you'd give up pursuing them,  
+  you'd discover, without a doubt,  
+  you've a stronger case to make  
+  against those who seek you out.  
+    
+  I well know what powerful arms  
+  you wield in pressing for evil:  
+  your arrogance is allied  
+  with the world, the flesh, and the devil!
+authorSlugs:
+  - juana-ines-de-la-cruz
+bookSlug: ''
+---
+
+La autora repite incesantemente la idea de lo injusto que es criticar a la mujer por actos debidos a la insistente presión del hombre. El tema central son las relaciones de carácter amoroso entre un hombre y una mujer, mas específicamente la presión en el cortejo del hombre hacia la mujer que desea, queriéndola una “Thais”(v. 19), o cortesana, cuando la pretende y una “Lucrecia”,  en referencia a noble romana símbolo castidad, una vez la posee.  Critica la actitud del hombre, que ella considera responsable último de la actitud de la mujer, al que califica incansablemente de “necio[s]” (v. 1), de “parecer loco”(v. 14), de “presunción necia”(v. 17) y “falto de consejo”(v. 22). Se expone repetidamente la contradicción que existe entre la insistencia del hombre a la mujer en mantener relaciones amorosas para que luego el mismo hombre desprecie a la mujer, “[culpándola de] fácil” (v. 36, v. 40). En su opinión, son las “amantes penas” (v. 45) del hombre las responsables ultimas del comportamiento de las mujeres, por “hacerlas malas” (v. 47).
+
+El gusto de la autora por el culteranismo queda demostrado en la repetida utilización de la figura retórica del retruécano, “la que cae de rogada/ o el que ruega de caído” (vv. 51-52) “la que peca por la paga/ o el que paga por pecar”(vv. 55-56). Éste último plantea la curiosa pregunta de si no es mejor tal vez la prostituta, que trabaja por la paga, que el cliente, que paga por el vicio. Son agudas observaciones estas las que han llevado a la crítica a subrayar el contenido feminista del poema. La exhaustiva exposición las diferentes situaciones en que se produce el cortejo, así como de los distintos modos en que mujeres responden a la presión del hombre, finaliza con la hermosa enumeración, “juntáis diablo, carne y mundo” (v. 68), que aporta el tono de terminación a la lectura del poema.

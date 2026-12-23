@@ -1,7 +1,6 @@
-import React, {ReactNode, MutableRefObject, useRef, useState, useEffect} from 'react'
+import {MutableRefObject, useRef, useState, useEffect} from 'react'
 import {useRouter} from 'next/router'
 import { initialSettings, LibraryItems } from '../../../pages/library'
-import { Settings } from './Settings'
 import Main from './Main'
 import {parseCookies} from 'nookies'
 
@@ -35,8 +34,8 @@ export function DisplayMain({stringParams, haveParams, query, items}:DisplayMain
 // curse nextjs for not allowing access to the query in getStaticProps
 export default function MainWrapper({items}:Props) {
 
-    const stringParams = useRef<string>()
-    const firstLoad = useRef<boolean>()
+    const stringParams = useRef<string>(null)
+    const firstLoad = useRef<boolean>(null)
 
     const [haveParams, setHaveParams] = useState(false)
     const [queryInfo, setQueryInfo] = useState({})

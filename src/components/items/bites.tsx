@@ -1,4 +1,3 @@
-import React from 'react'
 import styles from '../../styles/Bite.module.css'
 
 export function Bite({children}) {

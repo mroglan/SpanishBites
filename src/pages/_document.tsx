@@ -1,60 +1,15 @@
-import { ServerStyleSheets } from '@material-ui/core/styles';
-import Document, { Head, Main, NextScript, Html } from 'next/document';
-import React from 'react';
-import { theme } from './_app';
+import Document, {Head, Main, NextScript, Html, DocumentContext} from 'next/document'
+import {DocumentHeadTags, documentGetInitialProps, DocumentHeadTagsProps} from '@mui/material-nextjs/v16-pagesRouter'
+import {theme} from '../theme'
 
-declare global {
-  interface Window {adsbygoogle: any;}
-}
-
-export default class MyDocument extends Document {
-
-  componentDidMount() {
-    const ads = document.getElementsByClassName('adsbygoogle').length
-    for(let i = 0; i < ads; i++) {
-      try {
-     (window.adsbygoogle = window.adsbygoogle || []).push({});
-      } catch(e) {}
+export default class MyDocument extends Document<DocumentHeadTagsProps> {
+    static getInitialProps(ctx: DocumentContext) { return documentGetInitialProps(ctx) }
+    render() {
+        return <Html lang="en"><Head>
+            <DocumentHeadTags {...this.props} />
+            <meta name="theme-color" content={theme.palette.primary.main} />
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" />
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Catamaran" />
+        </Head><body><Main /><NextScript /></body></Html>
     }
-  }
-
-  render() {
-    return (
-      <Html lang="en">
-        <Head>
-          {/* PWA primary color */}
-          <meta name="theme-color" content={theme.palette.primary.main} />
-          <link
-            rel="stylesheet"
-            href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap"
-          />
-          <link href='https://fonts.googleapis.com/css?family=Catamaran' rel='stylesheet' />
-          <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3903271828101712"
-          crossOrigin="anonymous"></script>
-        </Head>
-        <body>
-          <Main />
-          <NextScript />
-        </body>
-      </Html>
-    );
-  }
 }
-
-MyDocument.getInitialProps = async ctx => {
-  const sheets = new ServerStyleSheets();
-  const originalRenderPage = ctx.renderPage;
-
-  ctx.renderPage = () =>
-    originalRenderPage({
-      enhanceApp: App => props => sheets.collect(<App {...props} />),
-    });
-
-  const initialProps = await Document.getInitialProps(ctx);
-
-  return {
-    ...initialProps,
-    // Styles fragment is rendered after the app and page rendering finish.
-    styles: [...React.Children.toArray(initialProps.styles), sheets.getStyleElement()],
-  };
-};

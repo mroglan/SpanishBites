@@ -1,24 +1,20 @@
+import {authorCards, bookCards, timePeriods} from '../../../content/catalog'
 import {GetStaticProps} from 'next'
-import {ClientTimePeriod, ClientAuthor, ClientUnpopulatedAuthor, ClientUnpopulatedBook} from '../../../database/dbInterfaces'
-import useSWR from 'swr'
+import {TimePeriod, AuthorCard, BookCard} from '../../../content/types'
 import Head from 'next/head'
 import styles from '../../../styles/ResourceList.module.css'
 import MainHeader from '../../../components/nav/MainHeader'
 import MainFooter from '../../../components/nav/MainFooter'
 import Main from '../../../components/library/timePeriods/indexPage/Main'
-import { getAllTimePeriods } from '../../../utils/timePeriods'
-import {getAllUnpopulatedAuthors} from '../../../utils/authors'
-import {getAllUnpopulatedBooks} from '../../../utils/books'
 
 interface Props {
-    timePeriods: ClientTimePeriod[];
-    authors: ClientUnpopulatedAuthor[];
-    books: ClientUnpopulatedBook[];
+    timePeriods: TimePeriod[];
+    authors: AuthorCard[];
+    books: BookCard[];
 }
 
 export default function TimePeriods({timePeriods, authors, books}:Props) {
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
 
     return (
         <>
@@ -27,7 +23,7 @@ export default function TimePeriods({timePeriods, authors, books}:Props) {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div>
                     <Main timePeriods={timePeriods} authors={authors} books={books} />
@@ -40,9 +36,10 @@ export default function TimePeriods({timePeriods, authors, books}:Props) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async () => {
+export const getStaticProps:GetStaticProps = () => {
 
-    const [timePeriods, authors, books] = await Promise.all([getAllTimePeriods(), getAllUnpopulatedAuthors(), getAllUnpopulatedBooks()])
+    const authors = authorCards
+    const books = bookCards
 
     return {props: {timePeriods, authors, books}, revalidate: 1800}
 }

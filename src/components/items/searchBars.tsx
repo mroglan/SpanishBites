@@ -1,8 +1,6 @@
-import React from 'react'
-import {FormControl, OutlinedInput, InputAdornment, IconButton} from '@material-ui/core'
-import {makeStyles} from '@material-ui/core/styles'
-import SearchIcon from '@material-ui/icons/Search'
-import CloseIcon from '@material-ui/icons/Close'
+import {FormControl, OutlinedInput, InputAdornment, IconButton} from '@mui/material'
+import SearchIcon from '@mui/icons-material/Search'
+import CloseIcon from '@mui/icons-material/Close'
 import {SetStateAction, Dispatch, useState, useRef, KeyboardEvent} from 'react'
 
 interface PrimarySearchBarProps {
@@ -18,19 +16,12 @@ interface SearchBarProps extends PrimaryLargeSearchBarProps {
     type: string;
 }
 
-const usePrimaryStyles = makeStyles(theme => ({
-    button: {
-        '&:hover': {
-            color: theme.palette.primary.main
-        }
-    }
-}))
 
 export function SearchBar({search, setSearch, type, disabled}:SearchBarProps) {
 
     const [input, setInput] = useState(search)
 
-    const searchRef = useRef<HTMLButtonElement>()
+    const searchRef = useRef<HTMLButtonElement>(null)
 
     const handleKeyPress = (e:KeyboardEvent) => {
         if(e.key === 'Enter') searchRef.current.click()
@@ -42,23 +33,23 @@ export function SearchBar({search, setSearch, type, disabled}:SearchBarProps) {
         setSearch('')
     }
 
-    const classes = usePrimaryStyles()
+
 
     return (
         <FormControl style={{width: type === 'dense' ? 'auto' : '100%'}} variant="outlined">
-            <OutlinedInput id="search-bar" placeholder="Search..." onKeyPress={handleKeyPress} onBlur={handleBlur}
-            value={input} onChange={(e) => setInput(e.target.value as string)} margin={type === 'dense' ? 'dense' : 'none'} 
-            inputProps={{'data-testid': 'searchInput'}}
+            <OutlinedInput id="search-bar" placeholder="Search..." onKeyDown={handleKeyPress} onBlur={handleBlur}
+            value={input} onChange={(e) => setInput(e.target.value as string)} size={type === 'dense' ? 'small' : 'medium'}
+            slotProps={{input: {'aria-label': 'Search library'}}}
             startAdornment={
                 <InputAdornment position="start">
-                    <IconButton aria-label="Search" data-testid="searchBtn" className={classes.button} onClick={() => setSearch(input)} 
+                    <IconButton aria-label="Search" data-testid="searchBtn" sx={{'&:hover': {color: 'primary.main'}}} onClick={() => setSearch(input)}
                     edge="start" ref={searchRef}>
                         <SearchIcon />
                     </IconButton>
                 </InputAdornment>
             } endAdornment={
                 Boolean(input) && <InputAdornment position="end">
-                    <IconButton aria-label="Clear Search" data-testid="clearBtn" className={classes.button} onClick={() => {
+                    <IconButton aria-label="Clear Search" data-testid="clearBtn" sx={{'&:hover': {color: 'primary.main'}}} onClick={() => {
                         setInput('')
                         setSearch('')
                     }} edge="end">

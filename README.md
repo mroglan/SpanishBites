@@ -1,30 +1,56 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Spanish Bites
 
-## Getting Started
+Spanish literature library built with Next.js 16 (Pages Router), React 19, and
+[Content Collections](https://www.content-collections.dev/). No database,
+accounts, or paid access. The UI uses Material UI 9 with Emotion styling.
 
-First, run the development server:
+## Development
 
-```bash
+```sh
+nvm install
+nvm use
+npm ci
 npm run dev
-# or
-yarn dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`.nvmrc` and `package.json` require Node 26. Next.js uses its default Turbopack
+bundler in development and production. React 19 and the UI dependencies support normal npm peer dependency resolution;
+no legacy peer flags are required.
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+Open http://localhost:3000. For this machine's Tailscale preview:
+`npm run dev -- --hostname 100.67.135.31`.
 
-## Learn More
+## Content architecture
 
-To learn more about Next.js, take a look at the following resources:
+- `content/**/*.md`: Markdown and standard YAML frontmatter; no custom delimiters.
+- `content-collections.ts`: schemas, generated slugs, relationship validation.
+- `.content-collections/generated`: generated typed records, ignored by Git.
+- `src/content/catalog.ts`: direct slug maps and explicit page presentation models.
+- `src/content/types.ts`: presentation types derived from generated content types.
+- `src/content/schedule.ts`: synchronous date-based bite selection.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The Next.js plugin generates content during builds and watches files during
+normal development. Pages import generated data; there is no runtime filesystem
+reader, generic collection query, or content-fetching API. Schema/relationship
+errors are reported by Content Collections. The catalog composes only the data
+needed by the existing UI; source relationships remain slugs.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+Home and library use server rendering to select the current bite on each request.
+Their Next.js entry points return Promises as required by its API; content access
+is synchronous. Other content pages are statically generated.
 
-## Deploy on Vercel
+See [the editing guide](content/README.md) and [migration notes](docs/content-migration.md).
+The recovered JSON and Drive archive are not runtime dependencies. Drive material
+has not yet been imported.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/import?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Checks
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+```sh
+npm run typecheck
+npm test
+npm run build
+```
+
+Typecheck and tests generate content first, so they work on a fresh checkout.
+
+Component interaction tests use React Testing Library and Vitest.

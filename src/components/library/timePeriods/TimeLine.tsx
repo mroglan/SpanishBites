@@ -1,9 +1,8 @@
-import React from 'react'
-import {Event as dbEvent} from '../../../database/dbInterfaces'
+import {TimelineEvent as dbEvent} from '../../../content/types'
 import styles from '../../../styles/Timeline.module.css'
-import {Box, Grid, Typography} from '@material-ui/core'
-import LocationOnIcon from '@material-ui/icons/LocationOn'
-import TextDisplay from '../../mui-rte/TextDisplay'
+import {Box, Grid, Typography} from '@mui/material'
+import LocationOnIcon from '@mui/icons-material/LocationOn'
+import TextDisplay from '../../markdown/TextDisplay'
 
 interface Event extends dbEvent {
     type: string;
@@ -27,10 +26,16 @@ export default function TimeLine({events}:Props) {
                                     {event.date}
                                 </Typography>
                             </Box>
-                            {event.location && <Box fontSize="1.1rem" pt={1}>
-                                <Grid container alignItems="center">
+                            {event.location && <Box
+                                sx={{
+                                    fontSize: "1.1rem",
+                                    pt: 1
+                                }}>
+                                <Grid container sx={{
+                                    alignItems: "center"
+                                }}>
                                     <LocationOnIcon color="secondary" fontSize="inherit" />
-                                    <Grid item>
+                                    <Grid>
                                         <Typography data-testid="eventLocation"  variant="body1">
                                             <em>{event.location}</em>
                                         </Typography>
@@ -50,5 +55,5 @@ export default function TimeLine({events}:Props) {
                 </div>
             ))}
         </div>
-    )
+    );
 }

@@ -32,3 +32,15 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# recovered fauna data (large, not source)
+/data-recovered
+
+# Content Collections generated output
+/.content-collections/
+*.tsbuildinfo
+
+# Browser test output
+
+# Managed by Next.js
+/next-env.d.ts

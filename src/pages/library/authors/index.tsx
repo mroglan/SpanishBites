@@ -1,21 +1,18 @@
-import { GetStaticPaths, GetStaticProps } from "next";
-import {DBAuthor, ClientAuthor} from '../../../database/dbInterfaces'
-import {getAllAuthors} from '../../../utils/authors'
+import {authorList} from '../../../content/catalog'
+import { GetStaticProps } from "next";
+import {AuthorSummary} from '../../../content/types'
 import styles from '../../../styles/ResourceList.module.css'
 import Head from 'next/head'
-import Link from 'next/link'
 import MainHeader from '../../../components/nav/MainHeader'
 import MainFooter from '../../../components/nav/MainFooter'
-import useSWR from 'swr'
 import Main from '../../../components/library/authors/indexPage/Main'
 
 interface Props {
-    authors: ClientAuthor[];
+    authors: AuthorSummary[];
 }
 
 export default function Authors({authors}:Props) {
 
-    const {data:user} = useSWR('/api/auth/getuser', {shouldRetryOnError: false})
 
     return (
         <>
@@ -24,7 +21,7 @@ export default function Authors({authors}:Props) {
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="none" user={user} />
+                    <MainHeader bg="none" />
                 </div>
                 <div>
                     <Main authors={authors} />
@@ -37,9 +34,9 @@ export default function Authors({authors}:Props) {
     )
 }
 
-export const getStaticProps:GetStaticProps = async () => {
+export const getStaticProps:GetStaticProps = () => {
 
-    const authors = await getAllAuthors()
+    const authors = authorList
 
     return {props: {authors}, revalidate: 1800}
 }

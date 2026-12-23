@@ -65,13 +65,13 @@
 
     .c1-text-container {
         max-width: none;
-        min-width: none;
+        min-width: 0;
         text-align: center;
         order: -1;
     }
 
     .c1-graphic-container {
-        min-width: none;
+        min-width: 0;
     }
 
     .c1-text-container > div {

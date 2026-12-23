@@ -1,12 +1,11 @@
-import React from 'react'
 import styles from '../../styles/Home.module.css'
-import {ClientSpanishBite} from '../../database/dbInterfaces'
-import {Typography} from '@material-ui/core'
+import {FeaturedBite} from '../../content/types'
+import {Typography} from '@mui/material'
 import BiteCard from '../library/bites/BiteCard'
 import LibraryGraphic from './LibraryGraphic'
 
 interface Props {
-    bite: ClientSpanishBite;
+    bite: FeaturedBite;
 }
 
 export default function Library({bite}:Props) {

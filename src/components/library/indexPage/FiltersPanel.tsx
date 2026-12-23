@@ -1,8 +1,8 @@
-import React, {useState, useReducer, useContext, useMemo} from 'react'
+import {useState, useReducer, useContext} from 'react'
 import styles from '../../../styles/Library.module.css'
-import {Grid, Typography, Box, FormControl, Select, MenuItem, InputLabel, TextField} from '@material-ui/core'
-import Autocomplete from '@material-ui/lab/Autocomplete'
-import {ClientUnpopulatedAuthor, ClientUnpopulatedBook, ClientGenre, ClientTimePeriod} from '../../../database/dbInterfaces'
+import {Grid, Typography, Box, FormControl, Select, MenuItem, InputLabel, TextField} from '@mui/material'
+import Autocomplete from '@mui/material/Autocomplete'
+import {AuthorCard, BookCard, Genre, TimePeriod} from '../../../content/types'
 
 import {LibraryItemsContext} from './Main'
 import {GrayDenseButton, BlueDenseButton} from '../../items/buttons'
@@ -16,7 +16,6 @@ export interface Filters {
     genres: string[];
     books: string[];
     bite: boolean;
-    favorites: boolean;
 }
 
 export const initialFilters = {
@@ -27,14 +26,13 @@ export const initialFilters = {
     authors: [],
     genres: [],
     books: [],
-    bite: false,
-    favorites: false
+    bite: false
 }
 
 function filtersReducer(state, {type, payload}:{type:string;payload:string|string[];}) {
     switch(type) {
         case 'CHANGE_LIBRARY_ITEM':
-            return {...initialFilters, libraryItem: payload, favorites: state.favorites}
+            return {...initialFilters, libraryItem: payload}
         case 'CHANGE_TIME_PERIODS':
             return {...state, timePeriods: payload}
         case 'CHANGE_BIRTHDATE':
@@ -55,7 +53,7 @@ function filtersReducer(state, {type, payload}:{type:string;payload:string|strin
 interface TimePeriodSelectProps {
     value: string[];
     dispatch: any;
-    periods: ClientTimePeriod[];
+    periods: TimePeriod[];
 }
 
 interface LifeSpanProps {
@@ -67,189 +65,200 @@ interface LifeSpanProps {
 interface AuthorSelectProps {
     value: string[];
     dispatch: any;
-    authors: ClientUnpopulatedAuthor[];
+    authors: AuthorCard[];
 }
 
 interface GenreSelectProps {
     value: string[];
     dispatch: any;
-    genres: ClientGenre[];
+    genres: Genre[];
 }
 
 interface BookSelectProps {
     value: string[];
     dispatch: any;
-    books: ClientUnpopulatedBook[];
+    books: BookCard[];
 }
 
 export function BookSelect({value, dispatch, books}:BookSelectProps) {
 
-    const options = books.map(book => ({_id: book._id, label: book.title}))
+    const options = books.map(book => ({slug: book.slug, label: book.title}))
 
-    const valArray = value.map(val => options.find(option => option._id === val))
+    const valArray = value.map(val => options.find(option => option.slug === val))
 
-    const updateFilter = (e, values:{_id:string;label:string}[]) => {
-        const ids = values.map(value => value._id)
+    const updateFilter = (e, values:{slug:string;label:string}[]) => {
+        const ids = values.map(value => value.slug)
         dispatch({type: 'CHANGE_BOOKS', payload: ids})
     }
 
     return (
-        <Grid container alignItems="center" wrap="nowrap" spacing={3}>
-            <Grid style={{minWidth: 130}} item>
+        <Grid container wrap="nowrap" spacing={3} sx={{
+            alignItems: "center"
+        }}>
+            <Grid style={{minWidth: 130}}>
                 <Typography className={styles['text-faded']} variant="body1">
                     <InputLabel htmlFor="book-input">
                         From book(s)
                     </InputLabel>
                 </Typography>
             </Grid>
-            <Grid style={{flexGrow: 1}} item>
+            <Grid style={{flexGrow: 1}}>
                 <FormControl fullWidth>
                     <Autocomplete multiple id="book-input" options={options} getOptionLabel={(option:any) => option.label}
-                    getOptionSelected={(option, value) => option._id === value._id} ListboxProps={{'data-testid': 'book-options'}}
+                    isOptionEqualToValue={(option, value) => option.slug === value.slug}
                     renderInput={(params) => (
                         <TextField {...params} variant="standard" />
                     )} onChange={updateFilter} value={valArray} data-testid="book-select-input"
-                    /> 
+                    />
                 </FormControl>
             </Grid>
         </Grid>
-    )
+    );
 }
 
 export function GenreSelect({value, dispatch, genres}:GenreSelectProps) {
 
-    const options = genres.map(genre => ({_id: genre._id, label: genre.name}))
+    const options = genres.map(genre => ({slug: genre.slug, label: genre.name}))
 
-    const valArray = value.map(val => options.find(option => option._id === val))
+    const valArray = value.map(val => options.find(option => option.slug === val))
 
-    const updateFilter = (e, values:{_id:string;label:string;}[]) => {
-        const ids = values.map(value => value._id)
+    const updateFilter = (e, values:{slug:string;label:string;}[]) => {
+        const ids = values.map(value => value.slug)
         dispatch({type: 'CHANGE_GENRES', payload: ids})
     }
 
     return (
-        <Grid container alignItems="center" wrap="nowrap" spacing={3}>
-            <Grid style={{minWidth: 130}} item>
+        <Grid container wrap="nowrap" spacing={3} sx={{
+            alignItems: "center"
+        }}>
+            <Grid style={{minWidth: 130}}>
                 <Typography className={styles['text-faded']} variant="body1">
                     <InputLabel htmlFor="genre-input">
                         With genre(s)
                     </InputLabel>
                 </Typography>
             </Grid>
-            <Grid style={{flexGrow: 1}} item>
+            <Grid style={{flexGrow: 1}}>
                 <FormControl fullWidth>
                     <Autocomplete multiple id="genre-input" options={options} getOptionLabel={(option:any) => option.label}
-                    getOptionSelected={(option, value) => option._id === value._id}
+                    isOptionEqualToValue={(option, value) => option.slug === value.slug}
                     renderInput={(params) => (
                         <TextField {...params} variant="standard" />
                     )} onChange={updateFilter} value={valArray}
-                    /> 
+                    />
                 </FormControl>
             </Grid>
         </Grid>
-    )
+    );
 }
 
 export function AuthorSelect({value, dispatch, authors}:AuthorSelectProps) {
 
-    const options = authors.map(author => ({_id: author._id, label: author.firstName + ' ' + author.lastName}))
+    const options = authors.map(author => ({slug: author.slug, label: author.firstName + ' ' + author.lastName}))
 
-    const valArray = value.map(val => options.find(option => option._id === val))
+    const valArray = value.map(val => options.find(option => option.slug === val))
 
-    const updateFilter = (e, values:{_id:string;label:string;}[]) => {
-        const ids = values.map(value => value._id)
+    const updateFilter = (e, values:{slug:string;label:string;}[]) => {
+        const ids = values.map(value => value.slug)
         dispatch({type: 'CHANGE_AUTHORS', payload: ids})
     }
 
     return (
-        <Grid container alignItems="center" wrap="nowrap" spacing={3}>
-            <Grid item>
+        <Grid container wrap="nowrap" spacing={3} sx={{
+            alignItems: "center"
+        }}>
+            <Grid>
                 <Typography className={styles['text-faded']} variant="body1">
                     <InputLabel htmlFor="author-input">
                         By
                     </InputLabel>
                 </Typography>
             </Grid>
-            <Grid style={{flexGrow: 1}} item>
+            <Grid style={{flexGrow: 1}}>
                 <FormControl fullWidth>
                     <Autocomplete multiple id="author-input" options={options} getOptionLabel={(option:any) => option.label}
-                    getOptionSelected={(option, value) => option._id === value._id}
+                    isOptionEqualToValue={(option, value) => option.slug === value.slug}
                     renderInput={(params) => (
                         <TextField {...params} variant="standard" />
                     )} onChange={updateFilter} value={valArray}
-                    /> 
+                    />
                 </FormControl>
             </Grid>
         </Grid>
-    )
+    );
 }
 
 export function LifeSpan({birthDate, deathDate, dispatch}:LifeSpanProps) {
 
     return (
-        <Grid container wrap="nowrap" alignItems="center" spacing={3}>
-            <Grid style={{minWidth: 140}} item>
+        <Grid container wrap="nowrap" spacing={3} sx={{
+            alignItems: "center"
+        }}>
+            <Grid style={{minWidth: 140}}>
                 <Typography className={styles['text-faded']} variant="body1">
                     <InputLabel htmlFor="birthdate-input">
                         Who lived from
                     </InputLabel>
                 </Typography>
             </Grid>
-            <Grid style={{flexGrow: 1}} item>
+            <Grid style={{flexGrow: 1}}>
                 <TextField variant="standard" id="birthdate-input" value={birthDate}  fullWidth
                 onChange={(e) => e.target.value.length < 5 && dispatch({type: 'CHANGE_BIRTHDATE', payload: e.target.value})} />
             </Grid>
-            <Grid item>
+            <Grid>
                 <Typography className={styles['text-faded']} variant="body1">
                     <InputLabel htmlFor="deathdate-input">
                         to
                     </InputLabel>
                 </Typography>
             </Grid>
-            <Grid style={{flexGrow: 1}} item>
+            <Grid style={{flexGrow: 1}}>
                 <TextField variant="standard" id="deathdate-input" value={deathDate} fullWidth
                 onChange={(e) => e.target.value.length < 5 && dispatch({type: 'CHANGE_DEATHDATE', payload: e.target.value})} />
             </Grid>
         </Grid>
-    )
+    );
 }
 
 export function TimePeriodSelect({value, dispatch, periods}:TimePeriodSelectProps) {
 
-    const options = [...periods.map(period => ({_id: period._id, title: period.name,
+    const options = [...periods.map(period => ({slug: period.slug, title: period.name,
          label: `${period.name} (${period.dateRange[0]}-${period.dateRange[1]})`}))]
 
-    const valArray = value.map(val => options.find(option => option._id === val))
+    const valArray = value.map(val => options.find(option => option.slug === val))
 
-    const updateFilter = (e, values:{_id:string,label:string,title:string}[]) => {
-        const ids = values.map(value => value._id)
+    const updateFilter = (e, values:{slug:string,label:string,title:string}[]) => {
+        const ids = values.map(value => value.slug)
         dispatch({type: 'CHANGE_TIME_PERIODS', payload: ids})
     }
 
     return (
-        <Grid container alignItems="center" wrap="nowrap" spacing={3}>
-            <Grid style={{minWidth: 100}} item>
+        <Grid container wrap="nowrap" spacing={3} sx={{
+            alignItems: "center"
+        }}>
+            <Grid style={{minWidth: 100}}>
                 <Typography className={styles['text-faded']} variant="body1">
                     <InputLabel htmlFor="time-period-input">
                         From time period(s)
                     </InputLabel>
                 </Typography>
             </Grid>
-            <Grid style={{flexGrow: 1}} item>
+            <Grid style={{flexGrow: 1}}>
                 <FormControl fullWidth>
                     <Autocomplete multiple id="time-period-input" options={options} getOptionLabel={(option:any) => option.title}
-                    getOptionSelected={(option, value) => option._id === value._id}
+                    isOptionEqualToValue={(option, value) => option.slug === value.slug}
                     renderInput={(params) => (
                         <TextField {...params} variant="standard" />
-                    )} onChange={updateFilter} 
-                    renderOption={(option) => {
-                        return <option key={option._id} value={option}>{option.label}</option>
+                    )} onChange={updateFilter}
+                    renderOption={(props, option) => {
+                        const {key, ...rest} = props
+                        return <li key={key} {...rest}>{option.label}</li>
                     }} value={valArray}
-                    /> 
+                    />
                 </FormControl>
             </Grid>
         </Grid>
-    )
+    );
 }
 
 export default function FilterPanel({filters:startFilters, setFilters, closeFilters}) {
@@ -266,18 +275,22 @@ export default function FilterPanel({filters:startFilters, setFilters, closeFilt
 
     return (
         <div>
-            <Box px={0}>
-                <Grid container alignItems="center" spacing={3}>
-                    <Grid item>
+            <Box sx={{
+                px: 0
+            }}>
+                <Grid container spacing={3} sx={{
+                    alignItems: "center"
+                }}>
+                    <Grid>
                         <Typography className={styles['text-faded']} variant="body1">
                             <InputLabel id="library-item-label">
                                 Searching for
                             </InputLabel>
                         </Typography>
                     </Grid>
-                    <Grid style={{flexGrow: 1}} item>
+                    <Grid style={{flexGrow: 1}}>
                         <FormControl fullWidth>
-                            <Select labelId="library-item-label" value={filters.libraryItem} 
+                            <Select labelId="library-item-label" value={filters.libraryItem}
                             onChange={(e) => dispatch({type: 'CHANGE_LIBRARY_ITEM', payload: e.target.value as string})}>
                                 <MenuItem value="none">All Categories</MenuItem>
                                 <MenuItem value="authors">Authors</MenuItem>
@@ -323,14 +336,22 @@ export default function FilterPanel({filters:startFilters, setFilters, closeFilt
                     <TimePeriodSelect value={filters.timePeriods} dispatch={dispatch} periods={libraryItems.timePeriods} />
                 </Box>
             </Box>}
-            <Box mt={3}>
-                <Grid container spacing={3} justify="flex-end" alignItems="center">
-                    <Grid item>
+            <Box sx={{
+                mt: 3
+            }}>
+                <Grid
+                    container
+                    spacing={3}
+                    sx={{
+                        justifyContent: "flex-end",
+                        alignItems: "center"
+                    }}>
+                    <Grid>
                         <GrayDenseButton data-testid="filterspanel-cancel" disabled={saving} onClick={closeFilters}>
                             Cancel
                         </GrayDenseButton>
                     </Grid>
-                    <Grid item>
+                    <Grid>
                         <BlueDenseButton data-testid="filterspanel-save" disabled={saving} onClick={() => saveChanges()}>
                             Save Filters
                         </BlueDenseButton>
@@ -338,5 +359,5 @@ export default function FilterPanel({filters:startFilters, setFilters, closeFilt
                 </Grid>
             </Box>
         </div>
-    )
+    );
 }

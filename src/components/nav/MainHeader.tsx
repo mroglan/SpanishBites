@@ -1,28 +1,23 @@
-import React, {useState} from 'react'
-import {ClientCookieUser} from '../../database/dbInterfaces'
-import {Box, Typography, Grid, Divider, Paper, Drawer, List, ListItem} from '@material-ui/core'
-import {makeStyles} from '@material-ui/core/styles'
+import {useState} from 'react'
+import {Box, Typography, Grid, Divider, Paper, Drawer, List, ListItemButton} from '@mui/material'
 import Link from 'next/link'
 import styles from '../../styles/Header.module.css'
-import UserNavDropdown from './UserNavDropdown'
-import {BlueDenseButton, BluePrimaryIconButton} from '../items/buttons'
-import MenuIcon from '@material-ui/icons/Menu';
+import {BluePrimaryIconButton} from '../items/buttons'
+import MenuIcon from '@mui/icons-material/Menu';
 import Router from 'next/router'
-import {logout} from '../../utils/auth'
 
 interface Props {
     bg: string;
-    user?: ClientCookieUser;
 }
 
 const navItems = [
     {name: 'About', link: '/about'},
-    {name: 'Book Club', link: '/bookclub'},
     {name: 'Library', link: '/library'},
-    {name: 'Premium', link: '/premium'}
+    {name: 'Blog', link: '/maria/blog'},
+
 ]
 
-function HeaderContent({user, bg}) {
+function HeaderContent({bg}) {
 
     const [openDrawer, setOpenDrawer] = useState(false)
 
@@ -33,54 +28,57 @@ function HeaderContent({user, bg}) {
     }
 
     return (
-        <Box py={2} className={styles['main-root']} textAlign="center" style={{background: bg}}>
-            <Grid container alignItems="center" justify="space-between">
-                <Grid item>
-                    <Link href="/">
-                        <a className={styles.link}>
-                            <Grid container wrap="nowrap" spacing={1} alignItems="center">
-                                <Grid item>
-                                    <img src="/logo3.svg" title="Spanish Bites" style={{width: 40, height: 40}} />
-                                </Grid>
-                                <Grid item>
-                                    <Typography className={styles.title} variant="h4" component="h1">
-                                        Spanish Bites
-                                    </Typography>
-                                </Grid>
+        <Box
+            className={styles['main-root']}
+            style={{background: bg}}
+            sx={{
+                py: 2,
+                textAlign: "center"
+            }}>
+            <Grid
+                container
+                sx={{
+                    alignItems: "center",
+                    justifyContent: "space-between"
+                }}>
+                <Grid>
+                    <Link href="/" className={styles.link}>
+
+                        <Grid container wrap="nowrap" spacing={1} sx={{
+                            alignItems: "center"
+                        }}>
+                            <Grid>
+                                <img src="/logo3.svg" title="Spanish Bites" style={{width: 40, height: 40}} />
                             </Grid>
-                        </a>
+                            <Grid>
+                                <Typography className={styles.title} variant="h4" component="h1">
+                                    Spanish Bites
+                                </Typography>
+                            </Grid>
+                        </Grid>
+
                     </Link>
                 </Grid>
-                <Grid className={styles['large-screen-content']} item>
-                    <Grid container wrap="nowrap" spacing={3} alignItems="center">
+                <Grid className={styles['large-screen-content']}>
+                    <Grid container wrap="nowrap" spacing={3} sx={{
+                        alignItems: "center"
+                    }}>
                         {navItems.map(item => (
-                            <Grid key={item.name} item>
+                            <Grid key={item.name}>
                                 <Link href={item.link}>
-                                    <a>
-                                        <Typography variant="h6" className={styles.link}>
-                                            {item.name}
-                                        </Typography>
-                                    </a>
+
+                                    <Typography variant="h6" className={styles.link}>
+                                        {item.name}
+                                    </Typography>
+
                                 </Link>
                             </Grid>
                         ))}
-                        {user ? <Grid item>
-                            <UserNavDropdown user={user} />
-                        </Grid> : <Grid style={{marginLeft: '1rem'}} item>
-                            <Link href="/login">
-                                <a>
-                                    <BlueDenseButton>
-                                        <Typography variant="body1">
-                                            Sign in
-                                        </Typography>
-                                    </BlueDenseButton>
-                                </a>
-                            </Link>
-                        </Grid>}
+
                     </Grid>
                 </Grid>
-                <Grid className={styles['small-screen-content']} item>
-                    <BluePrimaryIconButton onClick={() => setOpenDrawer(true)} >
+                <Grid className={styles['small-screen-content']}>
+                    <BluePrimaryIconButton aria-label="Open navigation" onClick={() => setOpenDrawer(true)} >
                         <MenuIcon />
                     </BluePrimaryIconButton>
                 </Grid>
@@ -89,57 +87,34 @@ function HeaderContent({user, bg}) {
             open={openDrawer} onClose={() => setOpenDrawer(false)}>
                 <List className={styles['drawer-list']}>
                     {navItems.map(item => (
-                        <ListItem key={item.name} button onClick={() => redirectTo(item.link)}>
+                        <ListItemButton key={item.name} onClick={() => redirectTo(item.link)}>
                             <Typography className={styles.link} variant="h6">
                                 {item.name}
                             </Typography>
-                        </ListItem>
+                        </ListItemButton>
                     ))}
                     <Divider style={{margin: '.5rem 0'}} />
-                        {user ? <>
-                            <ListItem button onClick={() => redirectTo('/dashboard')}>
-                                <Typography color="primary" variant="h6">
-                                    Dashboard
-                                </Typography>
-                            </ListItem>
-                            <ListItem button onClick={() => redirectTo('/profile')}>
-                                <Typography color="primary" variant="h6">
-                                    My Profile
-                                </Typography>
-                            </ListItem>
-                            <Divider style={{margin: '.5rem 0'}} />
-                            <ListItem button onClick={() => logout()}>
-                                <Typography className={styles.link} variant="h6">
-                                    Logout
-                                </Typography>
-                            </ListItem>
-                        </> : <ListItem>
-                            <BlueDenseButton onClick={() => redirectTo('/login')}>
-                                <Typography variant="body1">
-                                    Sign in
-                                </Typography>
-                            </BlueDenseButton>
-                        </ListItem>}
+
                 </List>
             </Drawer>
         </Box>
-    )
+    );
 }
 
-export default function Header({bg, user}:Props) {
+export default function Header({bg}:Props) {
 
     if(bg === 'none') {
         const background = 'hsl(50, 100%, 97%)'
         return (
             <Paper style={{background}} square elevation={3}>
-                <HeaderContent bg={background} user={user} />
+                <HeaderContent bg={background} />
             </Paper>
         )
     }
 
     return (
         <Box>
-            <HeaderContent bg={bg} user={user} />
+            <HeaderContent bg={bg} />
         </Box>
     )
 }

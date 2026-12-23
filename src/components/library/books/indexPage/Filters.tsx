@@ -1,6 +1,5 @@
-import React from 'react'
-import {Dispatch, useState, useMemo, useEffect} from 'react'
-import {Box, Grid, FormControl, InputLabel, Select, MenuItem} from '@material-ui/core'
+import {Dispatch, useState, useEffect} from 'react'
+import {Box, Grid, FormControl, InputLabel, Select, MenuItem} from '@mui/material'
 import {PrimarySearchBar} from '../../../items/searchBars'
 
 interface Props {
@@ -18,11 +17,13 @@ export default function Filters({filters, dispatch}:Props) {
 
     return (
         <Box>
-            <Grid container spacing={3} alignItems="center">
-                <Grid item>
+            <Grid container spacing={3} sx={{
+                alignItems: "center"
+            }}>
+                <Grid>
                     <PrimarySearchBar search={search} setSearch={setSearch} />
                 </Grid>
-                <Grid item>
+                <Grid>
                     <FormControl style={{minWidth: 100}} variant="outlined">
                         <InputLabel id="mode-label">View mode</InputLabel>
                         <Select labelId="mode-label" label="View mode" value={filters.mode} inputProps={{'data-testid': 'view-mode-input'}}
@@ -34,5 +35,5 @@ export default function Filters({filters, dispatch}:Props) {
                 </Grid>
             </Grid>
         </Box>
-    )
+    );
 }

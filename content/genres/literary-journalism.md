@@ -1,0 +1,4 @@
+---
+name: Literary journalism
+---
+
