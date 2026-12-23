@@ -39,19 +39,6 @@ export default function MainFooter() {
 
                             </Link>
                         </Box>
-                        <Box
-                            sx={{
-                                mb: 0,
-                                pl: "42px"
-                            }}>
-                            <Link href="/contact-us" className={styles.link}>
-
-                                <SecondaryLink style={{fontSize: 18}} variant="button">
-                                    Contact us
-                                </SecondaryLink>
-
-                            </Link>
-                        </Box>
                         <Box sx={{
                             mb: 1
                         }}>
