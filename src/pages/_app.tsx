@@ -10,6 +10,7 @@ import axios from 'axios'
 import Nprogress from 'nprogress'
 import 'nprogress/nprogress.css'
 import Router from 'next/router'
+import { Analytics } from '@vercel/analytics/next'
 
 Nprogress.configure({showSpinner: false})
 
@@ -54,6 +55,8 @@ export default class MyApp extends App {
             `}</style>
 
               <Component {...pageProps} />
+              {/* Production only: preview deployments would also count toward the usage quota. */}
+              {process.env.NEXT_PUBLIC_VERCEL_ENV === 'production' && <Analytics />}
 
         </ThemeProvider>
       </AppCacheProvider>
