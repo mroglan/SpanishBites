@@ -33,7 +33,7 @@ export default function PopoutSidebar({setFilters, filters}:Props) {
                     </BlueDenseButton>
                 </Grid>
             </Grid>
-            <Popper open={Boolean(anchorEl)} anchorEl={anchorEl} role="nav" transition style={{zIndex: 501}} placement="top">
+            <Popper open={Boolean(anchorEl)} anchorEl={anchorEl} role="nav" style={{zIndex: 2001}} placement="top">
                 <Paper elevation={3} className={`${styles['sidebar']} ${styles['popup']}`}>
                     <ClickAwayListener onClickAway={handleClose}>
                         <div>
