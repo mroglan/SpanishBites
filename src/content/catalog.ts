@@ -41,6 +41,9 @@ export function passageDetail(slug: string) {
     return p ? {...withoutMeta(p), commentary: p.content, book: bookDetail(p.bookSlug), authors: p.authorSlugs.map(authorDetail)} : null
 }
 export const authorList = allAuthors.map(a => authorSummary(a.slug))
+// Chronological by start year, as on the old site; on a tie the longer period comes first.
+const endYear = (p: {dateRange: string[]}) => Number(p.dateRange[1]) || Infinity
 export const timePeriods = allTimePeriods.map(withoutMeta)
+    .sort((a, b) => Number(a.dateRange[0]) - Number(b.dateRange[0]) || endYear(b) - endYear(a))
 export const genres = allGenres.map(withoutMeta)
 export const blogPosts = [...allBlogPosts].sort((a,b) => b.releaseDate.localeCompare(a.releaseDate))
