@@ -1,4 +1,4 @@
-import {AuthorDetail} from '../../../../content/types'
+import {AuthorSummary} from '../../../../content/types'
 import {Box, Typography} from '@mui/material'
 import Link from 'next/link'
 import {PrimaryLink} from '../../../items/links'
@@ -10,10 +10,10 @@ import {matchesSearch} from '../../../../utils/regex'
 import ListItem from '../../basic/ListItem'
 
 interface Props {
-    authors: AuthorDetail[];
+    authors: AuthorSummary[];
 }
 
-interface Author extends AuthorDetail {
+interface Author extends AuthorSummary {
     numDOB: number;
     numDOD: number;
 }

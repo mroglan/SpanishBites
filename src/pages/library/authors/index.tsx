@@ -1,6 +1,6 @@
 import {authorList} from '../../../content/catalog'
 import { GetStaticProps } from "next";
-import {AuthorDetail} from '../../../content/types'
+import {AuthorSummary} from '../../../content/types'
 import styles from '../../../styles/ResourceList.module.css'
 import Head from 'next/head'
 import MainHeader from '../../../components/nav/MainHeader'
@@ -8,7 +8,7 @@ import MainFooter from '../../../components/nav/MainFooter'
 import Main from '../../../components/library/authors/indexPage/Main'
 
 interface Props {
-    authors: AuthorDetail[];
+    authors: AuthorSummary[];
 }
 
 export default function Authors({authors}:Props) {
