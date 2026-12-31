@@ -1,8 +1,7 @@
-import MainHeader from '../../components/nav/MainHeader'
-import MainFooter from '../../components/nav/MainFooter'
-import Main from '../../components/about/Main'
 import styles from '../../styles/Basic.module.css'
 import Head from 'next/head'
+import MainHeader from '../../components/nav/MainHeader'
+import Main from '../../components/maria/about/Main'
 
 export default function About() {
 
@@ -10,17 +9,16 @@ export default function About() {
     return (
         <>
             <Head>
-                <title>About Spanish Bites</title>
+                <title>
+                    About Me and Spanish Bites     
+                </title> 
             </Head>
             <div className={styles.root}>
                 <div className={styles.header}>
-                    <MainHeader bg="hsl(50, 100%, 80%)" />
+                    <MainHeader bg="none" />
                 </div>
                 <div className={styles.main}>
-                    <Main />
-                </div>
-                <div className={styles.footer}>
-                    <MainFooter />
+                    <Main /> 
                 </div>
             </div>
         </>

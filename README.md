@@ -35,9 +35,8 @@ reader, generic collection query, or content-fetching API. Schema/relationship
 errors are reported by Content Collections. The catalog composes only the data
 needed by the existing UI; source relationships remain slugs.
 
-Home and library use server rendering to select the current bite on each request.
-Their Next.js entry points return Promises as required by its API; content access
-is synchronous. Other content pages are statically generated.
+The library page selects the current bite and regenerates at most every 30 minutes.
+Content access is synchronous. Other content pages are statically generated.
 
 See [the editing guide](content/README.md) and [migration notes](docs/content-migration.md).
 The recovered JSON and Drive archive are not runtime dependencies. Drive material

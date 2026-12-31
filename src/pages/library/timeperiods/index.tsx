@@ -4,7 +4,6 @@ import {TimePeriod, AuthorCard, BookCard} from '../../../content/types'
 import Head from 'next/head'
 import styles from '../../../styles/ResourceList.module.css'
 import MainHeader from '../../../components/nav/MainHeader'
-import MainFooter from '../../../components/nav/MainFooter'
 import Main from '../../../components/library/timePeriods/indexPage/Main'
 
 interface Props {
@@ -27,9 +26,6 @@ export default function TimePeriods({timePeriods, authors, books}:Props) {
                 </div>
                 <div>
                     <Main timePeriods={timePeriods} authors={authors} books={books} />
-                </div>
-                <div>
-                    <MainFooter />
                 </div>
             </div>
         </>

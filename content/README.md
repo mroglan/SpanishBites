@@ -63,6 +63,6 @@ December 31, 2035 and cycles through every bite in a shuffled order, so no bite
 repeats until all have been shown. Most bites were imported from the author's
 original Word documents; edit or replace entries freely.
 
-Unscheduled dates show no bite. A reference to a missing bite is an error. Home
-and library pages are static and regenerate at most every 30 minutes, so the new
+Unscheduled dates show no bite. A reference to a missing bite is an error. The
+library page is static and regenerates at most every 30 minutes, so the new
 bite can appear up to 30 minutes after midnight. Already-open tabs need a refresh.

@@ -4,7 +4,6 @@ import {PassageCard} from '../../../content/types'
 import styles from '../../../styles/ResourceList.module.css'
 import Head from 'next/head'
 import MainHeader from '../../../components/nav/MainHeader'
-import MainFooter from '../../../components/nav/MainFooter'
 import Main from '../../../components/library/passages/indexPage/Main'
 
 interface Props {
@@ -25,9 +24,6 @@ export default function Passages({passages}:Props) {
                 </div>
                 <div>
                     <Main passages={passages} />
-                </div>
-                <div>
-                    <MainFooter />
                 </div>
             </div>
         </>

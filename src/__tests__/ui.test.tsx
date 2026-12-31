@@ -1,5 +1,5 @@
 import React from 'react'
-import {render, screen, fireEvent} from '@testing-library/react'
+import {render, screen, fireEvent, within} from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import {ThemeProvider} from '@mui/material/styles'
 import {theme} from '../theme'
@@ -154,9 +154,11 @@ it('switches passage text between Spanish, English and vocabulary',async()=>{
     await userEvent.click(screen.getByRole('tab',{name:'English'}));expect(screen.getByText('English text')).toBeVisible()
     await userEvent.click(screen.getByRole('tab',{name:'Vocab'}));expect(screen.getByText('hola')).toBeVisible();expect(screen.getByText('hello')).toBeVisible()
 })
-it('home presents the free library and scheduled bite',()=>{
-    renderUI(<Home bite={bite} />)
+it('home links to the library, blog and Substack',()=>{
+    renderUI(<Home />)
     expect(screen.getByRole('heading',{name:'Bite Size Spanish Literature'})).toBeVisible()
     expect(screen.getByRole('link',{name:'Explore the Library'})).toHaveAttribute('href','/library')
-    expect(screen.getByTestId('bite-desc')).toHaveTextContent('Caesura');expect(screen.queryByText('Sign in')).not.toBeInTheDocument()
+    const writing=within(screen.getByText(/or check out Maria/))
+    expect(writing.getByRole('link',{name:'Blog'})).toHaveAttribute('href','/maria/blog')
+    expect(writing.getByRole('link',{name:'Substack'})).toHaveAttribute('href','https://substack.com/@mariacmelendez?utm_source=about-page')
 })
