@@ -1,7 +1,8 @@
 import styles from '../../styles/Home.module.css'
-import {Box, Typography, Grid, useMediaQuery} from '@mui/material'
-import {BluePrimaryButton, BlueSecondaryButton} from '../items/buttons'
+import {Box, Typography, useMediaQuery} from '@mui/material'
+import {BluePrimaryButton} from '../items/buttons'
 import Link from 'next/link'
+import {SUBSTACK_URL} from '../../links'
 
 const bannerImage = (mobile:boolean, small:boolean) => {
     if(mobile) return '/landingPage/donQuijote4.png'
@@ -34,36 +35,22 @@ export default function Banner() {
                             </Typography>
                         </Box>
                         <Box sx={{
-                            mt: 3
+                            mt: 4,
+                            textAlign: "center"
                         }}>
-                            <Grid container spacing={3} sx={{
-                                justifyContent: "center"
-                            }}>
-                                <Grid>
-                                    <Link href="/library" className={styles.link}>
-
-                                        <BluePrimaryButton variant="contained">
-                                            <Typography variant="body1" sx={{
-                                                color: "inherit"
-                                            }}>
-                                                Explore the Library
-                                            </Typography>
-                                        </BluePrimaryButton>
-
-                                    </Link>
-                                </Grid>
-                                <Grid>
-                                    <Link href="/about" className={styles.link}>
-
-                                        <BlueSecondaryButton variant="outlined">
-                                            <Typography variant="body1" >
-                                                Learn More
-                                            </Typography>
-                                        </BlueSecondaryButton>
-
-                                    </Link>
-                                </Grid>
-                            </Grid>
+                            <Link href="/library" className={styles.link}>
+                                <BluePrimaryButton variant="contained">
+                                    <Typography variant="body1" sx={{
+                                        color: "inherit"
+                                    }}>
+                                        Explore the Library
+                                    </Typography>
+                                </BluePrimaryButton>
+                            </Link>
+                            <Typography variant="body1" className={styles['writing-links']}>
+                                or check out Maria&rsquo;s <Link href="/maria/blog">Blog</Link> and{' '}
+                                <Link href={SUBSTACK_URL} target="_blank" rel="noopener">Substack</Link>
+                            </Typography>
                         </Box>
                     </Box>
                 </div>

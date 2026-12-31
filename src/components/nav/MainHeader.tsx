@@ -1,31 +1,30 @@
 import {useState} from 'react'
-import {Box, Typography, Grid, Divider, Paper, Drawer, List, ListItemButton} from '@mui/material'
+import {Box, Typography, Grid, Paper, Drawer, List, ListItemButton} from '@mui/material'
 import Link from 'next/link'
 import styles from '../../styles/Header.module.css'
 import {BluePrimaryIconButton} from '../items/buttons'
 import MenuIcon from '@mui/icons-material/Menu';
-import Router from 'next/router'
+import {SUBSTACK_URL} from '../../links'
 
 interface Props {
     bg: string;
 }
 
-const navItems = [
+const navItems: {name:string; link:string; external?:boolean}[] = [
     {name: 'About', link: '/about'},
     {name: 'Library', link: '/library'},
     {name: 'Blog', link: '/maria/blog'},
-
+    {name: 'Substack', link: SUBSTACK_URL, external: true},
 ]
+
+const linkProps = (item:typeof navItems[number]) => ({
+    href: item.link,
+    ...(item.external && {target: '_blank', rel: 'noopener'})
+})
 
 function HeaderContent({bg}) {
 
     const [openDrawer, setOpenDrawer] = useState(false)
-
-    const redirectTo = (pathname:string) => {
-        Router.push({
-            pathname
-        })
-    }
 
     return (
         <Box
@@ -65,7 +64,7 @@ function HeaderContent({bg}) {
                     }}>
                         {navItems.map(item => (
                             <Grid key={item.name}>
-                                <Link href={item.link}>
+                                <Link {...linkProps(item)}>
 
                                     <Typography variant="h6" className={styles.link}>
                                         {item.name}
@@ -87,14 +86,12 @@ function HeaderContent({bg}) {
             open={openDrawer} onClose={() => setOpenDrawer(false)}>
                 <List className={styles['drawer-list']}>
                     {navItems.map(item => (
-                        <ListItemButton key={item.name} onClick={() => redirectTo(item.link)}>
+                        <ListItemButton key={item.name} component={Link} {...linkProps(item)} onClick={() => setOpenDrawer(false)}>
                             <Typography className={styles.link} variant="h6">
                                 {item.name}
                             </Typography>
                         </ListItemButton>
                     ))}
-                    <Divider style={{margin: '.5rem 0'}} />
-
                 </List>
             </Drawer>
         </Box>

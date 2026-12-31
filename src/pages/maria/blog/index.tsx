@@ -3,7 +3,6 @@ import Head from 'next/head'
 import {GetStaticProps} from 'next'
 import styles from '../../../styles/Basic.module.css'
 import MainHeader from '../../../components/nav/MainHeader'
-import MainFooter from '../../../components/nav/MainFooter'
 import Main from '../../../components/maria/blog/indexPage/Main'
 
 export default function Blog({posts}) {
@@ -20,9 +19,6 @@ export default function Blog({posts}) {
                 </div>
                 <div className={styles.main}>
                     <Main posts={posts} />
-                </div>
-                <div className={styles.footer}>
-                    <MainFooter />
                 </div>
             </div>
         </>

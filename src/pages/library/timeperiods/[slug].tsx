@@ -5,7 +5,6 @@ import Head from 'next/head'
 import styles from '../../../styles/Resource.module.css'
 import {Box, Typography} from '@mui/material'
 import MainHeader from '../../../components/nav/MainHeader'
-import MainFooter from '../../../components/nav/MainFooter'
 import Organizer from '../../../components/library/timePeriods/Organizer'
 import ResourceNotFound from '../../../components/error/ResourceNotFound'
 
@@ -42,9 +41,6 @@ export default function TimePeriod({timePeriod}:Props) {
                     }}>
                         <Organizer spainEvents={timePeriod.spainEvents} worldEvents={timePeriod.worldEvents} />
                     </Box>
-                </div>
-                <div className={styles.footer}>
-                    <MainFooter />
                 </div>
             </div>
         </>

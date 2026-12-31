@@ -4,7 +4,6 @@ import {BookListItem} from '../../../content/types'
 import styles from '../../../styles/ResourceList.module.css'
 import Head from 'next/head'
 import MainHeader from '../../../components/nav/MainHeader'
-import MainFooter from '../../../components/nav/MainFooter'
 import Main from '../../../components/library/books/indexPage/Main'
 
 interface Props {
@@ -25,9 +24,6 @@ export default function Books({books}:Props) {
                 </div>
                 <div>
                     <Main books={books} />
-                </div>
-                <div>
-                    <MainFooter />
                 </div>
             </div>
         </>

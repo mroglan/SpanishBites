@@ -4,7 +4,6 @@ import {AuthorDetail} from '../../../content/types'
 import Head from 'next/head'
 import styles from '../../../styles/Resource.module.css'
 import MainHeader from '../../../components/nav/MainHeader'
-import MainFooter from '../../../components/nav/MainFooter'
 import ResourceNotFound from '../../../components/error/ResourceNotFound'
 import Main from '../../../components/library/authors/indiv/Main'
 
@@ -31,9 +30,6 @@ export default function Author({author}:Props) {
                 </div>
                 <div className={styles.content}>
                     <Main author={author}/>
-                </div>
-                <div className={styles.footer}>
-                    <MainFooter />
                 </div>
             </div>
         </>

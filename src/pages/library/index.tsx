@@ -5,7 +5,6 @@ import { GetStaticProps } from 'next'
 import {AuthorCard, BookCard, Genre, TimePeriod, PassageCard, FeaturedBite} from '../../content/types'
 
 import MainHeader from '../../components/nav/MainHeader'
-import MainFooter from '../../components/nav/MainFooter'
 import MainWrapper from '../../components/library/indexPage/MainWrapper'
 
 import {getTodayBite} from '../../content/schedule'
@@ -45,9 +44,6 @@ export default function Library({items}:Props) {
                 <div>
                     <MainWrapper items={items} />
                 </div>
-            </div>
-            <div>
-                <MainFooter />
             </div>
         </>
     )

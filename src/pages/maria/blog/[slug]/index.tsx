@@ -5,7 +5,6 @@ import Head from 'next/head'
 import styles from '../../../../styles/Basic.module.css'
 import type { BlogPost } from '../../../../content/types'
 import MainHeader from '../../../../components/nav/MainHeader'
-import MainFooter from '../../../../components/nav/MainFooter'
 import Main from '../../../../components/maria/blog/indiv/Main'
 
 interface Props {
@@ -30,9 +29,6 @@ export default function BlogPost({post}:Props) {
                 </div>
                 <div className={styles.main}>
                     <Main post={post} />
-                </div>
-                <div className={styles.footer}>
-                    <MainFooter />
                 </div>
             </div>
         </>

@@ -1,18 +1,9 @@
 import Head from 'next/head'
-import {GetStaticProps} from 'next'
-import {getTodayBite} from '../content/schedule'
 import styles from '../styles/Home.module.css'
-import {FeaturedBite} from '../content/types'
 import MainHeader from '../components/nav/MainHeader'
-import MainFooter from '../components/nav/MainFooter'
 import FirstBanner from '../components/home/FirstBanner'
-import Library from '../components/home/Library'
 
-interface Props {
-    bite: FeaturedBite;
-}
-
-export default function Home({bite}:Props) {
+export default function Home() {
 
 
     return (
@@ -24,23 +15,10 @@ export default function Home({bite}:Props) {
                 <div className={styles.header}>
                     <MainHeader bg="hsl(50, 100%, 80%)" />
                 </div>
-                <div className={styles['sub-ad']}>
-                    <FirstBanner />
-                </div>
                 <div className={styles.main}>
-                    <Library bite={bite} />
-                </div>
-                <div className={styles.footer}>
-                    <MainFooter />
+                    <FirstBanner />
                 </div>
             </div>
         </>
     )
-}
-
-export const getStaticProps:GetStaticProps = async () => {
-
-    const bite = getTodayBite()
-
-    return {props: {bite: JSON.parse(JSON.stringify(bite))}, revalidate: 1800}
 }

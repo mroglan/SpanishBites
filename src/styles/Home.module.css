@@ -4,97 +4,30 @@
 .root {
     display: grid;
     min-height: 100vh;
-    grid-template: auto auto 1fr auto / 1fr
+    grid-template: auto 1fr / 1fr
 }
 
 .header {
-    grid-column: 1 / span 2;
-}
-
-.sub-ad {
-    grid-column: 1 / span 2;
-}
-
-.side-bar {
-    grid-column: 1 / span 1;
-    display: none;
+    grid-column: 1;
 }
 
 .main {
-    grid-column: 1 / span 1;
-}
-
-.footer {
-    grid-column: 1 / span 3;
-}
-
-.c1-container {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-}
-
-.c1-container > div:first-child {
-    margin-right: 10%;
-}
-
-.c1-container > div {
-    margin-top: 1rem;
-}
-
-.c1-graphic-container {
-    min-width: 400px;
-    flex-basis: 50%;
-}
-
-.c1-text-container {
-    max-width: 600px;
-    min-width: 300px;
-    flex-basis: 40%;
-}
-
-@media only screen and (max-width: 915px) {
-    .c1-container > div {
-        flex-basis: 100%;
-        margin-right: 0;
-    }
-
-    .c1-container > div:first-child {
-        margin-right: 0;
-    }
-
-    .c1-text-container {
-        max-width: none;
-        min-width: 0;
-        text-align: center;
-        order: -1;
-    }
-
-    .c1-graphic-container {
-        min-width: 0;
-    }
-
-    .c1-text-container > div {
-        max-width: 600px;
-        margin: 0 auto;
-    }
-}
-
-@media only screen and (max-width: 520px) {
-    .c1-text-container {
-        padding: 0 1rem;
-    }
+    grid-column: 1;
 }
 
 /* Entry Banner */
 
 .donQuijote-banner-root {
-    height: 600px;
+    display: flex;
+    min-height: 600px;
+    height: 100%;
     background: hsl(50, 100%, 80%);
 }
 
 .donQuijote-banner-root > div {
     display: flex;
+    flex: 1;
+    align-items: flex-end;
     background-image: url('/landingPage/grass.png');
     background-position: left bottom;
     background-repeat: no-repeat;
@@ -118,6 +51,7 @@
 
 .main-message-container {
     display: flex;
+    align-self: center;
     justify-content: center;
     align-items: center;
 }
@@ -141,7 +75,7 @@
 
 @media only screen and (max-width: 890px) {
     .donQuijote-banner-root {
-        height: auto;
+        min-height: 0;
     }
 
     .donQuijote-image {
@@ -190,35 +124,23 @@
     color: hsl(359, 80%, 50%);
 }
 
-.body-text {
-    font-size: 1.3rem !important;
-}
-
 .link {
     text-decoration: none;
 }
 
-@media only screen and (max-width: 500px) {
-    .title-text {
-        font-size: 2rem !important;
-    }
-    .body-text {
-        font-size: 1rem !important;
-    }
+.writing-links {
+    margin-top: 1.25rem !important;
+    font-size: 1.1rem !important;
+    color: hsl(359, 94%, 32%);
 }
 
-/* LIBRARY SECTION */
-
-.library-root > section {
-    margin: 6rem 3rem;
+.writing-links a {
+    color: hsl(229, 100%, 45%);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 4px;
 }
 
-.library-root > section:last-child {
-    margin-top: 8rem;
-}
-
-@media only screen and (max-width: 520px) {
-    .library-root > section {
-        margin: 6rem 0rem;
-    }
+.writing-links a:hover {
+    color: hsl(229, 100%, 30%);
 }
